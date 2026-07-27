@@ -471,3 +471,41 @@
 .Unit__summary {
   max-width: 88ch;
 }
+
+/* --- VideoCard 的文字資源 -----------------------------------------------
+   有些主題在 YouTube 上真的沒有合格教材（台灣在地法規、專業團體的辨識準則）。
+   與其硬塞不對題的影片，不如給可靠的文字來源。這些連結不是 YouTube，
+   不能進 url 欄位（會被稽核擋下、也不能嵌入播放），走 links 這條路。 */
+
+.VideoCard--missing.has-links {
+  border-style: solid;
+  border-color: color-mix(in srgb, var(--fgColor-accent) 25%, transparent);
+  background-color: var(--bgColor-neutral-muted);
+}
+
+.VideoCard__links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--base-size-4);
+  margin-top: var(--base-size-8);
+}
+
+.VideoCard__link {
+  display: flex;
+  align-items: baseline;
+  gap: var(--base-size-4);
+  flex-wrap: wrap;
+  color: var(--fgColor-accent);
+  text-decoration: none;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.VideoCard__link:hover {
+  text-decoration: underline;
+}
+
+.VideoCard__linkSrc {
+  color: var(--fgColor-muted);
+  font-size: 11px;
+}

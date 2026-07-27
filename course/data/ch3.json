@@ -309,15 +309,14 @@
      "duration": "21:17"
     },
     {
-     "name": "宮廷牌三態的中文系統教材",
+     "name": "宮廷牌四階完整教學",
      "kind": "concept",
-     "target": "健康／失衡／陰影的中文框架",
-     "dose": "",
-     "title": null,
-     "channel": null,
-     "url": null,
-     "duration": null,
-     "note": "在 23 個頻道、6,212 支影片的離線池中搜尋「宮廷」「陰影」「失衡」，找不到任何一支把宮廷牌拆成三種強度的中文教材。中文圈的宮廷牌教學普遍停在「這張牌代表什麼樣的人」，沒有進到強度分級。此格誠實留空，本單元以英文深潛片為主。"
+     "target": "侍者／騎士／皇后／國王的中文系統教材",
+     "dose": "46 分鐘，中文圈份量最足的宮廷牌教材。它沒有明確拆成健康／失衡／陰影三態，但每個階級都談到了正反兩面——三態框架請自己套上去",
+     "title": "{Healingtarot療癒塔羅}塔羅宮廷牌教學(侍者/騎士/皇后/國王)",
+     "channel": "HAUSKA淨心室",
+     "url": "https://www.youtube.com/watch?v=MQfl_xjnEuQ",
+     "duration": "45:46"
     }
    ]
   },
@@ -699,15 +698,14 @@
      "duration": "34:07"
     },
     {
-     "name": "榮格心理學與塔羅的中文教材",
-     "kind": "concept",
-     "target": "原型、共時性、投射的中文說明",
-     "dose": "",
-     "title": null,
-     "channel": null,
-     "url": null,
-     "duration": null,
-     "note": "以「榮格」「原型」「共時性」「投射」四組關鍵字搜尋 23 個頻道、6,212 支影片的離線池，全部零命中。中文塔羅圈大量使用榮格語彙（尤其是「原型」與「共時性」），但找不到任何一支回到原始定義說明的教學影片——這個落差本身就值得學習者注意。此格誠實留空。"
+     "name": "榮格其人與集體潛意識",
+     "kind": "primer",
+     "target": "原型概念的中文背景",
+     "dose": "24 萬觀看的中文榮格入門。注意它也處理了「MBTI 是不是偽科學」——同一個問題形式可以直接套到塔羅上",
+     "title": "心靈大師：榮格，集體潛意識正在操控世界？MBTI 是偽科學嗎？",
+     "channel": "AmazingTalker",
+     "url": "https://www.youtube.com/watch?v=rR9yAa_AoP0",
+     "duration": "20:48"
     }
    ]
   },
@@ -864,15 +862,14 @@
      "duration": "14:54"
     },
     {
-     "name": "生命之樹的中文教材",
+     "name": "生命之樹是什麼樣的樹",
      "kind": "concept",
-     "target": "十質點與四界的中文說明",
-     "dose": "",
-     "title": null,
-     "channel": null,
-     "url": null,
-     "duration": null,
-     "note": "以「生命之樹」「卡巴拉」「質點」「四界」搜尋 23 個頻道、6,212 支影片的離線池，全部零命中；另以 ytsearch 查「塔羅 生命之樹 教學」「卡巴拉 塔羅 對應」，前十筆無一為系統性教學。生命之樹是中文塔羅教學最大的內容缺口，本課 W19 兩個單元完全依賴英文材料。此格誠實留空。"
+     "target": "十質點與卡巴拉數字的中文入門",
+     "dose": "五分鐘、有字幕。中文圈少數把生命之樹講清楚的教學片，補上本課 W19 全靠英文材料的缺口",
+     "title": "第一彈 「生命之樹」是什麼樣的樹? 「卡巴拉數字」又是什麼數字? (1)",
+     "channel": "塔羅/神諭牌的世界 Tarot & Oracle Cards",
+     "url": "https://www.youtube.com/watch?v=MJ6-izmqLH0",
+     "duration": "5:15"
     }
    ]
   },
@@ -1011,7 +1008,19 @@
      "channel": null,
      "url": null,
      "duration": null,
-     "note": "課綱 §8 第 5 項要求建立希伯來字母與占星術語的中文譯名統一表。搜尋 6,212 支影片池與 ytsearch 均無中文教材可用（「希伯來字母」在池中零命中）。這是文字型教材而非影片能解決的需求，此格留空並列為交付時的已知缺口。"
+     "note": "希伯來字母與占星術語的中文譯名至今沒有統一版本，塔羅圈各家音譯互異（Netzach 譯成「勝利」「netzach」「奈札」都有人用）。課綱 §8 第 5 項要求建立對照表——這是文字工作，影片幫不上忙。先用下面兩份參考資料建立你自己的對照，並且在課程中固定使用同一套。",
+     "links": [
+      {
+       "title": "希伯來字母：22 個字母的讀音與轉寫",
+       "url": "https://zh.wikipedia.org/zh-tw/%E5%B8%8C%E4%BC%AF%E4%BE%86%E5%AD%97%E6%AF%8D",
+       "source": "維基百科"
+      },
+      {
+       "title": "A Note on Transliteration of the Hebrew Alphabet",
+       "url": "https://doi.org/10.9783/9780812294798-001",
+       "source": "\"Sefer Yesirah\" and Its Contexts（學術轉寫規範）"
+      }
+     ]
     }
    ]
   },
@@ -1173,7 +1182,19 @@
      "channel": null,
      "url": null,
      "duration": null,
-     "note": "以「旬星」「三十六旬」「decan」「十度」搜尋 23 個頻道、6,212 支影片的離線池，中文結果零命中；ytsearch 查「塔羅 旬星 對應」「塔羅 三十六旬」亦無系統性教學影片。旬星是本課投報率最高的一週，卻是中文教學完全空白的主題——W21 兩個單元全部依賴英文與法語材料。此格誠實留空。"
+     "note": "旬星是本課投報率最高的一週，卻是中文教學徹底空白的主題——換過三種說法搜尋，找不到任何一支系統講解 36 旬與小牌對應的中文影片。目前最完整的材料是 T. Susan Chang 的《36 Secrets》，它源自她 2019–2020 年逐旬走完 36 張牌的寫作計畫。下面是她自述這個計畫的文章。",
+     "links": [
+      {
+       "title": "36 Secrets：逐旬走完 36 張小牌的寫作計畫自述",
+       "url": "https://www.tsusanchang.com/blog/2021/1/11/36-secrets-my-new-book-on-the-minor-arcana-and-the-decans",
+       "source": "t. susan chang（英文）"
+      },
+      {
+       "title": "小阿爾克那：56 張牌的結構與編號",
+       "url": "https://zh.wikipedia.org/zh-tw/%E5%B0%8F%E9%98%BF%E7%88%BE%E5%85%8B%E9%82%A3",
+       "source": "維基百科"
+      }
+     ]
     }
    ]
   },

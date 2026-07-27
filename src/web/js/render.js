@@ -56,12 +56,24 @@ function playBtn(sm = false, disabled = false) {
 
 function videoCard(v) {
   if (!v || !v.url) {
+    // 有些主題影片查不到，但有可靠的文字資源（官方頁面、法規、專業團體教材）。
+    // 這些連結不是 YouTube，不能進 url（會被稽核與嵌入播放器擋下），改走 links。
+    const links = (v?.links || [])
+      .map(
+        (l) =>
+          `<a class="VideoCard__link" href="${esc(l.url)}" target="_blank" rel="noopener">
+             ${icon("external-link", 12)} ${esc(l.title)}
+             ${l.source ? `<span class="VideoCard__linkSrc">${esc(l.source)}</span>` : ""}
+           </a>`,
+      )
+      .join("");
     return `
-      <div class="VideoCard VideoCard--missing">
-        <span class="VideoCard__badge">${icon("book-open", 16)}</span>
+      <div class="VideoCard VideoCard--missing${links ? " has-links" : ""}">
+        <span class="VideoCard__badge">${icon(links ? "scroll-text" : "book-open", 16)}</span>
         <span class="VideoCard__main">
-          <span class="VideoCard__title">尚未找到合格影片</span>
+          <span class="VideoCard__title">${links ? "沒有合格影片，改用文字資源" : "尚未找到合格影片"}</span>
           <span class="VideoCard__meta">${esc(v?.note || "這個主題在 YouTube 上沒有品質足夠的示範")}</span>
+          ${links ? `<span class="VideoCard__links">${links}</span>` : ""}
         </span>
         ${playBtn(false, true)}
       </div>`;
