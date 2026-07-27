@@ -36,7 +36,7 @@
  "hero": {
   "eyebrow": "30 週自學課程",
   "heading": "把 78 張牌從死背改成推導",
-  "lede": "四個階段、{units} 個單元。課程順序不是照主題方便排的，而是照<strong>知識依賴圖</strong>——每個單元都寫明<strong>你需要先會什麼</strong>，卡住的時候知道該回頭補哪一課。{problems} 個對應系統全部標明出處：哪些是史料可考，哪些是 1888 年黃金黎明的建構，哪些根本是二十世紀的發明。"
+  "lede": "四個階段、{lessonUnits} 個單元。課程順序不是照主題方便排的，而是照<strong>知識依賴圖</strong>——每個單元都寫明<strong>你需要先會什麼</strong>，卡住的時候知道該回頭補哪一課。{problems} 個對應系統全部標明出處：哪些是史料可考，哪些是 1888 年黃金黎明的建構，哪些根本是二十世紀的發明。"
  },
  "ui": {
   "searchPlaceholder": "搜尋單元、牌名或概念…",
@@ -57,7 +57,7 @@
   "stats": [
    {
     "icon": "layers",
-    "field": "units",
+    "field": "lesson_units",
     "label": "個單元"
    },
    {
@@ -66,14 +66,14 @@
     "label": "課程時長"
    },
    {
-    "icon": "book-open",
-    "field": "lesson_units",
-    "label": "堂主課"
+    "icon": "video",
+    "field": "video_slots",
+    "label": "個影片欄位"
    },
    {
-    "icon": "video",
-    "field": "drill_units",
-    "label": "支延伸影片"
+    "icon": "book-open",
+    "field": "video_unique",
+    "label": "支不重複影片"
    },
    {
     "icon": "git-branch",
@@ -139,7 +139,18 @@
   "openExternal": "在 YouTube 開啟",
   "moreLabel": "選片理由與自我檢核",
   "discussLabel": "討論",
-  "discussNote": "留言會同步到 GitHub Discussions，需要 GitHub 帳號才能發言。每支影片各有一串討論。"
+  "discussNote": "留言會同步到 GitHub Discussions，需要 GitHub 帳號才能發言。每支影片各有一串討論。",
+  "drillNoun": "支延伸影片",
+  "lessonNoun": "堂主課",
+  "unitNoun": "個單元",
+  "drillNounShort": "支延伸",
+  "kindFilterLabel": "項目類型篩選",
+  "missingTitle": "尚未找到合格影片",
+  "missingWithLinks": "沒有合格影片，改用文字資源",
+  "missingHint": "這個主題在 YouTube 上沒有品質足夠的教學影片",
+  "lessonLangLabel": "主課語言",
+  "watchLabel": "觀看影片",
+  "facetFilterHint": "篩選涉及「{name}」的單元"
  },
  "kinds": [
   {
@@ -312,14 +323,14 @@
   "stanceLede": "塔羅教學市場長年把十九世紀末發明的對應系統講成古代祕傳。與其讓你學完才發現，不如一開始就講清楚。",
   "chaptersTitle": "四個階段，從看得懂圖到對得起人",
   "ctaTitle": "準備好就開始",
-  "ctaLede": "{units} 個單元、{videos} 支影片，全部免費。進度存在你自己的瀏覽器裡，沒有帳號、沒有後端。"
+  "ctaLede": "{lessonUnits} 個單元、{videos} 支不重複影片，全部免費。進度存在你自己的瀏覽器裡，沒有帳號、沒有後端。"
  },
  "footer": {
   "disclaimer": "<strong>免責聲明。</strong>本課程教的是一套象徵解讀與晤談技巧，<strong>不具備預測未來的能力，也不構成醫療、法律、財務或心理治療建議</strong>。課程明確要求執業者不處理醫療診斷、法律訴訟、懷孕生死與第三人隱私類問題，並在 CH4 教授辨識脆弱個案與轉介的流程。若你正處於自傷風險、精神症狀、受暴或成癮困境，請直接尋求專業協助（台灣：安心專線 1925、保護專線 113），不要以占卜代替就醫。",
   "credits": "影片為 YouTube 上第三方創作者的作品，版權歸原頻道所有，本站僅提供連結。"
  },
  "llms": {
-  "summary": "這是一門免費的線上塔羅自學課程，分四個階段、涵蓋 {problems} 個對應系統，依知識依賴圖排序而非主題方便。所有影片皆為 YouTube 上第三方頻道的作品，本站僅提供策展與連結。",
+  "summary": "這是一門免費的線上塔羅自學課程，{lessonUnits} 個單元分四階段、涵蓋 {problems} 個對應系統，依知識依賴圖排序而非主題方便。所有影片皆為 YouTube 上第三方頻道的作品，本站僅提供策展與連結。",
   "stanceIntro": "課程中 {evidence} 個對應系統全部標明出處分級，結果照實呈現，包含對塔羅傳統本身不利的部分：",
   "stanceConclusion": "簡言之：塔羅的對應系統絕大多數是十九世紀末黃金黎明的建構，不是古代傳承。這不減損它作為助憶結構的實用價值，但把發明講成祕傳會讓學習者失去質疑它的能力。",
   "disclaimer": "本課程不具備預測未來的能力，不構成醫療、法律、財務或心理治療建議。脆弱處境請尋求專業協助，不要以占卜代替就醫。"

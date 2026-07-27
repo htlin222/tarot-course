@@ -71,8 +71,8 @@ function videoCard(v) {
       <div class="VideoCard VideoCard--missing${links ? " has-links" : ""}">
         <span class="VideoCard__badge">${icon(links ? "scroll-text" : "book-open", 16)}</span>
         <span class="VideoCard__main">
-          <span class="VideoCard__title">${links ? "沒有合格影片，改用文字資源" : "尚未找到合格影片"}</span>
-          <span class="VideoCard__meta">${esc(v?.note || "這個主題在 YouTube 上沒有品質足夠的示範")}</span>
+          <span class="VideoCard__title">${links ? (UI.missingWithLinks || "沒有合格影片，改用文字資源") : (UI.missingTitle || "尚未找到合格影片")}</span>
+          <span class="VideoCard__meta">${esc(v?.note || UI.missingHint || "這個主題在 YouTube 上沒有品質足夠的示範")}</span>
           ${links ? `<span class="VideoCard__links">${links}</span>` : ""}
         </span>
         ${playBtn(false, true)}
@@ -105,7 +105,7 @@ function lessonBox(u) {
 
   return `
     <div class="LessonBox">
-      <div class="LessonBox__langs" role="tablist" aria-label="主課語言">
+      <div class="LessonBox__langs" role="tablist" aria-label="${esc(UI.lessonLangLabel || "主課語言")}">
         ${lessons
           .map(
             (l, i) => `
@@ -132,7 +132,7 @@ function muscleTags(list) {
     .map(
       (m) =>
         `<button class="Label Label--neutral Label--muscle" data-muscle="${esc(m)}"
-                 type="button" title="篩選涉及 ${esc(m)} 的內容">${esc(m)}</button>`,
+                 type="button" title="${esc((UI.facetFilterHint || "篩選涉及 {name} 的內容").replace("{name}", m))}">${esc(m)}</button>`,
     )
     .join("");
 }
@@ -156,8 +156,8 @@ function drill(d) {
 
   // 有連結就整列可點，跟主課卡片一致
   return d.url
-    ? `<li ${attrs}><a class="Drill__link" href="${esc(d.url)}" target="_blank" rel="noopener" title="${esc(d.title || "觀看示範")}">${inner}</a></li>`
-    : `<li ${attrs}><span class="Drill__link" aria-disabled="true" title="尚未找到合格影片">${inner}</span></li>`;
+    ? `<li ${attrs}><a class="Drill__link" href="${esc(d.url)}" target="_blank" rel="noopener" title="${esc(d.title || UI.watchLabel || "觀看示範")}">${inner}</a></li>`
+    : `<li ${attrs}><span class="Drill__link" aria-disabled="true" title="${esc(UI.missingTitle || "尚未找到合格影片")}">${inner}</span></li>`;
 }
 
 function drillGroup(kind, list) {
@@ -218,7 +218,7 @@ function evidence(ev, unitId) {
         <span>${esc(UI.unitEvidenceLabel || "")}</span>
         <span class="Label ${toneCls(g)}">${g.label}</span>
         <span class="Evidence__spacer"></span>
-        ${ev.url ? `<span class="Label Label--neutral">OpenEvidence</span>` : ""}
+        ${ev.url && UI.evidenceSource ? `<span class="Label Label--neutral">${esc(UI.evidenceSource)}</span>` : ""}
         <span class="Evidence__chevron">${icon("chevron-right", 14)}</span>
       </button>
       <div class="Evidence__body">
@@ -226,7 +226,7 @@ function evidence(ev, unitId) {
         ${cites}
         ${
           ev.url
-            ? `<div class="Evidence__cite"><a href="${esc(ev.url)}" target="_blank" rel="noopener">在 OpenEvidence 讀完整回答 ${icon("external-link", 11)}</a></div>`
+            ? `<div class="Evidence__cite"><a href="${esc(ev.url)}" target="_blank" rel="noopener">${esc(UI.evidenceSourceLink || "讀完整回答")} ${icon("external-link", 11)}</a></div>`
             : ""
         }
       </div>
@@ -437,7 +437,7 @@ export function renderStance(stance) {
           ${
             s.url
               ? `<div class="StanceCard__cites" style="margin-top:6px">
-                   <a href="${esc(s.url)}" target="_blank" rel="noopener">在 OpenEvidence 讀完整回答 ${icon("external-link", 10)}</a>
+                   <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(UI.evidenceSourceLink || "讀完整回答")} ${icon("external-link", 10)}</a>
                  </div>`
               : ""
           }
@@ -474,7 +474,7 @@ export function renderChapter(ch, doneSet) {
             ${esc(ch.title)}
           </span>
           <span class="Chapter__meta">
-            ${ch.units.length} 個單元${drillTotal ? ` · ${drillTotal} 支跟練影片` : ""}
+            ${ch.units.length} ${UI.unitNoun || "個單元"}${drillTotal ? ` · ${drillTotal} ${UI.drillNoun || "支跟練影片"}` : ""}
             ${doneCount ? ` · 已完成 ${doneCount}` : ""}
           </span>
         </span>
@@ -527,7 +527,7 @@ export function renderHome(course) {
         <span class="ChapterCard__icon">${icon(ch.icon || "circle-dot", 18)}</span>
         <span class="ChapterCard__main">
           <span class="ChapterCard__title"><span class="Chapter__code">${esc(ch.code)}</span> ${esc(ch.title)}</span>
-          <span class="ChapterCard__meta">${ch.units.length} 單元${drills ? ` · ${drills} 支跟練` : ""}</span>
+          <span class="ChapterCard__meta">${ch.units.length} ${(UI.unitNoun || "個單元").replace(/^個/, "")}${drills ? ` · ${drills} ${UI.drillNounShort || "支跟練"}` : ""}</span>
           <span class="ChapterCard__units">${ch.units.map((u) => esc(u.name)).join("、")}</span>
         </span>
       </button>`;
