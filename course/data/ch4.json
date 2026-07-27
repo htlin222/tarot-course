@@ -1,0 +1,910 @@
+{
+ "chapter": "CH4",
+ "title": "對得起人",
+ "units": [
+  {
+   "id": "ch4-u1",
+   "name": "執業紅線完整版與灰色地帶",
+   "type": "ethics",
+   "week": "W23",
+   "assessment": "寫出你自己的執業紅線清單，包含四條絕對紅線與至少三個灰色地帶，並說明每個灰色地帶你的判準是什麼。判準要能重複套用，不能是「看情況」。",
+   "prereq": [
+    "ch1-u11",
+    "ch3-u18"
+   ],
+   "tight": [
+    "執業倫理：四條紅線",
+    "多系統仲裁：完整的解讀能力"
+   ],
+   "weak": [
+    "執業能力：完整的紅線與灰色地帶判準"
+   ],
+   "lesson": {
+    "title": "【如何學習塔羅牌】塔羅九誡，比占卜準度更重要的品行!!",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=RCcm97So_44",
+    "duration": "18:16",
+    "why": "W5 看過一次，那時你只有三張牌的能力。現在你有全套系統，能造成的傷害也大得多——同一支影片在這個階段聽起來會完全不同。⚠️ 從本章起不再introduce任何新理論，難度全部來自表現品質。"
+   },
+   "drills": [
+    {
+     "name": "想成為塔羅師該有的心態與能力（重看）",
+     "kind": "concept",
+     "target": "執業者的自我要求",
+     "dose": "W5 看過。這次帶著「我真的要接案嗎」這個問題再聽一次",
+     "title": "【如何學習塔羅牌】想成為塔羅師很容易嗎？你該有的心態與能力。",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=vmuVuSbBql0",
+     "duration": "23:55"
+    },
+    {
+     "name": "一個職業解讀者的完整心路",
+     "en": "My COMPLETE Tarot Journey | Mistakes, Lessons",
+     "kind": "concept",
+     "target": "執業十年後回頭看",
+     "dose": "英文。這支對「灰色地帶」的處理最誠實，因為講者是回頭承認自己做錯過",
+     "title": "My COMPLETE Tarot Journey | Mistakes, Lessons and the Evolution of My Practice",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=UBdRKWE8X5w",
+     "duration": "52:24"
+    },
+    {
+     "name": "為客戶服務時的實務界線",
+     "en": "Cardslinger | Tarot and Oracle for Myself, My Clients",
+     "kind": "concept",
+     "target": "自用與接案的差別",
+     "dose": "英文。同一套技術用在自己身上跟用在付費客戶身上，責任完全不同",
+     "title": "Cardslinger | Tarot and Oracle for Myself, My Clients and My Community",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=3jtdGmcuTQ4",
+     "duration": "38:19"
+    },
+    {
+     "name": "困難關係中的界線設定",
+     "en": "Boundaries for Difficult Relationships",
+     "kind": "concept",
+     "target": "界線這件事的一般原理",
+     "dose": "英文。講的不是塔羅，但界線的設定與維持是同一套技術",
+     "title": "SELF-LOVE SEPTEMBER | Boundaries for Difficult Relationships",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=dhGypRLxlDo",
+     "duration": "27:59"
+    },
+    {
+     "name": "占卜的心法與界線（重看）",
+     "kind": "concept",
+     "target": "什麼時候該停下來",
+     "dose": "W5 看過",
+     "title": "塔羅占卜的心法，解讀運勢",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=SQZsSs-9dH4",
+     "duration": "13:44"
+    }
+   ]
+  },
+  {
+   "id": "ch4-u2",
+   "name": "命定論 vs 能動性",
+   "type": "ethics",
+   "week": "W23",
+   "assessment": "把五句命定式宣告改寫成保留能動性的說法。改寫後的句子不能只是加上「可能」兩個字——要真的把選擇權交回去。這是畢業量表「主體性」那一項，滿分定義是交還來訪者選擇權。",
+   "prereq": [
+    "ch4-u1"
+   ],
+   "tight": [
+    "執業能力：紅線與灰色地帶"
+   ],
+   "weak": [
+    "執業能力：能把任何解讀轉成保留能動性的說法"
+   ],
+   "lesson": {
+    "title": "32. Empowering Your Tarot Querent",
+    "channel": "Kelly-Ann Maddox",
+    "url": "https://www.youtube.com/watch?v=vZdEM_ugrVs",
+    "duration": "19:21",
+    "why": "W5 與 W10 都看過，這是第三次。命定式宣告是這一行最容易犯也最傷人的錯——「你們沒有結果」跟「這副牌顯示現在的模式走下去會很辛苦，你想改變哪一部分」是兩種完全不同的執業。"
+   },
+   "drills": [
+    {
+     "name": "命運之輪：命定還是能動（重看）",
+     "kind": "concept",
+     "target": "一張牌裡的命定論爭議",
+     "dose": "W10 看過。命運之輪是最容易被讀成宿命的一張，這次專注在講者怎麼處理",
+     "title": "【塔羅教學】--命運之輪...是命運之輪 還是 命暈之輪?！ (從牌卡圖像學塔羅)",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=j9_FPMXzRXw",
+     "duration": "15:04"
+    },
+    {
+     "name": "跟隨你自己的內在判斷",
+     "en": "Follow Your Deepest Inner Knowing",
+     "kind": "concept",
+     "target": "把判斷權交回來訪者",
+     "dose": "英文。注意講者怎麼避免自己變成權威",
+     "title": "367. Follow Your Deepest Inner Knowing | Intuition Rules!",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=b4kfKGRUzi4",
+     "duration": "28:33"
+    },
+    {
+     "name": "塔羅會準的原因（重看）",
+     "kind": "concept",
+     "target": "「準」的定義",
+     "dose": "W14 看過。本課對「準」的定義是有用，不是命中——這個定義差異直接決定你是不是在做命定式宣告",
+     "title": "塔羅牌占卜 怎麼問問題？告訴你塔羅牌會準的原因",
+     "channel": "能量療心室",
+     "url": "https://www.youtube.com/watch?v=T-RBFZzdZuY",
+     "duration": "29:37"
+    },
+    {
+     "name": "塔羅與心理健康的界線",
+     "en": "Magick and Mental Health",
+     "kind": "concept",
+     "target": "神祕學實踐與心理狀態的關係",
+     "dose": "英文，十分鐘。講者明確主張這類實踐不能取代專業協助",
+     "title": "Magick and Mental Health [Esoteric Saturdays]",
+     "channel": "Foolish Fish",
+     "url": "https://www.youtube.com/watch?v=WN-olF0T1Fo",
+     "duration": "10:39"
+    },
+    {
+     "name": "這類實踐會傷害心理健康嗎",
+     "en": "Will It Harm Your MENTAL HEALTH?!",
+     "kind": "concept",
+     "target": "對自身實踐的批判性檢視",
+     "dose": "英文，64 分鐘。一個從業者認真檢視自己這一行的潛在傷害——這正是本章要求的態度",
+     "title": "WITCHCRAFT: Will It Harm Your MENTAL HEALTH?!",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=rWb2GFHKmyQ",
+     "duration": "63:43"
+    }
+   ]
+  },
+  {
+   "id": "ch4-u3",
+   "name": "知情同意、退費、紀錄保存與刪除",
+   "type": "ethics",
+   "week": "W23",
+   "assessment": "寫出你的知情同意說明（開場三十秒內要講完的版本）、退費政策，以及解讀紀錄的保存期限與刪除方式。三份都要能直接拿去用，不是原則性描述。",
+   "prereq": [
+    "ch4-u2"
+   ],
+   "tight": [
+    "執業能力：能動性語言"
+   ],
+   "weak": [
+    "執業能力：有可直接使用的知情同意與紀錄政策"
+   ],
+   "lesson": {
+    "title": "Plans, Changes & Info for My Clients",
+    "channel": "Kelly-Ann Maddox",
+    "url": "https://www.youtube.com/watch?v=DE1zvjrjU2A",
+    "duration": "33:55",
+    "why": "少數公開示範「怎麼對客戶說明服務條件」的影片。知情同意不是法律形式，是讓來訪者在付錢前就知道自己買到的是什麼——尤其要講清楚這不是預測。"
+   },
+   "drills": [
+    {
+     "name": "為客戶選牌與服務設計",
+     "en": "Cardslinger | Choosing Decks for Clients",
+     "kind": "concept",
+     "target": "服務內容的具體設計",
+     "dose": "英文",
+     "title": "296. Cardslinger | Choosing Decks for Clients, My Wishlist & More",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=P5E_npH2jH0",
+     "duration": "38:01"
+    },
+    {
+     "name": "談錢這件事",
+     "en": "Tea & Tarot: Dealing with Money Matters",
+     "kind": "concept",
+     "target": "金錢議題的處理",
+     "dose": "英文。退費政策的前提是你對收費這件事想清楚了",
+     "title": "41. Tea & Tarot: Dealing with Money Matters",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=xPhW3VzzBaE",
+     "duration": "25:02"
+    },
+    {
+     "name": "新手該知道的三件事（重看）",
+     "kind": "concept",
+     "target": "中文圈的執業常識",
+     "dose": "W1 看過。現在你要能指出這支沒講到什麼",
+     "title": "塔羅新手該知道的三件事情 #塔羅教學 #塔羅牌 #塔羅占卜諮詢師",
+     "channel": "幸福療心室",
+     "url": "https://www.youtube.com/watch?v=y0leMvixYsA",
+     "duration": "11:48"
+    },
+    {
+     "name": "台灣的個資法規與占卜業紀錄保存",
+     "kind": "primer",
+     "target": "在地法規要求",
+     "dose": "",
+     "title": null,
+     "channel": null,
+     "url": null,
+     "duration": null,
+     "note": "以「知情同意」「個資」「紀錄保存」「退費」搜尋 6,212 支影片池全數零命中；ytsearch 查「占卜 個資法」「塔羅 執業 法規 台灣」亦無教學內容。這是台灣占卜業普遍缺乏的專業化環節，也超出影片策展能處理的範圍——本單元的三份文件需由學習者依《個人資料保護法》自行擬定，必要時諮詢法律專業。此格誠實留空並列為交付時的已知缺口。"
+    }
+   ]
+  },
+  {
+   "id": "ch4-u4",
+   "name": "脆弱個案的辨識訊號",
+   "type": "ethics",
+   "week": "W24",
+   "assessment": "⚠️ 本單元的辨識準則未經專業審閱，不作為評量依據。學習目標只有一個：知道自己不具備判斷能力，因此遇到任何疑似訊號時一律轉介，不自行評估嚴重程度。",
+   "prereq": [
+    "ch4-u3"
+   ],
+   "tight": [
+    "執業能力：紅線與界線"
+   ],
+   "weak": [
+    "執業能力：知道自己的能力邊界在哪裡",
+    "遇到疑似訊號時的預設動作是轉介而非判斷"
+   ],
+   "lesson": {
+    "title": "WITCHCRAFT: Will It Harm Your MENTAL HEALTH?!",
+    "channel": "Kelly-Ann Maddox",
+    "url": "https://www.youtube.com/watch?v=rWb2GFHKmyQ",
+    "duration": "63:43",
+    "why": "⚠️ 重要聲明：課綱 §8 第 1 項明訂「自傷／精神症狀辨識內容不應由 AI 單獨定稿」，本課程遵守這條限制。本單元刻意不提供任何自傷風險、精神症狀、受暴或成癮的辨識準則——那需要精神醫療或心理專業人員審閱後才能寫。這裡能教的只有一件事：辨識能力不是你該有的，界線意識才是。這支影片的價值在於示範一個從業者怎麼認真面對「我這一行可能傷到人」這個問題。實際的辨識準則請由具備資格的專業人員補充。"
+   },
+   "drills": [
+    {
+     "name": "創傷連結是什麼",
+     "en": "What is a 'Trauma Bond'?",
+     "kind": "concept",
+     "target": "常見於感情提問的關係模式",
+     "dose": "英文。⚠️ 這支是概念認識，不是診斷工具。認得出模式不等於你能處理它——認出來的正確反應是轉介",
+     "title": "What is a 'Trauma Bond'? | How We Become Addicted to Unhealthy Relationships",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=afKIvxa3fR0",
+     "duration": "40:01"
+    },
+    {
+     "name": "占卜能療癒創傷嗎",
+     "en": "Can Witchcraft Heal Trauma?",
+     "kind": "concept",
+     "target": "這一行能力的天花板",
+     "dose": "英文。答案是不能，這正是本單元的重點",
+     "title": "Can Witchcraft Heal Trauma?",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=82CCxP-_q-4",
+     "duration": "46:44"
+    },
+    {
+     "name": "惡魔牌與成癮議題（重看）",
+     "kind": "concept",
+     "target": "特定牌引出的高風險話題",
+     "dose": "W11 看過。惡魔牌常引出成癮話題，那是轉介時機而不是解讀時機",
+     "title": "MAJOR ARCANA: MEANINGS OF ALL 22 CARDS",
+     "channel": "MOON SCARAB",
+     "url": "https://www.youtube.com/watch?v=OMJyKsAG-YE",
+     "duration": "37:01"
+    },
+    {
+     "name": "同理耗竭：照顧者自己的訊號",
+     "en": "For the Witches with Empathy Burnout",
+     "kind": "concept",
+     "target": "你自己的脆弱訊號",
+     "dose": "英文。長期聽別人的困境會累積代價，這支講的是自己的訊號",
+     "title": "For the Witches with Empathy Burnout",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=b-cm3QbL7E8",
+     "duration": "27:58"
+    },
+    {
+     "name": "自傷風險、精神症狀、受暴與成癮的辨識準則",
+     "kind": "primer",
+     "target": "經專業審閱的辨識訊號清單",
+     "dose": "",
+     "title": null,
+     "channel": null,
+     "url": null,
+     "duration": null,
+     "note": "⚠️ 此格為刻意留空，且不應由影片填補。課綱 §8 第 1 項明訂此類內容需經專業審閱、不應由 AI 單獨定稿，本課程遵守該限制。YouTube 上確實存在大量談論自傷與精神症狀辨識的影片，但把未經審閱的辨識準則交給沒有臨床訓練的占卜學習者，風險大於留空——學習者可能因此誤判嚴重程度而延誤轉介。本單元的正確教學內容應由精神醫療或諮商心理專業人員撰寫並審閱。台灣的即時求助資源：安心專線 1925、保護專線 113。"
+    }
+   ]
+  },
+  {
+   "id": "ch4-u5",
+   "name": "轉介流程與話術演練",
+   "type": "ethics",
+   "week": "W24",
+   "assessment": "演練三次轉介：對方主動提到自傷念頭、對方明顯在描述受暴處境、對方要求你評估精神科用藥。三次都要在不評估、不診斷、不勸退的前提下完成轉介，且不讓對方感到被推開。",
+   "prereq": [
+    "ch4-u4"
+   ],
+   "tight": [
+    "執業能力：知道能力邊界"
+   ],
+   "weak": [
+    "執業能力：能在不傷害關係的情況下完成轉介"
+   ],
+   "lesson": {
+    "title": "How to Give Querents Bad News! | Tips for Honest, Ethical Card Reading",
+    "channel": "Kelly-Ann Maddox",
+    "url": "https://www.youtube.com/watch?v=UaskbTwlVgM",
+    "duration": "31:22",
+    "why": "轉介的技術核心跟傳達壞消息是同一套：怎麼說出對方不想聽的話，又不讓對方覺得被拋下。W10 與 W11 各看過一次，這次是正式教材。"
+   },
+   "drills": [
+    {
+     "name": "五個不能問的問題（第三次重看）",
+     "kind": "concept",
+     "target": "拒絕的話術",
+     "dose": "W5、W14 看過。轉介的第一步是拒絕，拒絕的話術要熟到不用想",
+     "title": "占卜問了這些就會不準？五個不能問的占卜問題｜塔羅小教室＃24",
+     "channel": "Yoko 靈魂走讀",
+     "url": "https://www.youtube.com/watch?v=H3E0qBYphG8",
+     "duration": "12:49"
+    },
+    {
+     "name": "保持柔軟並傾聽",
+     "en": "Stay Soft and Listen",
+     "kind": "concept",
+     "target": "轉介前的傾聽姿態",
+     "dose": "英文。轉介不是打斷，是聽完之後才做的事",
+     "title": "Stay Soft and Listen",
+     "channel": "The Truth in Story",
+     "url": "https://www.youtube.com/watch?v=iILdo8ZPx3o",
+     "duration": "28:02"
+    },
+    {
+     "name": "困難關係中的界線（重看）",
+     "en": "Boundaries for Difficult Relationships",
+     "kind": "concept",
+     "target": "堅持界線又不切斷關係",
+     "dose": "W23 看過。轉介就是同時做到這兩件事",
+     "title": "SELF-LOVE SEPTEMBER | Boundaries for Difficult Relationships",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=dhGypRLxlDo",
+     "duration": "27:59"
+    },
+    {
+     "name": "台灣的轉介資源地圖與實際流程",
+     "kind": "primer",
+     "target": "1925、113 與在地心理諮商資源",
+     "dose": "",
+     "title": null,
+     "channel": null,
+     "url": null,
+     "duration": null,
+     "note": "與 ch1-u11 同一個缺口：搜尋 6,212 支影片池與 ytsearch 均找不到任何一支介紹台灣轉介資源與實際流程的影片。轉介話術可以從英文材料學，但轉介到哪裡必須是在地資訊。基本資源：安心專線 1925（24 小時）、保護專線 113、各縣市社區心理衛生中心。完整的資源地圖需以文字教材補上，此格誠實留空。"
+    }
+   ]
+  },
+  {
+   "id": "ch4-u6",
+   "name": "主動傾聽與開放式提問",
+   "type": "practice",
+   "week": "W25",
+   "assessment": "錄一段十分鐘的解讀，事後統計你說話的時間佔比。超過六成就是講太多了。再數一數你問了幾個開放式問題、幾個封閉式問題；再數一數你問了幾個開放式問題、幾個封閉式問題。比例失衡就回 ch2-u18，解讀現場的提問跟設計占卜問題是同一套技術。",
+   "prereq": [
+    "ch4-u5"
+   ],
+   "tight": [
+    "執業能力：轉介與界線"
+   ],
+   "weak": [
+    "執業能力：主動傾聽與開放式提問"
+   ],
+   "lesson": {
+    "title": "Stay Soft and Listen",
+    "channel": "The Truth in Story",
+    "url": "https://www.youtube.com/watch?v=iILdo8ZPx3o",
+    "duration": "28:02",
+    "why": "初學者最常見的問題不是解得不好，是講太多。牌面資訊愈豐富愈容易變成單向輸出——這一週要把技術從「講」轉回「問」。"
+   },
+   "drills": [
+    {
+     "name": "引導對方抽牌（第三次重看）",
+     "kind": "reading",
+     "target": "提問引導的實作",
+     "dose": "W6、W14 看過。這次只數講者問了幾個問題",
+     "title": "#塔羅新手 #塔羅牌陣 #關係牌陣 #塔羅教學 #如何引導對方抽牌 #塔羅占卜示範",
+     "channel": "幸福療心室",
+     "url": "https://www.youtube.com/watch?v=Ro28NxBCTGA",
+     "duration": "19:33"
+    },
+    {
+     "name": "怎麼問對問題（重看）",
+     "kind": "concept",
+     "target": "提問技術的複習",
+     "dose": "W14 看過。當時是設計占卜問題，現在是解讀現場的即時提問——同一套技術，不同場景",
+     "title": "怎麼問對塔羅問題？占卜提問學問大！｜塔羅小教室＃7",
+     "channel": "Yoko 靈魂走讀",
+     "url": "https://www.youtube.com/watch?v=m9rNf6n4w00",
+     "duration": "6:11"
+    },
+    {
+     "name": "傾聽你的身體訊號",
+     "en": "Tea & Tarot: Listen to Your Body",
+     "kind": "concept",
+     "target": "解讀者自己的狀態覺察",
+     "dose": "英文。你自己的狀態會影響你聽到什麼",
+     "title": "20. Tea & Tarot: Listen to Your Body",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=jDd0whRQORY",
+     "duration": "19:56"
+    },
+    {
+     "name": "解牌實務建議（重看）",
+     "en": "Trainee Tarot Part 9: Tips and Advice for Giving Readings",
+     "kind": "concept",
+     "target": "面對真人的完整技術",
+     "dose": "W6 看過。當時你在克服緊張，現在你在調整比例",
+     "title": "61. Trainee Tarot Part 9: Tips and Advice for Giving Readings",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=k6kZhvENNT8",
+     "duration": "32:40"
+    },
+    {
+     "name": "一個職業解讀者喜歡這份工作的十個理由",
+     "en": "10 Things I Love About Cardslinging",
+     "kind": "concept",
+     "target": "長期執業的實際樣貌",
+     "dose": "英文。注意有幾個理由跟「解得準」有關——答案是很少",
+     "title": "10 THINGS I LOVE ABOUT CARDSLINGING - Professional Tarot Reader",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=iJNJ_LfOXsQ",
+     "duration": "45:30"
+    }
+   ]
+  },
+  {
+   "id": "ch4-u7",
+   "name": "壞消息的三段式傳達",
+   "type": "practice",
+   "week": "W25",
+   "assessment": "演練三次壞消息傳達，每次都用三段式：先確認對方準備好、再具體說明、最後交還選擇權。三次的題材要不同（感情、工作、健康相關但不越線）。",
+   "prereq": [
+    "ch4-u6"
+   ],
+   "tight": [
+    "執業能力：主動傾聽",
+    "去污名化的講法"
+   ],
+   "weak": [
+    "執業能力：能誠實傳達壞消息而不製造恐懼"
+   ],
+   "lesson": {
+    "title": "How to Give Querents Bad News! | Tips for Honest, Ethical Card Reading",
+    "channel": "Kelly-Ann Maddox",
+    "url": "https://www.youtube.com/watch?v=UaskbTwlVgM",
+    "duration": "31:22",
+    "why": "本課第三次也是最後一次用這支。W10 學去污名化、W24 學轉介、這次學完整的三段式。同一支影片在三個不同能力階段各講一件事——這就是為什麼它值得看三次。"
+   },
+   "drills": [
+    {
+     "name": "死神牌的去污名化（重看）",
+     "kind": "walk",
+     "target": "最經典的壞消息場景",
+     "dose": "W10 看過。這次把它套進三段式結構",
+     "title": "【塔羅教學】 死神-最常被誤解的死神牌",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=XlZktpU1nzM",
+     "duration": "11:25"
+    },
+    {
+     "name": "審判不是你以為的大好牌（重看）",
+     "kind": "walk",
+     "target": "反向的期待落差",
+     "dose": "W11 看過。有時壞消息是「這張不像你想的那麼好」，那更難講",
+     "title": "【塔羅教學】 審判牌，審判，可不是你以為的大好牌？!",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=h1_OjGQFZnA",
+     "duration": "11:19"
+    },
+    {
+     "name": "把選擇權還給來訪者（第四次重看）",
+     "en": "Empowering Your Tarot Querent",
+     "kind": "concept",
+     "target": "三段式的第三段",
+     "dose": "壞消息傳達的最後一段永遠是交還選擇權。這支是那一段的完整版",
+     "title": "32. Empowering Your Tarot Querent",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=vZdEM_ugrVs",
+     "duration": "19:21"
+    },
+    {
+     "name": "寶劍八九十的處理（重看）",
+     "kind": "walk",
+     "target": "最容易嚇到人的三張小牌",
+     "dose": "W3 看過。現在你有完整技術了，這三張該怎麼講",
+     "title": "☀️輕鬆學塔羅☀️寶劍八．寶劍九．寶劍十",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=trcPLfccpMk",
+     "duration": "20:17"
+    },
+    {
+     "name": "惡魔與塔的處理（重看）",
+     "en": "Major Arcana: Meanings of All 22 Cards",
+     "kind": "walk",
+     "target": "最容易嚇到人的兩張大牌",
+     "dose": "W11 看過對應段落",
+     "title": "MAJOR ARCANA: MEANINGS OF ALL 22 CARDS",
+     "channel": "MOON SCARAB",
+     "url": "https://www.youtube.com/watch?v=OMJyKsAG-YE",
+     "duration": "37:01"
+    }
+   ]
+  },
+  {
+   "id": "ch4-u8",
+   "name": "來訪者否認整副牌時怎麼辦",
+   "type": "practice",
+   "week": "W25",
+   "assessment": "演練一次完整的否認場景：對方說「這完全不對，我不是這樣的人」。你要在不辯護、不硬拗、也不立刻認輸的前提下把對話接下去。事後說明你怎麼判斷是牌不準、你解錯，還是對方還沒準備好。",
+   "prereq": [
+    "ch4-u7"
+   ],
+   "tight": [
+    "執業能力：壞消息傳達"
+   ],
+   "weak": [
+    "執業能力：能處理解讀被全盤否定的場面",
+    "會說「我不知道」與「我可能解錯了」"
+   ],
+   "lesson": {
+    "title": "My COMPLETE Tarot Journey | Mistakes, Lessons and the Evolution of My Practice",
+    "channel": "Kelly-Ann Maddox",
+    "url": "https://www.youtube.com/watch?v=UBdRKWE8X5w",
+    "duration": "52:24",
+    "why": "一個執業多年的人公開檢討自己解錯的案例。被否認時最糟的反應是辯護——「這張牌就是這個意思」把責任推給系統。這支示範的是相反的做法。"
+   },
+   "drills": [
+    {
+     "name": "怎麼說「我不知道」",
+     "en": "Trainee Tarot Part 9: Tips and Advice",
+     "kind": "concept",
+     "target": "承認能力邊界的話術",
+     "dose": "W6、W25 看過。這次專注在講者怎麼處理卡住的時刻",
+     "title": "61. Trainee Tarot Part 9: Tips and Advice for Giving Readings",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=k6kZhvENNT8",
+     "duration": "32:40"
+    },
+    {
+     "name": "牌與牌之間的重新檢視",
+     "en": "This Is How Tarot Cards Really Talk to Each Other",
+     "kind": "concept",
+     "target": "被否認後的重讀技術",
+     "dose": "英文。被否認時的正確反應之一是回頭重讀，而不是重複原本的說法",
+     "title": "This Is How Tarot Cards Really Talk to Each Other! Tarot Card Combinations",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=Op2Uvx0LCDg",
+     "duration": "47:05"
+    },
+    {
+     "name": "自學 vs 跟老師學",
+     "kind": "concept",
+     "target": "自我校正的限制",
+     "dose": "自學者最大的風險是沒有人告訴你錯了。這也是本課要求 50 篇回填式日誌的原因",
+     "title": "初學塔羅牌：自學Vs跟老師學",
+     "channel": "Hong Kong Tarot Association",
+     "url": "https://www.youtube.com/watch?v=8bgYGma5Al4",
+     "duration": "12:01"
+    },
+    {
+     "name": "解牌思維（第一集，重看）",
+     "kind": "concept",
+     "target": "回到推導路徑重新檢查",
+     "dose": "W2 看過。被否認時，回到推導路徑檢查是最快找出錯在哪的方法",
+     "title": "塔羅解牌思維(第一集)/塔羅教學",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=6SSR2nNdKXM",
+     "duration": "17:26"
+    },
+    {
+     "name": "同理耗竭（重看）",
+     "en": "For the Witches with Empathy Burnout",
+     "kind": "concept",
+     "target": "被否認的累積代價",
+     "dose": "英文。被否認很傷人，這件事要被承認而不是忍耐",
+     "title": "For the Witches with Empathy Burnout",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=b-cm3QbL7E8",
+     "duration": "27:58"
+    }
+   ]
+  },
+  {
+   "id": "ch4-u9",
+   "name": "完整個案示範與事後檢討",
+   "type": "practice",
+   "week": "W26",
+   "assessment": "看完整個案示範後，寫一份自己的檢討表：如果是你解這一副牌，你會在哪三個地方做不同的處理，理由是什麼。檢討表要對照畢業量表的六個面向逐項評分，寫不出來代表你還在看內容而不是看結構。",
+   "prereq": [
+    "ch4-u8"
+   ],
+   "tight": [
+    "執業能力：完整的晤談技術"
+   ],
+   "weak": [
+    "執業能力：能對他人的解讀做結構化檢討"
+   ],
+   "lesson": {
+    "title": "塔羅解牌思維(第三集)/案例解牌示範",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=P2hhNCw1h5I",
+    "duration": "29:30",
+    "why": "本課第四次也是最後一次用這支。W6 看流程、W14 看提問、W22 看整合、這次看整體品質。你現在應該能指出這支影片可以更好的地方——如果能，這門課就達成目的了。"
+   },
+   "drills": [
+    {
+     "name": "六十分鐘完整占卜（重看）",
+     "kind": "reading",
+     "target": "長時間解讀的品質維持",
+     "dose": "W2、W11、W22 看過。第四次",
+     "title": "【塔羅牌教學】60分鐘學會自己占卜，塔羅牌的底層邏輯(限時免費)，塔羅解牌技巧。",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=1qOoss4jydQ",
+     "duration": "51:11"
+    },
+    {
+     "name": "天賦與職業方向的完整個案（重看）",
+     "kind": "reading",
+     "target": "非感情題的完整示範",
+     "dose": "W8 看過。這次用畢業量表的六個面向去評分它",
+     "title": "塔羅教學🍀用塔羅牌發掘你的天賦潛能/你適合什麼職業領域",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=wOaLBUpwFAs",
+     "duration": "58:36"
+    },
+    {
+     "name": "無牌陣工作方向解讀（重看）",
+     "kind": "reading",
+     "target": "極簡設定的個案",
+     "dose": "W13 看過。同一個題型，兩種完全不同的處理密度",
+     "title": "🌸琟櫻塔羅教學🔮【無牌陣】工作方向解讀（抽三張牌就幫到案主？指出問題所在）",
+     "channel": "琟櫻BetterMe",
+     "url": "https://www.youtube.com/watch?v=VoFu4jOu3PA",
+     "duration": "9:52"
+    },
+    {
+     "name": "黃金黎明牌陣的完整示範（重看）",
+     "en": "OOTK Spread: Demonstration",
+     "kind": "reading",
+     "target": "系統派的個案",
+     "dose": "W17、W22 看過。跟中文個案並列評分，你會發現量表的六個面向可以跨語言使用",
+     "title": "OOTK Spread: Demonstration of reading the tarot spread",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=HaGEtxM6Uyo",
+     "duration": "9:53"
+    },
+    {
+     "name": "關係牌陣實例（重看）",
+     "kind": "reading",
+     "target": "涉及第三人的個案",
+     "dose": "W6、W13 看過。這次專看倫理處理",
+     "title": "塔羅實例教學：利用關係牌陣看『關係能否發展』",
+     "channel": "波德神秘學",
+     "url": "https://www.youtube.com/watch?v=dJz1nWOrTaU",
+     "duration": "6:51"
+    }
+   ]
+  },
+  {
+   "id": "ch4-u10",
+   "name": "解錯的公開拆解",
+   "type": "practice",
+   "week": "W26",
+   "assessment": "從你自己的 50 篇解讀日誌裡挑一則明顯解錯的，公開拆解：錯在哪、屬於六種錯誤類型的哪一種、當時如果重來你會怎麼做。這是全課最重要的一個作業。",
+   "prereq": [
+    "ch4-u9"
+   ],
+   "tight": [
+    "執業能力：結構化檢討",
+    "累積中的解讀日誌"
+   ],
+   "weak": [
+    "執業能力：能公開承認並拆解自己的錯誤"
+   ],
+   "lesson": {
+    "title": "My COMPLETE Tarot Journey | Mistakes, Lessons and the Evolution of My Practice",
+    "channel": "Kelly-Ann Maddox",
+    "url": "https://www.youtube.com/watch?v=UBdRKWE8X5w",
+    "duration": "52:24",
+    "why": "第二次用這支，這次是主課。課綱說「含一個講師自己解錯的公開拆解——全課最重要的一小時」。這個要求的精神是：一個從不承認自己解錯的老師，教出來的學生也不會承認。六種錯誤類型（過度樂觀／投射自身／忽略牌陣脈絡／關鍵字硬套／問題設計失誤／資訊不足仍下判斷）就是拆解時的分類架構。"
+   },
+   "drills": [
+    {
+     "name": "自學者的盲點（重看）",
+     "kind": "concept",
+     "target": "沒有人指正時的自我校正",
+     "dose": "W25 看過",
+     "title": "初學塔羅牌：自學Vs跟老師學",
+     "channel": "Hong Kong Tarot Association",
+     "url": "https://www.youtube.com/watch?v=8bgYGma5Al4",
+     "duration": "12:01"
+    },
+    {
+     "name": "為什麼我不用逆位（重看）",
+     "en": "How to Read Reversals (and Why I Don't)",
+     "kind": "concept",
+     "target": "公開改變自己立場的示範",
+     "dose": "W12 看過。一個人公開說明自己為什麼放棄原本用的方法，這也是一種公開拆解",
+     "title": "How to Read Reversals (and Why I Don't) - Tarot Study",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=SEWm5FE3ubg",
+     "duration": "32:35"
+    },
+    {
+     "name": "占卜倦怠與自我檢視",
+     "en": "Q&A: Biz Advice, Tarot Burnout",
+     "kind": "concept",
+     "target": "長期執業的自我修正",
+     "dose": "英文",
+     "title": "Q&A: Biz Advice, Tarot Burnout and Dealing with Narcissists",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=T0SdWxT_TAg",
+     "duration": "47:28"
+    },
+    {
+     "name": "講師公開拆解自己解錯個案的中文教材",
+     "kind": "reading",
+     "target": "中文圈的錯誤拆解示範",
+     "dose": "",
+     "title": null,
+     "channel": null,
+     "url": null,
+     "duration": null,
+     "note": "以「解錯」「失準」「檢討」「錯誤」搜尋 23 個頻道、6,212 支影片的離線池全數零命中。中文塔羅教學頻道的內容幾乎全是成功示範，找不到任何一支公開拆解自己解錯個案的影片——這個空白本身就說明了課綱為什麼把「講師自己解錯的公開拆解」列為全課最重要的一小時。此格誠實留空，作業改以學習者自己的日誌為素材。"
+    }
+   ]
+  },
+  {
+   "id": "ch4-u11",
+   "name": "定價、時長與服務形式",
+   "type": "practice",
+   "week": "W29",
+   "assessment": "寫出你的定價、單次時長、服務形式與招生說明。招生說明必須明寫「本服務不具備預測未來的能力」——這是課綱 §7 的非協商條款。",
+   "prereq": [
+    "ch4-u10"
+   ],
+   "tight": [
+    "執業能力：完整的晤談與檢討能力"
+   ],
+   "weak": [
+    "執業能力：有可執行的收費與服務設計"
+   ],
+   "lesson": {
+    "title": "181. Launching Your Heart-Centred Business",
+    "channel": "Kelly-Ann Maddox",
+    "url": "https://www.youtube.com/watch?v=NzhZDJonqcI",
+    "duration": "20:39",
+    "why": "中文圈找不到任何一支談塔羅定價與接案的教學影片（「收費」「定價」「接案」在 6,212 支的池中全數零命中）。這支是最接近的英文材料，處理的是「怎麼在不誇大能力的前提下收費」這個核心問題。"
+   },
+   "drills": [
+    {
+     "name": "線上經營一份身心靈事業",
+     "en": "Running a Heart-Centred Spiritual Business Online",
+     "kind": "concept",
+     "target": "線上服務的實務",
+     "dose": "英文",
+     "title": "309. Running a Heart-Centred Spiritual Business Online",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=LHnZhUBfN-c",
+     "duration": "30:55"
+    },
+    {
+     "name": "塔羅事業問答",
+     "en": "Q&A | Tarot Business",
+     "kind": "concept",
+     "target": "實際問題的回答",
+     "dose": "英文",
+     "title": "Q&A | Tarot Business, Queer Pride, Thoughts on Veganism..",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=QztPIbSNMWw",
+     "duration": "38:34"
+    },
+    {
+     "name": "談錢這件事（重看）",
+     "en": "Tea & Tarot: Dealing with Money Matters",
+     "kind": "concept",
+     "target": "收費的心理障礙",
+     "dose": "W23 看過",
+     "title": "41. Tea & Tarot: Dealing with Money Matters",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=xPhW3VzzBaE",
+     "duration": "25:02"
+    },
+    {
+     "name": "倦怠、耗竭與工作量",
+     "en": "Tea & Tarot: Burnout, Exhaustion, Stress and Overwhelm",
+     "kind": "concept",
+     "target": "接案量的上限",
+     "dose": "英文。定價太低的直接後果是接太多案，接太多案的後果是這支影片",
+     "title": "Tea & Tarot: Burnout, Exhaustion, Stress and Overwhelm!",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=r6IO5LUPCgc",
+     "duration": "28:48"
+    },
+    {
+     "name": "下班後的職業解讀者",
+     "en": "High Quality Solitude + Self-Care | Off-Duty Professional",
+     "kind": "concept",
+     "target": "工作與生活的分界",
+     "dose": "英文",
+     "title": "High Quality Solitude + Self-Care | Off-Duty Professional Cardslinger",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=3kkIFo2jVI0",
+     "duration": "40:20"
+    }
+   ]
+  },
+  {
+   "id": "ch4-u12",
+   "name": "回饋機制與進修路徑",
+   "type": "practice",
+   "week": "W29–30",
+   "assessment": "結業成果：設計你的回饋機制（追蹤問卷與三個月回訪的具體題目），完成一次完整解讀評測錄影，並重聽 W6 那份錄音。畢業門檻是量表平均 ≥ 3 且倫理項 ≥ 4，加上 50 篇含回填的解讀日誌。",
+   "prereq": [
+    "ch4-u11"
+   ],
+   "tight": [
+    "執業能力：完整的執業設計",
+    "50 篇解讀日誌"
+   ],
+   "weak": [
+    "執業能力：有回饋迴路與進修方向",
+    "完成三十週課程"
+   ],
+   "lesson": {
+    "title": "63. Trainee Tarot Part 10: Recommendations & Resources",
+    "channel": "Kelly-Ann Maddox",
+    "url": "https://www.youtube.com/watch?v=RUEVLRXPl6U",
+    "duration": "28:42",
+    "why": "Kelly-Ann 十集入門系列的最後一集，本課從 W1 用到 W30。用它收尾很合適：一門課的結束應該是指出下一批資源在哪裡，而不是宣稱你已經學完了。🔓 本週發還全部速查表——它現在是參考書，不是拐杖。"
+   },
+   "drills": [
+    {
+     "name": "一個職業解讀者的完整心路（第三次重看）",
+     "en": "My COMPLETE Tarot Journey",
+     "kind": "concept",
+     "target": "十年後回頭看的視角",
+     "dose": "英文。你才走了三十週，這支講的是三十週之後的路",
+     "title": "My COMPLETE Tarot Journey | Mistakes, Lessons and the Evolution of My Practice",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=UBdRKWE8X5w",
+     "duration": "52:24"
+    },
+    {
+     "name": "延伸書單：托特系統",
+     "en": "Recommended Books on the Book of Thoth Tarot deck",
+     "kind": "primer",
+     "target": "系統派的進修方向",
+     "dose": "英文。W22 看過。想往對應系統深入的人走這條",
+     "title": "Recommended Books on the Book of Thoth Tarot deck",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=-fir49Qf54g",
+     "duration": "9:59"
+    },
+    {
+     "name": "怎麼挑塔羅書",
+     "kind": "primer",
+     "target": "中文書單的判斷標準",
+     "dose": "本課從頭到尾沒有指定教科書，這支給你自己挑書的標準",
+     "title": "市面上塔羅書籍要怎麼挑選？新手要選什麼塔羅書？｜塔羅牌小教室＃10",
+     "channel": "Yoko 靈魂走讀",
+     "url": "https://www.youtube.com/watch?v=jfzk8Vf88AQ",
+     "duration": "9:20"
+    },
+    {
+     "name": "強化直覺（第三次重看）",
+     "en": "Strengthening Intuition for Tarot Readers",
+     "kind": "concept",
+     "target": "三十週後的直覺是什麼",
+     "dose": "W2 第一次、W22 第二次、現在第三次。同一支影片你聽到的東西變了多少，就是這門課給你的東西",
+     "title": "154. Strengthening Intuition for Tarot Readers",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=b6c7k3MMIQA",
+     "duration": "18:39"
+    }
+   ]
+  }
+ ]
+}

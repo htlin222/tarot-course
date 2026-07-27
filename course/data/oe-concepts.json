@@ -1,0 +1,158 @@
+{
+ "conditions": [
+  {
+   "unit": "concept-1",
+   "name": "塔羅的起源：十五世紀義大利，不是古埃及",
+   "evidence_grade": "debunked",
+   "summary": "塔羅是十五世紀義大利發明的紙牌遊戲（tarocchi），現存最早的實物與帳冊紀錄都指向 1440 年代的米蘭與費拉拉宮廷。埃及起源說出自 1781 年 Antoine Court de Gébelin 的《原始世界》（Le Monde primitif），是一個沒有任何史料支持的推測——他本人不懂古埃及文，而羅塞塔石碑要到 1799 年才出土、1822 年才被商博良解讀。換句話說，這個「古埃及智慧」的說法提出時，沒有任何人讀得懂古埃及文。",
+   "origin": "1781 年 Antoine Court de Gébelin 在《原始世界》第八卷提出，隨後由 Etteilla 商業化推廣，十九世紀經法國神祕學圈傳入英國。",
+   "documented": "十五世紀義大利宮廷的紙牌訂製紀錄、現存的 Visconti-Sforza 牌組實物、以及 tarocchi 作為一種吃墩遊戲的規則文獻。這一段是有實物與文書可考的。",
+   "invented": "埃及起源、吉普賽傳播、失傳祭司典籍——全部是十八世紀末的浪漫想像，沒有任何一項有史料支持。",
+   "why_still_useful": "知道這件事不會讓塔羅變得沒用，但會改變你怎麼講它。一個說「這是十五世紀的紙牌遊戲，後來被賦予象徵意義」的解讀者，跟一個說「這是失傳的埃及智慧」的解讀者，對來訪者的誠實程度是不同的。",
+   "red_flags": [
+    "「塔羅源自古埃及《托特之書》」——沒有任何這本書存在的證據",
+    "「吉普賽人從埃及帶來塔羅」——羅姆人源自印度北部，非埃及；且時間上晚於義大利牌組",
+    "「塔羅有數千年歷史」——最早實物為 1440 年代",
+    "「大牌是古代密教的入會圖像」——大牌最初是遊戲中的王牌（trionfi）"
+   ],
+   "caveats": "本課程教的所有對應系統都建立在這副十五世紀的義大利牌上，但那些對應本身大多是十九世紀末才加上去的。兩者的年代必須分開講。",
+   "citations": [
+    {
+     "doi": "10.30965/9783846749340_004",
+     "title": "Allegorie statt Empirie „Du Jeu des Tarots“. Antoine Court de Gébelins Tarot-Essai im Kontext seines Werkes „Du Monde Primitif“",
+     "journal": "Tarot",
+     "year": 2010,
+     "url": "https://doi.org/10.30965/9783846749340_004",
+     "design": "conceptual-analysis",
+     "takeaway": "直接分析 Court de Gébelin 1781 年那篇文章的論證方式，指出他用的是寓意詮釋而非經驗證據。"
+    },
+    {
+     "doi": "10.3406/dhs.1992.1880",
+     "title": "Le Monde primitif d'Antoine Court de Gébelin, ou le rêve d'une encyclopédie solitaire",
+     "journal": "Dix-huitième Siècle",
+     "year": 1992,
+     "url": "https://doi.org/10.3406/dhs.1992.1880",
+     "design": "case-study",
+     "takeaway": "把《原始世界》放回十八世紀啟蒙百科全書的脈絡，說明它的方法論在當時就已經是異數。"
+    },
+    {
+     "doi": "10.53656/his2024-4-5-tar",
+     "title": "Historical and Cultural Roots of Tarot Cards. Analysis of Origin and Evolution",
+     "journal": "Istoriya-History",
+     "year": 2024,
+     "url": "https://doi.org/10.53656/his2024-4-5-tar",
+     "design": "systematic-review",
+     "takeaway": "近年的起源說整理，逐一檢視各種起源主張的證據基礎。"
+    },
+    {
+     "doi": "10.2307/j.ctv36xvt95.6",
+     "title": "A Brief History of Cards and Cartomancy",
+     "journal": "Cartomancy and Tarot in Film",
+     "year": 2016,
+     "url": "https://doi.org/10.2307/j.ctv36xvt95.6",
+     "design": "conceptual-analysis",
+     "takeaway": "紙牌與占卜用途分離的歷史：牌先存在，占卜用途是後來才被加上去的。"
+    }
+   ]
+  },
+  {
+   "unit": "concept-2",
+   "name": "生命之樹、旬星、希伯來字母：全部出自黃金黎明",
+   "evidence_grade": "constructed",
+   "summary": "本課 W19–W21 教的三套對應系統——十個質點對數字牌、三十六旬星對小牌 2–10、二十二個希伯來字母對大牌——全部出自 1888 年成立的黃金黎明結社（Hermetic Order of the Golden Dawn）。它們不是塔羅的本源，而是一群維多利亞時代的英國人把既有的猶太卡巴拉、希臘化時期的旬星占星學、與文藝復興的基督教卡巴拉，疊到一副義大利紙牌上的結果。這個疊加設計得極為精巧，但它就是一次設計。",
+   "origin": "1888 年黃金黎明結社的內部教材（Book T），後經 A. E. Waite 與 Aleister Crowley 兩條路線公開化，成為現代塔羅對應系統的共同基礎。",
+   "documented": "黃金黎明的成立年代、成員名單、內部文件與儀式流程都有完整的檔案研究可考。Liber 777 這份對應總表也是一份可查證的出版品。",
+   "invented": "「這些對應是古代密傳」這個框架。實際上每一組對應都能追到具體的人、具體的年代、具體的編纂決定——包括正義與力量的編號互換，那是 Waite 為了讓大牌對上星座順序而做的調整。",
+   "why_still_useful": "一個系統不必古老才有用。這套對應把 78 張牌從需要死背變成可以推導，這件事本身就有價值——它是設計良好的助憶結構。問題不在於它是被發明的，而在於把發明講成祕傳：一旦學生以為自己學的是失傳千年的智慧，就失去了質疑它、修改它、在它失效時關掉它的能力。",
+   "red_flags": [
+    "「卡巴拉塔羅是猶太密傳」——猶太卡巴拉學者的研究裡沒有塔羅",
+    "「旬星對應自古就存在於塔羅」——旬星本身很古老，但它跟塔羅小牌的配對是 1888 年之後的事",
+    "「希伯來字母對應是塔羅的原始設計」——二十二這個數字先存在於字母表，大牌被配上去"
+   ],
+   "caveats": "本課完整教授這三套系統，並且認為它們值得學——但每一次都會標明年代與來源。W22 有一整個單元在教「何時該關掉所有對應、只讀圖」，那個單元存在的前提就是你知道這些對應是人做出來的。",
+   "citations": [
+    {
+     "doi": "10.4324/9781315745916-29",
+     "title": "The Hermetic Order of the Golden Dawn",
+     "journal": "The Occult World",
+     "year": 2014,
+     "url": "https://doi.org/10.4324/9781315745916-29",
+     "design": "systematic-review",
+     "takeaway": "黃金黎明的成立、教材體系與影響的學術整理，是這個結社最主流的參考文獻之一。"
+    },
+    {
+     "doi": "10.1163/1873-8338_dgwe_dgwe_162",
+     "title": "Hermetic Order of the Golden Dawn",
+     "journal": "Dictionary of Gnosis &amp; Western Esotericism",
+     "year": 2006,
+     "url": "https://doi.org/10.1163/1873-8338_dgwe_dgwe_162",
+     "design": "conceptual-analysis",
+     "takeaway": "西方神祕學標準工具書的條目，界定黃金黎明在整個神祕學史中的位置與年代。"
+    },
+    {
+     "doi": "10.1017/cbo9781139027649.014",
+     "title": "Christian Kabbalah",
+     "journal": "The Cambridge Handbook of Western Mysticism and Esotericism",
+     "year": 2016,
+     "url": "https://doi.org/10.1017/cbo9781139027649.014",
+     "design": "systematic-review",
+     "takeaway": "基督教卡巴拉如何從猶太傳統中被取用並改造——這正是黃金黎明所繼承的那一條線，而非猶太卡巴拉本身。"
+    },
+    {
+     "doi": "10.1093/ref:odnb/53860",
+     "title": "Waite, Arthur Edward (1857–1942), mystic and historian of occultism",
+     "journal": "Oxford Dictionary of National Biography",
+     "year": 2004,
+     "url": "https://doi.org/10.1093/ref:odnb/53860",
+     "design": "case-study",
+     "takeaway": "牛津國家人物傳記大辭典的 Waite 條目，確立他的生卒年與在黃金黎明中的實際角色。"
+    }
+   ]
+  },
+  {
+   "unit": "concept-3",
+   "name": "「愚人之旅」是 1960 年代的教學框架",
+   "evidence_grade": "modern",
+   "summary": "把二十二張大牌讀成愚人從 0 走到 21 的一趟成長旅程，這個框架由 Eden Gray 在 1960 年代的通俗塔羅書中提出並推廣，不是古代傳統，黃金黎明的教材裡也沒有。它是二十世紀中葉的教學發明——而且是一個非常好的教學發明，本課照樣使用它，只是會說清楚它幾歲。",
+   "origin": "Eden Gray 於 1960 年代的通俗塔羅著作，隨後成為英語與中文塔羅教學的預設敘事框架。",
+   "documented": "大牌在十五世紀作為遊戲王牌（trionfi）的功能與排序，以及各地牌組排序不一致這件事——如果大牌本來就是一趟有次序的旅程，排序不會各地不同。",
+   "invented": "「旅程」這個敘事本身，以及把愚人當成主角、其餘二十一張當成他遇到的階段這個讀法。",
+   "why_still_useful": "它把二十二張零散的圖像變成一條可記憶的線，對初學者極為有效。本課 W9–W11 大量使用這個框架，同時要求學生知道它的年代——因為一旦你以為這是古代設計，你就不會注意到它其實解釋不了某些牌的位置。",
+   "red_flags": [
+    "「愚人之旅是塔羅的原始結構」——1960 年代的框架",
+    "「大牌的順序有神聖意義」——早期牌組的大牌排序各地不同",
+    "「愚人編號 0 是因為它代表虛無」——早期牌組的愚人根本沒有編號"
+   ],
+   "caveats": "本課的大牌單元（W9–W11）完全建立在這個框架上，因為它好用。但每次使用都會註明它是二十世紀的產物。",
+   "citations": [
+    {
+     "doi": "10.2307/j.ctv36xvt95.6",
+     "title": "A Brief History of Cards and Cartomancy",
+     "journal": "Cartomancy and Tarot in Film",
+     "year": 2016,
+     "url": "https://doi.org/10.2307/j.ctv36xvt95.6",
+     "design": "conceptual-analysis",
+     "takeaway": "追溯塔羅象徵意義的層層疊加，說明二十世紀通俗出版品在其中的角色。"
+    },
+    {
+     "doi": "10.5040/9780755603459.ch-014",
+     "title": "‘Disoriented Agnosticism’: Reading the Tarot",
+     "journal": "Cultural Passions",
+     "year": 2013,
+     "url": "https://doi.org/10.5040/9780755603459.ch-014",
+     "design": "conceptual-analysis",
+     "takeaway": "當代塔羅實踐如何在不主張形上學真理的前提下運作——這正是本課採取的立場。"
+    },
+    {
+     "doi": "10.71294/ers.2021.03",
+     "title": "Tarot and Card Reading in Glastonbury",
+     "journal": "Essays on Religious Studies",
+     "year": 2021,
+     "url": "https://doi.org/10.71294/ers.2021.03",
+     "design": "case-study",
+     "takeaway": "當代解讀者實際使用的敘事框架田野觀察，可以看到教科書框架與現場實踐的落差。"
+    }
+   ]
+  }
+ ]
+}

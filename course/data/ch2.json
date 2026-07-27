@@ -1,0 +1,1436 @@
+{
+ "chapter": "CH2",
+ "title": "讀得準",
+ "units": [
+  {
+   "id": "ch2-u1",
+   "name": "十階敘事弧：數字 1–10 完整版",
+   "type": "foundation",
+   "week": "W7",
+   "assessment": "不看筆記說出十個階段的名字與順序：種子→分化→綜合→穩定→危機→調和→考驗→動能→極致→溢出。再任選一個牌組，用這條弧線把一到十講成一個故事。",
+   "prereq": [
+    "ch1-u9"
+   ],
+   "tight": [
+    "數字階段的三個錨點 1／5／10",
+    "四元素：四個牌組的體感"
+   ],
+   "weak": [
+    "數字階段：十個階段的完整敘事弧",
+    "知道十階背後埋著一個古老的十階結構"
+   ],
+   "lesson": {
+    "title": "【塔羅教學】如何解讀78張塔羅牌系列\"塔羅牌義\"40張數字牌完整解讀",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=3TiXqwMGXRk",
+    "duration": "39:52",
+    "why": "一次把 40 張數字牌走完，你會親眼看到同一個數字在四個牌組怎麼變臉。W4 刻意只給三個錨點，就是為了讓這一支的對比效果最大。"
+   },
+   "drills": [
+    {
+     "name": "78 張牌的三十分鐘全景",
+     "kind": "concept",
+     "target": "十階在整副牌中的位置",
+     "dose": "先看一次不求記住，只求看見結構",
+     "title": "如何在30分鐘解讀全部78張塔羅牌教學！比你想的還簡單｜森森",
+     "channel": "森森生命靈數",
+     "url": "https://www.youtube.com/watch?v=bu-vp8yEOAE",
+     "duration": "37:39"
+    },
+    {
+     "name": "權杖組全十四張",
+     "en": "Suit of Wands: Meanings of All 14 Cards",
+     "kind": "walk",
+     "target": "火元素走完十階",
+     "dose": "英文。四個牌組各一支，這是第一支",
+     "title": "SUIT OF WANDS: MEANINGS OF ALL 14 CARDS",
+     "channel": "MOON SCARAB",
+     "url": "https://www.youtube.com/watch?v=H-R3vB3KEOo",
+     "duration": "22:37"
+    },
+    {
+     "name": "聖杯組全十四張",
+     "en": "Suit of Cups: Meanings of All 14 Cards",
+     "kind": "walk",
+     "target": "水元素走完十階",
+     "dose": "跟上一支並排看，同一個十階、不同的元素質地",
+     "title": "SUIT OF CUPS: MEANINGS OF ALL 14 CARDS",
+     "channel": "MOON SCARAB",
+     "url": "https://www.youtube.com/watch?v=2iGroVqRQt8",
+     "duration": "25:30"
+    },
+    {
+     "name": "寶劍組全十四張",
+     "en": "Suit of Swords: Meanings of All 14 Cards",
+     "kind": "walk",
+     "target": "風元素走完十階",
+     "dose": "",
+     "title": "SUIT OF SWORDS: MEANINGS OF ALL 14 CARDS",
+     "channel": "MOON SCARAB",
+     "url": "https://www.youtube.com/watch?v=EoBllmcecV8",
+     "duration": "21:24"
+    },
+    {
+     "name": "錢幣組全十四張",
+     "en": "Suit of Pentacles: Meanings of All 14 Cards",
+     "kind": "walk",
+     "target": "土元素走完十階",
+     "dose": "四支看完，你手上就有一張 4×10 的完整地圖，W8 要用",
+     "title": "SUIT OF PENTACLES: MEANINGS OF ALL 14 CARDS",
+     "channel": "MOON SCARAB",
+     "url": "https://www.youtube.com/watch?v=X1l5nynrdF8",
+     "duration": "19:41"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u2",
+   "name": "為何「四」穩定而「八」躁動",
+   "type": "foundation",
+   "week": "W7",
+   "assessment": "解釋為什麼四張「四」都帶著某種停下來的質地，而四張「八」都帶著某種動起來的質地。再解釋為什麼四張「五」的面貌差異，比四張「四」的差異大得多。",
+   "prereq": [
+    "ch2-u1"
+   ],
+   "tight": [
+    "數字階段：十階敘事弧"
+   ],
+   "weak": [
+    "能解釋數字之間的節奏差異",
+    "四界與十階：知道十階對應一個結構（伏筆）"
+   ],
+   "lesson": {
+    "title": "【塔羅教學】如何解讀78張塔羅牌系列\"塔羅牌義\"22張大牌完整解讀",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=rB19Ft5C6iQ",
+    "duration": "53:58",
+    "why": "本課把大牌排在 W9–11，但這一支先放在這裡當全景圖——你需要先看過一次大牌，才知道 W9 開始的模板要往哪裡填。"
+   },
+   "drills": [
+    {
+     "name": "塔羅 101：78 張牌解全集",
+     "kind": "concept",
+     "target": "另一套講法的十階",
+     "dose": "簡體中文。刻意讓你聽到不同派別怎麼講同一件事",
+     "title": "【塔罗101】78张牌解全集(下），你想了解的都在这里！|塔罗牌教学|小阿卡纳",
+     "channel": "小曼聊财经",
+     "url": "https://www.youtube.com/watch?v=geAZ8wq23hI",
+     "duration": "41:06"
+    },
+    {
+     "name": "不背牌義的秘訣",
+     "kind": "concept",
+     "target": "從記憶轉向推導的心態",
+     "dose": "W8 就要收走小牌速查表了，這支是心理準備",
+     "title": "如何學習塔羅牌，心態改變你的命運，不背牌義的秘訣，不用逆位會準嗎？自學塔羅，從0開始學塔羅",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=5dYA2h-BfdM",
+     "duration": "7:38"
+    },
+    {
+     "name": "小牌背後的星座與行星",
+     "en": "Minor Arcana Secrets: Star Signs & Planetary Powers",
+     "kind": "primer",
+     "target": "占星對應的第二滴水",
+     "dose": "英文。一樣只要知道「有這回事」，W21 才會真的用到。這是 AST 節點的漸進滴灌，不必聽懂",
+     "title": "Minor Arcana Secrets: Star Signs & Planetary Powers Explained",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=LKtXnAWeZMA",
+     "duration": "32:53"
+    },
+    {
+     "name": "塔羅自學攻略",
+     "kind": "concept",
+     "target": "自學者到這裡該有的節奏",
+     "dose": "",
+     "title": "塔羅牌教學-簡單學塔羅系列 塔羅自學攻略",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=_9P255cTb1c",
+     "duration": "9:05"
+    },
+    {
+     "name": "金幣六：中段數字的曖昧",
+     "kind": "walk",
+     "target": "「六」為什麼不是單純的好",
+     "dose": "六是調和，但調和裡有權力關係。這支把它講得很清楚",
+     "title": "【塔羅教學】金幣6 -像極了愛情...的中段",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=amzP-l4N8WU",
+     "duration": "13:35"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u3",
+   "name": "推導引擎啟動：數字 × 元素 = 40 張",
+   "type": "bottleneck",
+   "week": "W8",
+   "assessment": "隨機抽一張小牌，不查任何資料，用「這個數字的階段 × 這個元素的質地」當場推導出牌義。連續十張有七張推得出來，才算引擎發動。",
+   "prereq": [
+    "ch1-u8",
+    "ch2-u1",
+    "ch2-u2"
+   ],
+   "tight": [
+    "四元素：四個牌組的體感",
+    "數字階段：十階敘事弧"
+   ],
+   "weak": [
+    "小牌推導：不查書推出 40 張小牌",
+    "從記憶模式切換到推導模式"
+   ],
+   "scaffold": "🔒 本週收回小牌速查表，改發推導路徑卡。事前已在 W1 公告，這不是懲罰——你已經有能力了，表格只會讓你繼續依賴它。",
+   "lesson": {
+    "title": "不背牌義也能解牌？公開我的邏輯解牌公式",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=TpY3pEJQpVk",
+    "duration": "114:39",
+    "why": "全課的樞紐週配全課最長的一支主課。這支示範的正是「不查表也能推」的完整思路，是收走速查表這個動作的理論依據。分兩三次看完沒關係。"
+   },
+   "drills": [
+    {
+     "name": "元素與數字在小牌中的交會（重看）",
+     "en": "Elements & Numbers in the Minor Arcana",
+     "kind": "concept",
+     "target": "推導公式的英文版",
+     "dose": "W4 看過一次，那時看不懂是正常的。現在再看一次，你會發現整支都看得懂了——這就是進度",
+     "title": "46: Trainee Tarot Part 4: Elements & Numbers in the Minor Arcana",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=kLThWQ8uYaI",
+     "duration": "30:50"
+    },
+    {
+     "name": "解牌思維（第二集）",
+     "kind": "concept",
+     "target": "推導時腦中的運算順序",
+     "dose": "",
+     "title": "塔羅解牌思維(第二集)/解牌重要觀念",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=u0z2gJbTYP8",
+     "duration": "25:22"
+    },
+    {
+     "name": "解牌教學：推導的實際操作",
+     "kind": "reading",
+     "target": "看別人怎麼當場推",
+     "dose": "注意講者卡住的時候怎麼辦——那才是重點",
+     "title": "塔羅解牌教學(課程試看)",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=p1OuuSOrCTM",
+     "duration": "9:45"
+    },
+    {
+     "name": "用推導處理事業問題",
+     "kind": "reading",
+     "target": "把推導用在真實提問",
+     "dose": "",
+     "title": "塔羅牌入門教學，如何占卜事業問題，任何能都能學會塔羅，自己做占卜",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=XU6fodDKGsM",
+     "duration": "15:53"
+    },
+    {
+     "name": "用推導處理感情問題",
+     "kind": "reading",
+     "target": "同一套引擎換一個題型",
+     "dose": "感情題最容易滑回死背關鍵字，注意講者怎麼守住推導",
+     "title": "塔羅教學，如何占卜感情問題？從0開始學塔羅，學習塔羅解決生活問題。",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=9nPJsr5rlwA",
+     "duration": "21:42"
+    },
+    {
+     "name": "用推導發掘天賦與職業方向",
+     "kind": "reading",
+     "target": "長時間的完整示範",
+     "dose": "近一小時，是本週最完整的一次推導演示",
+     "title": "塔羅教學🍀用塔羅牌發掘你的天賦潛能/你適合什麼職業領域",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=wOaLBUpwFAs",
+     "duration": "58:36"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u4",
+   "name": "落差清單：推不出來的那幾張",
+   "type": "bottleneck",
+   "week": "W8",
+   "assessment": "寫出你的個人落差清單——推導結果與速查表明顯對不上的牌。清單要具體到「我推出 X，書上寫 Y，差在這裡」。這份清單 W21 會整份回收使用，寫得潦草的人到時候會後悔。",
+   "prereq": [
+    "ch2-u3"
+   ],
+   "tight": [
+    "小牌推導：能推出多數小牌"
+   ],
+   "weak": [
+    "有一份明確的個人落差清單",
+    "知道哪些牌要等旬星系統才解得漂亮"
+   ],
+   "lesson": {
+    "title": "【塔羅教學】寶劍5 & 恐怖牌比較 (從牌卡圖像學塔羅)",
+    "channel": "Tarot MAX 療.塔羅",
+    "url": "https://www.youtube.com/watch?v=_hjAygwsiHE",
+    "duration": "14:00",
+    "why": "寶劍五是落差清單上最常見的一張：純用「五＝危機 × 風＝想法」推不出圖上那股不光彩的味道。這支把困惑講清楚，但解答要等 W21 的旬星——金星在水瓶。這個懸念是刻意的。"
+   },
+   "drills": [
+    {
+     "name": "權杖九：為什麼是防衛而不是勝利",
+     "kind": "walk",
+     "target": "落差清單常客之一",
+     "dose": "推導說「九＝動能 × 火」，圖上卻是個帶傷戒備的人。記下這個落差",
+     "title": "【塔羅教學】 權杖9 (從牌卡圖像學塔羅)",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=mN-xHL_LIFk",
+     "duration": "14:36"
+    },
+    {
+     "name": "錢幣七：等待為什麼帶著不甘",
+     "kind": "walk",
+     "target": "落差清單常客之二",
+     "dose": "W21 的答案是土星在金牛。現在只要把困惑寫下來",
+     "title": "🌟輕鬆學塔羅🌟金幣七．金幣八🪙五角星偉特系統🌻自律學占卜🔮",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=CYmBG6noIv4",
+     "duration": "33:34"
+    },
+    {
+     "name": "聖杯八：為什麼是主動離開而不是失去",
+     "kind": "walk",
+     "target": "落差清單常客之三",
+     "dose": "「八＝動能 × 水」推不出那個轉身走掉的背影",
+     "title": "☀️輕鬆學塔羅☀️聖杯八",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=tVN1dNwcRmI",
+     "duration": "23:05"
+    },
+    {
+     "name": "學習最強占卜術：重新架構思路",
+     "kind": "concept",
+     "target": "落差出現時該怎麼想",
+     "dose": "落差不是你學壞了，是系統本身有第二層",
+     "title": "塔羅牌教學/學習最強占卜術，重新架構你的人生",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=NTMwSW6KtlM",
+     "duration": "11:21"
+    },
+    {
+     "name": "旬星系統預告：小牌與黃道的對應",
+     "en": "Astrology Meets Tarot: Decans and the Minor Arcana",
+     "kind": "primer",
+     "target": "落差清單的解答在哪裡",
+     "dose": "英文。現在只要看前五分鐘，知道解答存在就好。W21 會完整看完並回收你的清單",
+     "title": "Astrology Meets Tarot: Decans and the Minor Arcana Explained",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=F5-9eidbYZ8",
+     "duration": "37:47"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u5",
+   "name": "愚人 0 與魔術師 I：懸置與顯化",
+   "type": "foundation",
+   "week": "W9",
+   "assessment": "用固定模板講完這兩張牌：圖像 → 元素／數字 → 實務 → 陰影面 → 常見誤讀。五格都要填得出來，特別是陰影面——只講光明面就是還沒學會。",
+   "prereq": [
+    "ch1-u3",
+    "ch2-u3"
+   ],
+   "tight": [
+    "圖像觀察",
+    "小牌推導：推導的習慣已建立"
+   ],
+   "weak": [
+    "大牌原型：能用五格模板拆解一張大牌",
+    "占星基礎：知道每張大牌都掛著一個星體（只點名不解釋）"
+   ],
+   "lesson": {
+    "title": "【塔羅牌自學】魔術師牌義(有字幕)，塔羅教學",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=pOxdLx47fhk",
+    "duration": "9:07",
+    "why": "本課的大牌一律用同一套五格模板走。這支的結構最接近模板，先用它把模板練熟，之後 21 張都套同一個框。"
+   },
+   "drills": [
+    {
+     "name": "愚人之旅：這個框架是誰發明的",
+     "kind": "source",
+     "target": "Eden Gray 的 1960 年代敘事框架",
+     "dose": "重要：愚人之旅不是古代傳統。看的時候請記住這是二十世紀的教學發明，好用但不古老",
+     "title": "輕鬆學塔羅番外篇（金幣九）之大阿爾克納的愚人之旅·自主學習分享影片",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=URrcsvMauJQ",
+     "duration": "45:30"
+    },
+    {
+     "name": "愚人之旅與大阿爾克那",
+     "en": "Trainee Tarot Part 3: The Fool's Journey & The Major Arcana",
+     "kind": "concept",
+     "target": "英文版的同一個框架",
+     "dose": "英文。注意講者有沒有交代這個框架的來歷——多數教學片不會講",
+     "title": "44. Trainee Tarot Part 3: The Fool's Journey & The Major Arcana",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=2LT3wrA-6YM",
+     "duration": "43:45"
+    },
+    {
+     "name": "魔術師（第二種講法）",
+     "kind": "walk",
+     "target": "同一張牌的不同切入",
+     "dose": "兩支並看，找出兩位講者對「顯化」的定義差在哪",
+     "title": "2025塔羅牌教學課程(第四集)魔術師牌意解說",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=9TVaZyQHzRk",
+     "duration": "18:31"
+    },
+    {
+     "name": "22 張大牌全覽",
+     "en": "Major Arcana: Meanings of All 22 Cards",
+     "kind": "walk",
+     "target": "大牌的整體地圖",
+     "dose": "英文。這支在 W9–W11 六個單元都會用到，每次只看對應的段落",
+     "title": "MAJOR ARCANA: MEANINGS OF ALL 22 CARDS",
+     "channel": "MOON SCARAB",
+     "url": "https://www.youtube.com/watch?v=OMJyKsAG-YE",
+     "duration": "37:01"
+    },
+    {
+     "name": "大牌如何映照一條旅程",
+     "en": "The Journey of the Tarot",
+     "kind": "concept",
+     "target": "敘事框架的另一種版本",
+     "dose": "英文。同樣是愚人之旅的變體，同樣是現代發明",
+     "title": "The Journey of the Tarot How Major Arcana Mirrors the Soul",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=kMnOH8nQos8",
+     "duration": "16:41"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u6",
+   "name": "女祭司 II 與皇后 III：兩種陰性",
+   "type": "foundation",
+   "week": "W9",
+   "assessment": "說出女祭司與皇后的差別，不准用「內在／外在」這種萬用句。要具體到「這一張在做什麼，那一張在做什麼」；要具體到「這一張在做什麼，那一張在做什麼」。講不出來就回頭重看 ch2-u5 的五格模板，特別是陰影面那一格。",
+   "prereq": [
+    "ch2-u5"
+   ],
+   "tight": [
+    "大牌原型：五格模板"
+   ],
+   "weak": [
+    "能區辨同一軸線上的兩張大牌"
+   ],
+   "lesson": {
+    "title": "【塔羅牌自學】女祭司牌義(有字幕)，塔羅教學",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=AogzlqD_DW8",
+    "duration": "11:53",
+    "why": "女祭司是最容易被講成玄學的一張。這支守住了可操作的層次，沒有滑進「直覺女神」那類空話。"
+   },
+   "drills": [
+    {
+     "name": "女祭司（第二種講法）",
+     "kind": "walk",
+     "target": "同一張牌的不同切入",
+     "dose": "",
+     "title": "2025塔羅牌教學課程(第六集)女祭司牌意解說",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=v1P_i3rgCIc",
+     "duration": "7:14"
+    },
+    {
+     "name": "皇后",
+     "kind": "walk",
+     "target": "豐盛與滋養的實務面",
+     "dose": "注意「豐盛」怎麼講才不會變成空話",
+     "title": "【塔羅牌自學】皇后牌義(有字幕)，塔羅教學",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=Yzbnp_cKAxA",
+     "duration": "10:44"
+    },
+    {
+     "name": "皇后（第二種講法）",
+     "kind": "walk",
+     "target": "同一張牌的不同切入",
+     "dose": "兩支對照，找出對「皇后的陰影面」的兩種說法",
+     "title": "2025塔羅牌教學課程(第八集)皇后牌意解說",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=jNy_XMqta7w",
+     "duration": "9:28"
+    },
+    {
+     "name": "78 張牌完整教學（大牌段）",
+     "kind": "walk",
+     "target": "第三種講法",
+     "dose": "簡體中文。三種講法聽下來，你會發現大牌的「標準答案」其實沒那麼標準",
+     "title": "【塔罗101】78张牌解全集(下），你想了解的都在这里！|塔罗牌教学|小阿卡纳",
+     "channel": "小曼聊财经",
+     "url": "https://www.youtube.com/watch?v=geAZ8wq23hI",
+     "duration": "41:06"
+    },
+    {
+     "name": "十二星座的基本性格",
+     "kind": "primer",
+     "target": "占星基礎的第三滴水",
+     "dose": "完全沒有占星基礎的人從這裡開始。W21 之前補完就好，不急",
+     "title": "教你閱讀你的星座命盤，太陽上升月亮是什麼意思？(CC字幕）【星座系列】｜小龐老師",
+     "channel": "小龐老師",
+     "url": "https://www.youtube.com/watch?v=MB5MWwKXHsM",
+     "duration": "5:55"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u7",
+   "name": "皇帝 IV 與教皇 V：兩種權威",
+   "type": "foundation",
+   "week": "W9",
+   "assessment": "說出皇帝與教皇這兩種權威的差別——一種靠什麼成立，另一種靠什麼成立。再各講一個現實生活中的例子；再各講一個現實生活中的例子。舉不出例子代表你只記住了關鍵字，模板的「實務」那一格是空的。",
+   "prereq": [
+    "ch2-u6"
+   ],
+   "tight": [
+    "大牌原型：五格模板"
+   ],
+   "weak": [
+    "能區辨結構性權威與傳統性權威"
+   ],
+   "lesson": {
+    "title": "【塔羅牌自學】皇帝牌義(有字幕)，塔羅教學",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=x9aVbPlKrLU",
+    "duration": "11:48",
+    "why": "皇帝的「四」正好呼應 W7 講的穩定態。這支把數字與原型接起來，是驗證你 W7 學得扎不扎實的好機會。"
+   },
+   "drills": [
+    {
+     "name": "皇帝：成功背後的代價",
+     "kind": "walk",
+     "target": "皇帝的陰影面",
+     "dose": "五格模板裡最常被跳過的一格就是陰影面，這支專講它",
+     "title": "【塔羅教學】皇帝牌...成功背後的代價",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=OB223QZD3TI",
+     "duration": "10:53"
+    },
+    {
+     "name": "教皇",
+     "kind": "walk",
+     "target": "傳統、體制與傳承",
+     "dose": "教皇在中文圈常被講成「保守」，注意這支有沒有給出更精確的說法",
+     "title": "【塔羅牌自學】教皇牌義(有字幕)，塔羅教學",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=3PafIZa1V0I",
+     "duration": "12:05"
+    },
+    {
+     "name": "22 張大牌全覽（0–7 段）",
+     "en": "Major Arcana: Meanings of All 22 Cards",
+     "kind": "walk",
+     "target": "英文的對照講法",
+     "dose": "只看前七張的段落",
+     "title": "MAJOR ARCANA: MEANINGS OF ALL 22 CARDS",
+     "channel": "MOON SCARAB",
+     "url": "https://www.youtube.com/watch?v=OMJyKsAG-YE",
+     "duration": "37:01"
+    },
+    {
+     "name": "大牌完整解讀（皇帝與教皇段）",
+     "kind": "walk",
+     "target": "中文的完整對照",
+     "dose": "",
+     "title": "【塔羅教學】如何解讀78張塔羅牌系列\"塔羅牌義\"22張大牌完整解讀",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=rB19Ft5C6iQ",
+     "duration": "53:58"
+    },
+    {
+     "name": "十二宮位在看什麼（上）",
+     "kind": "primer",
+     "target": "占星基礎的第四滴水",
+     "dose": "選看。零占星基礎的人建議在 W21 之前把這支跟下集看完",
+     "title": "占星十二宮位教學（上集）｜一宮到六宮到底在看什麼",
+     "channel": "波德神秘學",
+     "url": "https://www.youtube.com/watch?v=fnbcbwBC5xc",
+     "duration": "35:47"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u8",
+   "name": "戀人 VI 與戰車 VII：選擇與意志",
+   "type": "foundation",
+   "week": "W9",
+   "assessment": "解釋為什麼戀人牌的核心是「選擇」而不是「戀愛」。這是全套牌被誤讀最嚴重的一張，講不出來就是還在背關鍵字；這是全套牌被誤讀最嚴重的一張，講不出來就是還在背關鍵字，回頭把模板的「常見誤讀」那一格補起來。",
+   "prereq": [
+    "ch2-u7"
+   ],
+   "tight": [
+    "大牌原型：五格模板"
+   ],
+   "weak": [
+    "能拆穿一張牌最常見的誤讀"
+   ],
+   "lesson": {
+    "title": "【塔羅牌自學】戀人牌義(有字幕)，塔羅教學",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=t4vwJ1Va6Og",
+    "duration": "8:46",
+    "why": "戀人牌被誤讀成「會有戀情」的比例極高。這支從圖像結構講回「選擇」的本義，正是本課要的推導路徑。"
+   },
+   "drills": [
+    {
+     "name": "戰車",
+     "kind": "walk",
+     "target": "意志與方向的控制",
+     "dose": "戰車的「七」跟四張小牌的「七」是同一種不穩定嗎？想想看",
+     "title": "【塔羅牌自學】戰車牌義(有字幕)，塔羅教學",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=6-WKkhMQsBw",
+     "duration": "6:56"
+    },
+    {
+     "name": "如何占卜感情問題（誤讀防範）",
+     "kind": "reading",
+     "target": "感情題最容易滑進的陷阱",
+     "dose": "注意講者怎麼避免把每張牌都讀成感情訊號",
+     "title": "塔羅教學，如何占卜感情問題？從0開始學塔羅，學習塔羅解決生活問題。",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=9nPJsr5rlwA",
+     "duration": "21:42"
+    },
+    {
+     "name": "22 張大牌全覽（戀人與戰車段）",
+     "en": "Major Arcana: Meanings of All 22 Cards",
+     "kind": "walk",
+     "target": "英文的對照講法",
+     "dose": "",
+     "title": "MAJOR ARCANA: MEANINGS OF ALL 22 CARDS",
+     "channel": "MOON SCARAB",
+     "url": "https://www.youtube.com/watch?v=OMJyKsAG-YE",
+     "duration": "37:01"
+    },
+    {
+     "name": "十二宮位在看什麼（下）",
+     "kind": "primer",
+     "target": "占星基礎的第五滴水",
+     "dose": "選看，接續上一單元的上集",
+     "title": "占星十二宮位教學（下集）｜七宮到十二宮到底在看什麼",
+     "channel": "波德神秘學",
+     "url": "https://www.youtube.com/watch?v=gyz94cji2b4",
+     "duration": "31:50"
+    },
+    {
+     "name": "上升星座決定人生的高度",
+     "kind": "primer",
+     "target": "占星基礎的第六滴水",
+     "dose": "選看。標題比內容誇張，但上升／太陽／月亮的區分講得清楚",
+     "title": "占星學堂｜上升星座決定人生的高度",
+     "channel": "波德神秘學",
+     "url": "https://www.youtube.com/watch?v=uknJZNh3Hmo",
+     "duration": "25:43"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u9",
+   "name": "力量 VIII 與正義 XI：那個編號互換",
+   "type": "system",
+   "week": "W10",
+   "assessment": "說出力量與正義的編號在 RWS 與馬賽系統中為何不同，這個改動是誰做的、哪一年、為了什麼。答不出「黃金黎明」與「星座對應」這兩個關鍵字就是沒學到。",
+   "prereq": [
+    "ch2-u8"
+   ],
+   "tight": [
+    "大牌原型：五格模板"
+   ],
+   "weak": [
+    "知道 RWS 的編號經過改動",
+    "第一次接觸「黃金黎明改造了塔羅」這件事"
+   ],
+   "lesson": {
+    "title": "2025塔羅牌教學課程(第五集)正義牌意解說",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=RHnENfLYGd0",
+    "duration": "13:44",
+    "why": "正義與力量的編號互換是全課第一次正面碰到「這套系統是被設計出來的」。Waite 依黃金黎明的星座對應把力量調成 VIII、正義調成 XI，馬賽系統至今仍是相反的。這件事之所以重要，不是因為哪個對，而是因為它證明編號可以被改——那就表示編號是人訂的。"
+   },
+   "drills": [
+    {
+     "name": "力量：綠野仙蹤裡的膽小獅子",
+     "kind": "walk",
+     "target": "力量牌的柔性面",
+     "dose": "力量不是戰車。兩張牌的「控制」不同源",
+     "title": "【塔羅教學】力量，綠野仙蹤裡的膽小獅子？",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=iQy2VExJ--g",
+     "duration": "11:56"
+    },
+    {
+     "name": "RWS 與托特牌的系統比較",
+     "en": "Comparing the Rider-Waite Smith and Thoth Tarot decks",
+     "kind": "source",
+     "target": "兩套系統的取捨差異",
+     "dose": "英文。這支也是 W22 馬賽／托特對照單元的預習",
+     "title": "Comparing the Rider-Waite Smith and Thoth Tarot decks",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=F_lFFu4-0PE",
+     "duration": "6:17"
+    },
+    {
+     "name": "黃金黎明體系的入門",
+     "en": "Beginners Guide to Liber 777",
+     "kind": "source",
+     "target": "對應表的來源文件",
+     "dose": "英文，三分鐘。Liber 777 是所有現代對應系統的總表，CH3 會反覆引用",
+     "title": "Beginners Guide to Liber 777, the basis of the Golden Dawn system",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=FHIQhQhwKrU",
+     "duration": "3:08"
+    },
+    {
+     "name": "22 張大牌全覽（8–14 段）",
+     "en": "Major Arcana: Meanings of All 22 Cards",
+     "kind": "walk",
+     "target": "中段大牌的英文對照",
+     "dose": "",
+     "title": "MAJOR ARCANA: MEANINGS OF ALL 22 CARDS",
+     "channel": "MOON SCARAB",
+     "url": "https://www.youtube.com/watch?v=OMJyKsAG-YE",
+     "duration": "37:01"
+    },
+    {
+     "name": "大牌完整解讀（力量與正義段）",
+     "kind": "walk",
+     "target": "中文的完整對照",
+     "dose": "注意講者用的是哪一種編號，以及有沒有交代原因",
+     "title": "【塔羅教學】如何解讀78張塔羅牌系列\"塔羅牌義\"22張大牌完整解讀",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=rB19Ft5C6iQ",
+     "duration": "53:58"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u10",
+   "name": "隱者、命運之輪、吊人：停頓三張",
+   "type": "foundation",
+   "week": "W10",
+   "assessment": "說出這三張「停頓」的差別：一張是主動退開、一張是無法控制、一張是自願倒掛。三種停頓的主動性程度不同，分得出來才算過；三種停頓的主動性程度不同，分得出來才算過；分不出來就先各自用五格模板拆一次，再並排比較。",
+   "prereq": [
+    "ch2-u9"
+   ],
+   "tight": [
+    "大牌原型：五格模板"
+   ],
+   "weak": [
+    "能區辨三種不同性質的停滯"
+   ],
+   "lesson": {
+    "title": "2025塔羅牌教學課程(第七集)吊人牌意解說",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=i88XdBe9OzY",
+    "duration": "7:51",
+    "why": "吊人是三張停頓裡最違反直覺的一張——自願倒掛。抓住這一張，另外兩張的差異就容易對比出來。"
+   },
+   "drills": [
+    {
+     "name": "命運之輪：是命運之輪還是命暈之輪",
+     "kind": "walk",
+     "target": "不可控的停頓",
+     "dose": "注意講者怎麼處理「命定 vs 能動性」——這是 W23 的主題，這裡先埋線",
+     "title": "【塔羅教學】--命運之輪...是命運之輪 還是 命暈之輪?！ (從牌卡圖像學塔羅)",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=j9_FPMXzRXw",
+     "duration": "15:04"
+    },
+    {
+     "name": "22 張大牌全覽（隱者與命運之輪段）",
+     "en": "Major Arcana: Meanings of All 22 Cards",
+     "kind": "walk",
+     "target": "隱者的英文講法",
+     "dose": "中文圈沒有找到單獨講隱者的優質教學片，用這支的對應段落補",
+     "title": "MAJOR ARCANA: MEANINGS OF ALL 22 CARDS",
+     "channel": "MOON SCARAB",
+     "url": "https://www.youtube.com/watch?v=OMJyKsAG-YE",
+     "duration": "37:01"
+    },
+    {
+     "name": "大牌完整解讀（停頓三張段）",
+     "kind": "walk",
+     "target": "中文的完整對照",
+     "dose": "",
+     "title": "【塔羅教學】如何解讀78張塔羅牌系列\"塔羅牌義\"22張大牌完整解讀",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=rB19Ft5C6iQ",
+     "duration": "53:58"
+    },
+    {
+     "name": "78 張牌的三十分鐘全景（大牌段）",
+     "kind": "walk",
+     "target": "第三種講法",
+     "dose": "",
+     "title": "如何在30分鐘解讀全部78張塔羅牌教學！比你想的還簡單｜森森",
+     "channel": "森森生命靈數",
+     "url": "https://www.youtube.com/watch?v=bu-vp8yEOAE",
+     "duration": "37:39"
+    },
+    {
+     "name": "隱者的單張深度解析",
+     "kind": "walk",
+     "target": "退隱與內省的實務讀法",
+     "dose": "",
+     "title": null,
+     "channel": null,
+     "url": null,
+     "duration": null,
+     "note": "查過 @widetree_tarot 的「牌義」與「2025 塔羅牌教學課程」兩個完整系列、@TarotMAX 的單張教學系列、@starlight76682、@YokoTarot、@幸福療心室，中文圈找不到專講隱者的教學影片（搜尋「隱者」在 6,212 支的頻道池中零命中）。隱者、惡魔兩張是中文教學內容的明顯缺口。本單元以 MOON SCARAB 的全覽片對應段落替代，此格誠實留空。"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u11",
+   "name": "死神 XIII 與節制 XIV：去污名化教學",
+   "type": "ethics",
+   "week": "W10",
+   "assessment": "演練一次：來訪者抽到死神牌並明顯緊張，你要在三十秒內把它講清楚且不製造恐懼。講完對方要能複述你的意思，而不是只記得「不是壞事啦」。",
+   "prereq": [
+    "ch2-u10",
+    "ch1-u11"
+   ],
+   "tight": [
+    "大牌原型：五格模板",
+    "執業倫理：四條紅線"
+   ],
+   "weak": [
+    "能處理最容易嚇到來訪者的牌",
+    "把去污名化當成倫理問題而不是話術問題"
+   ],
+   "lesson": {
+    "title": "【塔羅教學】 死神-最常被誤解的死神牌",
+    "channel": "Tarot MAX 療.塔羅",
+    "url": "https://www.youtube.com/watch?v=XlZktpU1nzM",
+    "duration": "11:25",
+    "why": "死神與塔是解讀現場最常引發恐慌的兩張。這不只是牌義問題，是倫理問題——講錯會真的傷到人，所以本單元的類型標成倫理而非基礎。"
+   },
+   "drills": [
+    {
+     "name": "如何理解死神牌：聽一次你就懂",
+     "kind": "walk",
+     "target": "簡短有力的講法範本",
+     "dose": "四分鐘。把這支的說法背下來，當作你的標準應對",
+     "title": "『塔羅牌教學』如何理解死神牌？聽一次你就懂",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=_iciQbt4_JE",
+     "duration": "3:52"
+    },
+    {
+     "name": "死神牌的第三種講法",
+     "kind": "walk",
+     "target": "同一張牌的不同語氣",
+     "dose": "比較三支的語氣差異，挑一種你講得出口的",
+     "title": "#塔羅牌簡單教學：死神牌",
+     "channel": "波德神秘學",
+     "url": "https://www.youtube.com/watch?v=IHc8JpuNJ6w",
+     "duration": "3:35"
+    },
+    {
+     "name": "節制：隱藏最多祕密的一張",
+     "kind": "walk",
+     "target": "節制的調和機制",
+     "dose": "節制緊接死神，是整組大牌的轉折。它的「調和」跟數字六的調和是同一件事嗎？",
+     "title": "【塔羅教學】節制牌 -隱藏最多祕密的一張塔羅牌",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=pjNSdE9XO70",
+     "duration": "11:51"
+    },
+    {
+     "name": "如何傳達壞消息",
+     "en": "How to Give Querents Bad News",
+     "kind": "concept",
+     "target": "誠實與不製造恐懼之間",
+     "dose": "英文。這支在 W25 的諮商技巧單元會再用一次，那時會講得更細",
+     "title": "How to Give Querents Bad News! | Tips for Honest, Ethical Card Reading",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=UaskbTwlVgM",
+     "duration": "31:22"
+    },
+    {
+     "name": "把選擇權還給來訪者（重看）",
+     "en": "Empowering Your Tarot Querent",
+     "kind": "concept",
+     "target": "去污名化的底層原則",
+     "dose": "W5 看過。抽到死神時最容易犯的錯就是替對方下定論——這支講的正是相反的做法",
+     "title": "32. Empowering Your Tarot Querent",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=vZdEM_ugrVs",
+     "duration": "19:21"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u12",
+   "name": "惡魔 XV 與塔 XVI：成癮與崩塌",
+   "type": "ethics",
+   "week": "W11",
+   "assessment": "說出惡魔牌的鎖鏈為什麼是鬆的，以及這個圖像細節怎麼改變你的解讀方向。再演練一次塔牌的去污名化說法；再演練一次塔牌的去污名化說法。這一格連著 ch2-u11 的倫理要求，兩張牌的講法要能一口氣說完。",
+   "prereq": [
+    "ch2-u11"
+   ],
+   "tight": [
+    "大牌原型：五格模板",
+    "去污名化的講法"
+   ],
+   "weak": [
+    "能從次要圖像細節翻轉整張牌的解讀"
+   ],
+   "scaffold": "🔒 本週收回大牌速查表。你已經有五格模板可以推導了，表格從這裡開始只會妨礙你。",
+   "lesson": {
+    "title": "MAJOR ARCANA: MEANINGS OF ALL 22 CARDS",
+    "channel": "MOON SCARAB",
+    "url": "https://www.youtube.com/watch?v=OMJyKsAG-YE",
+    "duration": "37:01",
+    "why": "惡魔與塔在中文教學頻道幾乎沒有單張深度解析（在 6,212 支的頻道池中「惡魔」零命中）。這支的對應段落是目前找得到最扎實的講法，且特別點出惡魔頸上的鎖鏈是鬆的——那是整張牌的關鍵。"
+   },
+   "drills": [
+    {
+     "name": "大牌完整解讀（惡魔與塔段）",
+     "kind": "walk",
+     "target": "中文的對照講法",
+     "dose": "",
+     "title": "【塔羅教學】如何解讀78張塔羅牌系列\"塔羅牌義\"22張大牌完整解讀",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=rB19Ft5C6iQ",
+     "duration": "53:58"
+    },
+    {
+     "name": "78 張牌全景（惡魔與塔段）",
+     "kind": "walk",
+     "target": "第三種講法",
+     "dose": "",
+     "title": "如何在30分鐘解讀全部78張塔羅牌教學！比你想的還簡單｜森森",
+     "channel": "森森生命靈數",
+     "url": "https://www.youtube.com/watch?v=bu-vp8yEOAE",
+     "duration": "37:39"
+    },
+    {
+     "name": "愚人之旅與大阿爾克那（後段）",
+     "en": "Trainee Tarot Part 3: The Fool's Journey & The Major Arcana",
+     "kind": "concept",
+     "target": "英文的敘事框架",
+     "dose": "W9 看過前段，這次看後段的 15–21",
+     "title": "44. Trainee Tarot Part 3: The Fool's Journey & The Major Arcana",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=2LT3wrA-6YM",
+     "duration": "43:45"
+    },
+    {
+     "name": "辨識脆弱訊號的預告",
+     "en": "How to Give Querents Bad News",
+     "kind": "concept",
+     "target": "成癮議題的界線",
+     "dose": "惡魔牌常引出成癮話題。你不是治療師——CH4 會完整教轉介流程，這裡先知道界線在哪",
+     "title": "How to Give Querents Bad News! | Tips for Honest, Ethical Card Reading",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=UaskbTwlVgM",
+     "duration": "31:22"
+    },
+    {
+     "name": "惡魔牌的中文單張深度解析",
+     "kind": "walk",
+     "target": "成癮結構的中文講法",
+     "dose": "",
+     "title": null,
+     "channel": null,
+     "url": null,
+     "duration": null,
+     "note": "在 23 個頻道、6,212 支影片的離線池中以「惡魔」搜尋零命中；另以 ytsearch 查「塔羅 惡魔牌 教學」，前十筆全為 pick-a-card 占卜影片而非教學。惡魔與隱者是中文塔羅教學內容最明顯的兩個缺口。此格誠實留空，本單元改以 MOON SCARAB 全覽片為主課。"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u13",
+   "name": "星 XVII、月 XVIII、日 XIX：意識三階",
+   "type": "foundation",
+   "week": "W11",
+   "assessment": "說出這三張的遞進關係，並解釋為什麼月亮在星星之後而不是之前。答不出來就是把它們當成三張獨立的牌在背；答不出來就是把它們當成三張獨立的牌在背；回到 ch2-u5 的愚人之旅框架，看序列而不是看單張。",
+   "prereq": [
+    "ch2-u12"
+   ],
+   "tight": [
+    "大牌原型：五格模板"
+   ],
+   "weak": [
+    "能看出大牌的序列邏輯而非獨立牌義"
+   ],
+   "lesson": {
+    "title": "【塔羅教學】如何解讀78張塔羅牌系列\"塔羅牌義\"22張大牌完整解讀",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=rB19Ft5C6iQ",
+    "duration": "53:58",
+    "why": "星月日三張要一起看才有意義，這支是唯一把大牌當成一條連續序列講完的中文長片。"
+   },
+   "drills": [
+    {
+     "name": "22 張大牌全覽（15–21 段）",
+     "en": "Major Arcana: Meanings of All 22 Cards",
+     "kind": "walk",
+     "target": "後段大牌的英文對照",
+     "dose": "",
+     "title": "MAJOR ARCANA: MEANINGS OF ALL 22 CARDS",
+     "channel": "MOON SCARAB",
+     "url": "https://www.youtube.com/watch?v=OMJyKsAG-YE",
+     "duration": "37:01"
+    },
+    {
+     "name": "大牌如何映照一條旅程（重看）",
+     "en": "The Journey of the Tarot",
+     "kind": "concept",
+     "target": "序列邏輯的另一種說法",
+     "dose": "W9 看過。現在你有 21 張的底子，再看一次感受會不同",
+     "title": "The Journey of the Tarot How Major Arcana Mirrors the Soul",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=kMnOH8nQos8",
+     "duration": "16:41"
+    },
+    {
+     "name": "78 張牌全景（星月日段）",
+     "kind": "walk",
+     "target": "第三種講法",
+     "dose": "",
+     "title": "【塔罗101】78张牌解全集(下），你想了解的都在这里！|塔罗牌教学|小阿卡纳",
+     "channel": "小曼聊财经",
+     "url": "https://www.youtube.com/watch?v=geAZ8wq23hI",
+     "duration": "41:06"
+    },
+    {
+     "name": "月亮星座與情緒",
+     "kind": "primer",
+     "target": "占星基礎的第七滴水",
+     "dose": "選看。月亮牌與月亮這顆星體不是同一回事，但了解後者有助於理解對應系統怎麼建起來的",
+     "title": "月亮就是你的情緒，也是你跟媽媽的相處方式！母親節特輯 抽《占星自學聖經》【星座系列】｜小龐老師",
+     "channel": "小龐老師",
+     "url": "https://www.youtube.com/watch?v=Rhx0bh3cqpU",
+     "duration": "9:57"
+    },
+    {
+     "name": "太陽落在十二宮位",
+     "kind": "primer",
+     "target": "占星基礎的第八滴水",
+     "dose": "選看。W21 之前補完占星基礎的最後一支",
+     "title": "除了原本星座外的另一個你？太陽落在12宮位的意思？【星座系列】｜小龐老師",
+     "channel": "小龐老師",
+     "url": "https://www.youtube.com/watch?v=0aK4_Y4cAU8",
+     "duration": "8:28"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u14",
+   "name": "審判 XX 與世界 XXI：收束",
+   "type": "foundation",
+   "week": "W11",
+   "assessment": "做一次大牌密度診斷：抽十張牌，數出其中有幾張大牌，並說明大牌比例偏高時你的解讀策略要怎麼調整。做不出來代表你還沒把大牌與小牌當成兩種不同密度的訊息，回頭重看 ch2-u1 的十階敘事弧做對照。",
+   "prereq": [
+    "ch2-u13"
+   ],
+   "tight": [
+    "大牌原型：22 張都能用模板拆解"
+   ],
+   "weak": [
+    "大牌原型：完成",
+    "能依大牌密度調整解讀策略"
+   ],
+   "lesson": {
+    "title": "【塔羅教學】 審判牌，審判，可不是你以為的大好牌？!",
+    "channel": "Tarot MAX 療.塔羅",
+    "url": "https://www.youtube.com/watch?v=h1_OjGQFZnA",
+    "duration": "11:19",
+    "why": "審判常被讀成「否極泰來」，這支拆掉那個誤讀。收尾兩張講完，22 張大牌的模板就集滿了。"
+   },
+   "drills": [
+    {
+     "name": "22 張大牌全覽（審判與世界段）",
+     "en": "Major Arcana: Meanings of All 22 Cards",
+     "kind": "walk",
+     "target": "收尾兩張的英文對照",
+     "dose": "看完這支，MOON SCARAB 的五支牌組系列就全部走完了",
+     "title": "MAJOR ARCANA: MEANINGS OF ALL 22 CARDS",
+     "channel": "MOON SCARAB",
+     "url": "https://www.youtube.com/watch?v=OMJyKsAG-YE",
+     "duration": "37:01"
+    },
+    {
+     "name": "大牌完整解讀（收尾段）",
+     "kind": "walk",
+     "target": "中文的完整對照",
+     "dose": "至此這支長片已在六個單元用過，你應該已經整支看完了",
+     "title": "【塔羅教學】如何解讀78張塔羅牌系列\"塔羅牌義\"22張大牌完整解讀",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=rB19Ft5C6iQ",
+     "duration": "53:58"
+    },
+    {
+     "name": "深化你的理解（重看）",
+     "en": "Trainee Tarot Part 6: Deepening Your Understanding",
+     "kind": "concept",
+     "target": "大牌學完之後往哪走",
+     "dose": "",
+     "title": "54: Trainee Tarot Part 6: Deepening Your Understanding",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=86krFVp8hzk",
+     "duration": "27:59"
+    },
+    {
+     "name": "解牌的底層邏輯（重看）",
+     "kind": "concept",
+     "target": "78 張都學過之後的整合",
+     "dose": "W2 看過，那時只能懂一半。現在整支都該看得懂了",
+     "title": "【塔羅牌教學】60分鐘學會自己占卜，塔羅牌的底層邏輯(限時免費)，塔羅解牌技巧。",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=1qOoss4jydQ",
+     "duration": "51:11"
+    },
+    {
+     "name": "推薦資源與延伸閱讀",
+     "en": "Trainee Tarot Part 10: Recommendations & Resources",
+     "kind": "primer",
+     "target": "自學者的下一步書單",
+     "dose": "英文。Kelly-Ann 十集系列的收尾",
+     "title": "63. Trainee Tarot Part 10: Recommendations & Resources",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=RUEVLRXPl6U",
+     "duration": "28:42"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u15",
+   "name": "逆位：選一套，簽下去",
+   "type": "system",
+   "week": "W12",
+   "assessment": "書面選定一套逆位系統（阻塞／內化／過度／延遲／不用其一）並簽名。剩餘課程不得混用——混用是初學者解讀最大的不穩定來源。能說出你為什麼選這一套、放棄了什麼，才算過。",
+   "prereq": [
+    "ch2-u3",
+    "ch2-u14"
+   ],
+   "tight": [
+    "小牌推導：40 張",
+    "大牌原型：22 張"
+   ],
+   "weak": [
+    "逆位系統：選定一套並能說明取捨"
+   ],
+   "lesson": {
+    "title": "如何學習塔羅牌逆位？塔羅占卜/解牌技巧/塔羅牌教學",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=hi0z4EerrEc",
+    "duration": "26:01",
+    "why": "中文圈把幾種逆位系統攤開比較的教學片不多，這支是最完整的一支。重點不是哪一套對，是你必須選一套並守住它。"
+   },
+   "drills": [
+    {
+     "name": "逆位系統的完整比較",
+     "en": "Trainee Tarot Part 7: Reversals",
+     "kind": "concept",
+     "target": "五種系統的優缺點",
+     "dose": "英文。跟中文那支並看，你會發現連「有幾種系統」都沒有共識",
+     "title": "55. Trainee Tarot Part 7: Reversals",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=KSrREW8De2s",
+     "duration": "19:54"
+    },
+    {
+     "name": "為什麼我不用逆位",
+     "en": "How to Read Reversals (and Why I Don't)",
+     "kind": "concept",
+     "target": "「不用逆位」也是一套合法的選擇",
+     "dose": "英文。刻意放一支反方立場——選「不用」不是偷懶，前提是你說得出理由",
+     "title": "How to Read Reversals (and Why I Don't) - Tarot Study",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=SEWm5FE3ubg",
+     "duration": "32:35"
+    },
+    {
+     "name": "正逆位的操作方式",
+     "kind": "walk",
+     "target": "洗牌時怎麼產生逆位",
+     "dose": "決定用逆位的人，洗牌方式要跟著改",
+     "title": "塔羅如何洗牌？如何看正逆位？【一起學塔羅】｜小龐老師",
+     "channel": "小龐老師",
+     "url": "https://www.youtube.com/watch?v=IYGfDqoPFz0",
+     "duration": "4:16"
+    },
+    {
+     "name": "寶劍五的逆位實例",
+     "kind": "walk",
+     "target": "同一張牌在不同逆位系統下的差異",
+     "dose": "拿你剛簽下的那一套去讀這張，看看跟講者的說法差多少",
+     "title": "寶劍五．逆位（擴充版）",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=4ceo_RR-Cyk",
+     "duration": "28:38"
+    },
+    {
+     "name": "不用逆位會準嗎",
+     "kind": "concept",
+     "target": "中文圈對「不用逆位」的看法",
+     "dose": "",
+     "title": "如何學習塔羅牌，心態改變你的命運，不背牌義的秘訣，不用逆位會準嗎？自學塔羅，從0開始學塔羅",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=5dYA2h-BfdM",
+     "duration": "7:38"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u16",
+   "name": "牌陣是句法，不是模板",
+   "type": "system",
+   "week": "W13",
+   "assessment": "自製三個三張牌陣，每一個的位置定義都不同（例如主詞位／動詞位／修飾位、過去／現在／未來、你／對方／關係）。三個牌陣要能讀出三種不同的語意，而不是同一件事講三次。",
+   "prereq": [
+    "ch2-u15"
+   ],
+   "tight": [
+    "逆位系統：已選定",
+    "小牌推導與大牌原型"
+   ],
+   "weak": [
+    "牌陣語法：位置是語法角色而非標籤",
+    "四界與十階：知道四牌組對應四個世界層級（伏筆）"
+   ],
+   "lesson": {
+    "title": "如何只用三張牌占卜？從三種角度設計三張牌陣｜塔羅小教室",
+    "channel": "Yoko 靈魂走讀",
+    "url": "https://www.youtube.com/watch?v=kE4vteSThxc",
+    "duration": "8:25",
+    "why": "這支示範的正是本單元的核心主張：同樣三張牌，換一組位置定義就變成完全不同的問題。牌陣是句法不是模板，這是最短的證明。"
+   },
+   "drills": [
+    {
+     "name": "三張牌陣 Plus 能量流",
+     "kind": "concept",
+     "target": "位置之間的能量方向",
+     "dose": "位置不只有角色，還有方向。這支講的是牌與牌之間怎麼流動",
+     "title": "【塔羅教學】三張牌陣Plus能量流 (讓初學者功力大增的一集)",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=vyHmlrsh780",
+     "duration": "11:05"
+    },
+    {
+     "name": "牌陣解密",
+     "kind": "concept",
+     "target": "牌陣的設計原理",
+     "dose": "",
+     "title": "塔羅教學-塔羅牌陣解密！",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=J6Ssdh40rwc",
+     "duration": "9:05"
+    },
+    {
+     "name": "談牌陣：位置設計的深度討論",
+     "en": "Let's Talk Spreads",
+     "kind": "concept",
+     "target": "牌陣設計的英文長談",
+     "dose": "英文。這支把「為什麼要自己設計牌陣」講得最透",
+     "title": "Let's Talk Spreads",
+     "channel": "The Truth in Story",
+     "url": "https://www.youtube.com/watch?v=sqe1QcbDorE",
+     "duration": "30:33"
+    },
+    {
+     "name": "最有用的兩個牌陣",
+     "en": "2 Most Useful Tarot Spreads",
+     "kind": "concept",
+     "target": "少即是多",
+     "dose": "英文。注意講者為什麼認為兩個就夠了",
+     "title": "2 Most Useful Tarot Spreads [Esoteric Saturdays]",
+     "channel": "Foolish Fish",
+     "url": "https://www.youtube.com/watch?v=fRvIklE2gkg",
+     "duration": "9:24"
+    },
+    {
+     "name": "三張牌陣的中文示範",
+     "kind": "reading",
+     "target": "位置定義的實作",
+     "dose": "",
+     "title": "塔羅牌自學｜三張牌塔羅牌陣｜7分鐘了解塔羅牌最簡單牌陣｜自己塔羅自己玩｜占卜方法",
+     "channel": "塔羅【A】Tarot Girl",
+     "url": "https://www.youtube.com/watch?v=Yr0Ocr65fZs",
+     "duration": "7:12"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u17",
+   "name": "為何凱爾特十字對初學者是災難",
+   "type": "system",
+   "week": "W13",
+   "assessment": "說出凱爾特十字的十個位置各自定義為何，以及為什麼位置一多，初學者的解讀品質反而下降。答案要能扣回「語法角色愈多，句子愈難成立」這個原理。",
+   "prereq": [
+    "ch2-u16"
+   ],
+   "tight": [
+    "牌陣語法：位置即語法角色"
+   ],
+   "weak": [
+    "牌陣語法：知道牌數與解讀品質不成正比",
+    "能判斷一個題目該用幾張牌"
+   ],
+   "lesson": {
+    "title": "塔羅牌陣太多種要選什麼呢?初學者適合牌陣解析｜塔羅小教室＃8",
+    "channel": "Yoko 靈魂走讀",
+    "url": "https://www.youtube.com/watch?v=5WM5E7vQPfw",
+    "duration": "5:33",
+    "why": "直接處理「該用哪個牌陣」這個初學者最常問錯的問題。答案不是挑一個好的牌陣，是先問這個題目需要幾個語法角色。"
+   },
+   "drills": [
+    {
+     "name": "簡易牌陣解說（三張牌）",
+     "kind": "concept",
+     "target": "從三張開始擴充的路徑",
+     "dose": "",
+     "title": "塔羅簡易牌陣解說（三張牌）",
+     "channel": "雷洛思",
+     "url": "https://www.youtube.com/watch?v=B4XpmqETI0U",
+     "duration": "19:41"
+    },
+    {
+     "name": "無牌陣解讀：抽三張就夠了嗎",
+     "kind": "reading",
+     "target": "不用牌陣的讀法",
+     "dose": "另一種極端：完全不設位置。看看它能走多遠",
+     "title": "🌸琟櫻塔羅教學🔮【無牌陣】工作方向解讀（抽三張牌就幫到案主？指出問題所在）",
+     "channel": "琟櫻BetterMe",
+     "url": "https://www.youtube.com/watch?v=VoFu4jOu3PA",
+     "duration": "9:52"
+    },
+    {
+     "name": "關係牌陣的實例",
+     "kind": "reading",
+     "target": "多位置牌陣的實際運作",
+     "dose": "注意講者有沒有真的用到每一個位置，還是有幾個位置被略過了",
+     "title": "塔羅實例教學：利用關係牌陣看『關係能否發展』",
+     "channel": "波德神秘學",
+     "url": "https://www.youtube.com/watch?v=dJz1nWOrTaU",
+     "duration": "6:51"
+    },
+    {
+     "name": "簡單牌陣（重看）",
+     "en": "Trainee Tarot Part 8: Simple Spreads",
+     "kind": "concept",
+     "target": "英文的同一主張",
+     "dose": "W5 看過。現在你懂語法角色了，再看一次會有不同體會",
+     "title": "60: Trainee Tarot Part 8: Simple Spreads",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=JgB6Y1LDVyI",
+     "duration": "21:31"
+    },
+    {
+     "name": "四界：四個牌組對應四個世界層級",
+     "en": "The Four Qabalistic Worlds",
+     "kind": "primer",
+     "target": "四界結構的第一次露面",
+     "dose": "英文。這是 W19 生命之樹的伏筆。現在只要知道「四牌組背後還有一層結構」就好，不必聽懂",
+     "title": "The Four Qabalistic Worlds - [Esoteric Saturdays]",
+     "channel": "Foolish Fish",
+     "url": "https://www.youtube.com/watch?v=hdXhH5GVlOo",
+     "duration": "9:45"
+    }
+   ]
+  },
+  {
+   "id": "ch2-u18",
+   "name": "問題設計學",
+   "type": "practice",
+   "week": "W14",
+   "assessment": "階段出口成果：拿五個壞問題（是非題、時間題、他人心意題各至少一個）改寫成好問題，說明每一處改動的理由。接著自設一個六張牌陣，為真人做一次解讀並錄影。",
+   "prereq": [
+    "ch2-u17",
+    "ch1-u11"
+   ],
+   "tight": [
+    "牌陣語法",
+    "執業倫理：四條紅線"
+   ],
+   "weak": [
+    "問題設計：能把壞問題改寫成可解讀的問題",
+    "知道哪些問題該直接拒絕"
+   ],
+   "lesson": {
+    "title": "怎麼問對塔羅問題？占卜提問學問大！｜塔羅小教室＃7",
+    "channel": "Yoko 靈魂走讀",
+    "url": "https://www.youtube.com/watch?v=m9rNf6n4w00",
+    "duration": "6:11",
+    "why": "問題設計是牌陣語法與倫理的交會點——有些問題不是問法不好，是根本不該問。這支同時處理了這兩層。"
+   },
+   "drills": [
+    {
+     "name": "怎麼問問題：占卜會準的原因",
+     "kind": "concept",
+     "target": "提問品質與解讀品質的關係",
+     "dose": "注意「準」在這支裡怎麼定義——本課的定義是有用，不是命中",
+     "title": "塔羅牌占卜 怎麼問問題？告訴你塔羅牌會準的原因",
+     "channel": "能量療心室",
+     "url": "https://www.youtube.com/watch?v=T-RBFZzdZuY",
+     "duration": "29:37"
+    },
+    {
+     "name": "五個不能問的問題（重看）",
+     "kind": "concept",
+     "target": "該拒絕的問題清單",
+     "dose": "W5 看過。現在你要能說出每一條為什麼在清單上",
+     "title": "占卜問了這些就會不準？五個不能問的占卜問題｜塔羅小教室＃24",
+     "channel": "Yoko 靈魂走讀",
+     "url": "https://www.youtube.com/watch?v=H3E0qBYphG8",
+     "duration": "12:49"
+    },
+    {
+     "name": "他人心意題的處理",
+     "kind": "reading",
+     "target": "涉及第三人的問題怎麼改寫",
+     "dose": "「他喜歡我嗎」是最常見也最該改寫的題型。觀察講者的處理方式，再想想你會怎麼改",
+     "title": "#塔羅占卜 ：他有多喜歡我（關係狀態、他的看法、程度）",
+     "channel": "波德神秘學",
+     "url": "https://www.youtube.com/watch?v=9R8okxWLbFg",
+     "duration": "22:15"
+    },
+    {
+     "name": "如何提問：另一個傳統的作法",
+     "kind": "concept",
+     "target": "提問設計的跨系統借鏡",
+     "dose": "講的不是塔羅，但提問結構的原理相通。注意講者強調「不會告訴你未來」這個界線",
+     "title": "阿卡西紀錄不會告訴你未來！阿卡西紀錄要如何問問題？｜Yo 心靈時間＃15",
+     "channel": "Yoko 靈魂走讀",
+     "url": "https://www.youtube.com/watch?v=5Ay6vBXxXn8",
+     "duration": "12:25"
+    },
+    {
+     "name": "解牌示範：從提問到收尾",
+     "kind": "reading",
+     "target": "階段出口的參考標準",
+     "dose": "你的錄影成果要達到的水準大致是這樣",
+     "title": "塔羅解牌思維(第三集)/案例解牌示範",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=P2hhNCw1h5I",
+     "duration": "29:30"
+    },
+    {
+     "name": "引導對方抽牌（重看）",
+     "kind": "reading",
+     "target": "真人解讀的動線複習",
+     "dose": "W6 看過。這次注意講者怎麼在開場就把問題定型",
+     "title": "#塔羅新手 #塔羅牌陣 #關係牌陣 #塔羅教學 #如何引導對方抽牌 #塔羅占卜示範",
+     "channel": "幸福療心室",
+     "url": "https://www.youtube.com/watch?v=Ro28NxBCTGA",
+     "duration": "19:33"
+    }
+   ]
+  }
+ ]
+}

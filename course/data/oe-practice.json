@@ -1,0 +1,148 @@
+{
+ "conditions": [
+  {
+   "unit": "ch2-u15",
+   "name": "逆位：五套互不相容的系統",
+   "evidence_grade": "modern",
+   "summary": "逆位牌怎麼讀，至少有五套流通的系統（阻塞／內化／過度／延遲／不用），它們彼此不相容，而且沒有任何一套有傳統依據可以宣稱自己是正統。早期的塔羅牌組在遊戲中沒有正逆之分；把牌的方向當成意義變項，是十八世紀末占卜用途興起之後才出現的做法，而現行這幾套系統多半是二十世紀的教學產物。",
+   "origin": "牌面方向作為變項最早見於十八世紀末的占卜手冊；現行五套系統則散見於二十世紀以降的通俗塔羅著作，沒有單一來源。",
+   "documented": "早期 tarocchi 作為吃墩遊戲時牌面方向不具意義；十八世紀末占卜手冊開始出現方向的討論。",
+   "invented": "現行五套系統的具體內容，以及「某一套才是正確的」這個主張。",
+   "why_still_useful": "本單元的教學目標不是教你哪一套對，而是逼你選一套並簽下去。初學者解讀最大的不穩定來源不是選錯系統，是混用系統——同一張逆位牌這次讀成阻塞、下次讀成過度，那不是彈性，是沒有系統。",
+   "red_flags": [
+    "「逆位就是相反的意思」——五套系統裡沒有任何一套是這樣主張的",
+    "「不用逆位是偷懶」——不用是五個合法選項之一，前提是你說得出理由",
+    "「逆位讀法有傳統標準」——沒有"
+   ],
+   "caveats": "本課要求書面選定一套並簽署，剩餘課程不得混用。這個要求是教學設計，不是宣稱哪一套正確。",
+   "citations": [
+    {
+     "doi": "10.2307/j.ctv36xvt95.6",
+     "title": "A Brief History of Cards and Cartomancy",
+     "journal": "Cartomancy and Tarot in Film",
+     "year": 2016,
+     "url": "https://doi.org/10.2307/j.ctv36xvt95.6",
+     "design": "conceptual-analysis",
+     "takeaway": "占卜用途如何在紙牌遊戲之後才被疊加上去，逆位這個變項屬於這一層。"
+    },
+    {
+     "doi": "10.71294/ers.2021.03",
+     "title": "Tarot and Card Reading in Glastonbury",
+     "journal": "Essays on Religious Studies",
+     "year": 2021,
+     "url": "https://doi.org/10.71294/ers.2021.03",
+     "design": "case-study",
+     "takeaway": "田野資料顯示同一社群內的解讀者對逆位的處理方式各異，沒有共通標準。"
+    }
+   ]
+  },
+  {
+   "unit": "ch2-u16",
+   "name": "牌陣：位置定義是誰訂的",
+   "evidence_grade": "modern",
+   "summary": "牌陣的位置定義完全是人訂的，而且比多數人以為的年輕。凱爾特十字這個最有名的牌陣出自 A. E. Waite 1910 年的《塔羅圖解》，不是古代凱爾特傳統——名字裡的「凱爾特」是十九世紀末英國凱爾特復興風潮的產物，跟實際的凱爾特文化沒有關係。這件事對本課很重要：位置既然是人訂的，你就可以自己訂。",
+   "origin": "凱爾特十字：Waite 1910 年出版。多數現代牌陣：二十世紀以降各家自創。",
+   "documented": "Waite 著作的出版年代與內容；十九世紀末英國凱爾特復興運動的文化史。",
+   "invented": "「牌陣有古老傳承」以及「特定牌陣適合特定問題」這類主張——後者是經驗歸納，不是傳統規定。",
+   "why_still_useful": "把牌陣理解成句法而非模板，直接解決初學者「該用哪個牌陣」的焦慮。答案不是挑一個好的牌陣，是先問這個題目需要幾個語法角色。位置是人訂的這件事，是這個轉換的前提。",
+   "red_flags": [
+    "「凱爾特十字是古老的凱爾特牌陣」——Waite 於 1910 年提出",
+    "「牌陣愈多張愈準」——位置愈多，初學者的解讀品質通常愈差",
+    "「某個牌陣專門用來看感情」——是慣例，不是規定"
+   ],
+   "caveats": "本課要求學生自製牌陣，這在強調傳統的教學路線裡是不常見的做法。理由就寫在上面：位置既然是人訂的，訂的人可以是你。",
+   "citations": [
+    {
+     "doi": "10.4324/9781315745916-36",
+     "title": "Arthur Edward Waite",
+     "journal": "The Occult World",
+     "year": 2014,
+     "url": "https://doi.org/10.4324/9781315745916-36",
+     "design": "case-study",
+     "takeaway": "Waite 的著作年表與他在通俗塔羅實踐上留下的具體設計，包括牌陣。"
+    },
+    {
+     "doi": "10.1093/oseo/instance.00249550",
+     "title": "The Tarot Cards",
+     "journal": "Arthur Symons: Selected Writings",
+     "year": 1974,
+     "url": "https://doi.org/10.1093/oseo/instance.00249550",
+     "design": "case-study",
+     "takeaway": "同時代文學圈的塔羅記述，可看到 1900 年代前後英國文藝界的凱爾特復興氛圍。"
+    }
+   ]
+  },
+  {
+   "unit": "ch3-u17",
+   "name": "多系統仲裁：衝突是疊加的必然結果",
+   "evidence_grade": "constructed",
+   "summary": "生命之樹、旬星、元素尊卑三套系統會給出互相矛盾的結論，這不是誰做錯了，是疊加的必然結果——它們原本各自獨立、為不同目的而生，被黃金黎明在幾十年間陸續接到同一副牌上。知道疊加的順序與動機，你才有辦法決定衝突時信哪一層。",
+   "origin": "三套系統各有其獨立來源（猶太／基督教卡巴拉、希臘化占星學、古典自然哲學），統合為單一塔羅體系則是 1888 年之後的黃金黎明工程。",
+   "documented": "三個來源各自的年代與內容；黃金黎明整合它們的教材與時間序。",
+   "invented": "三者本來就該一致的假設。它們從來不是為了彼此相容而設計的。",
+   "why_still_useful": "本單元要求的不是消除衝突，是有一套可重複套用的優先序判準。畢業量表「系統運用」滿分的定義是「多系統整合並說明取捨」——重點在說明取捨，不在整合本身。",
+   "red_flags": [
+    "「正確的解讀應該三套系統都吻合」——它們不是為了吻合而設計的",
+    "「系統衝突代表我學錯了」——衝突是結構性的，不是學習問題",
+    "「跟著感覺選一套」——那不是判準，是沒有判準"
+   ],
+   "caveats": "本課提供的優先序判準是編者立場，不是學界或傳統共識。學習者可以建立自己的判準，但必須可重複套用。",
+   "citations": [
+    {
+     "doi": "10.4324/9781315745916-29",
+     "title": "The Hermetic Order of the Golden Dawn",
+     "journal": "The Occult World",
+     "year": 2014,
+     "url": "https://doi.org/10.4324/9781315745916-29",
+     "design": "systematic-review",
+     "takeaway": "黃金黎明整合多套既有體系的過程與時間序，說明衝突從何而來。"
+    },
+    {
+     "doi": "10.1515/9780791480106-009",
+     "title": "The Hermetic Order of the Golden Dawn",
+     "journal": "Western Esotericism and Rituals of Initiation",
+     "year": 2012,
+     "url": "https://doi.org/10.1515/9780791480106-009",
+     "design": "case-study",
+     "takeaway": "結社如何把來源互異的材料組織成單一教學階梯，以及這種組織留下的接縫。"
+    }
+   ]
+  },
+  {
+   "unit": "ch3-u20",
+   "name": "馬賽與托特：三套系統的取捨",
+   "evidence_grade": "documented",
+   "summary": "馬賽、RWS、托特是三套並存的主流系統，年代與設計目標都不同。馬賽是最接近原始 tarocchi 的印刷傳統，小牌沒有場景圖；RWS（1909）替所有小牌加上場景，這是重大改動；托特（Crowley 與 Frieda Harris，1940 年代繪製）則把星座與行星符號直接印在牌面上。三者的差異是可以逐張對照的實物事實，屬於史料可考等級。",
+   "origin": "馬賽：十七至十九世紀法國與瑞士的印刷傳統。RWS：1909 年。托特：1940 年代繪製，1969 年才完整出版。",
+   "documented": "三套牌組的實物、出版年代、以及構圖差異——全部可以直接對照。",
+   "invented": "「哪一套才是正統」這個問題本身。三套各有其設計目標，沒有一套是另外兩套的退化版。",
+   "why_still_useful": "馬賽小牌沒有場景圖，逼你完全靠數字與元素推導——那正是本課 W8 的推導引擎，只是沒有圖可以偷看。看過馬賽，你才知道 RWS 的場景圖幫了你多少，也才知道自己的推導能力有多少是真的。",
+   "red_flags": [
+    "「馬賽是簡化版的塔羅」——它比 RWS 早，不是簡化",
+    "「托特牌比較邪門」——它是對應系統最外顯的一套，不是最危險的一套",
+    "「三套系統的牌義應該一樣」——設計目標不同，牌義本來就不同"
+   ],
+   "caveats": "本課的基礎牌明確是 RWS，馬賽與托特只作為對照，各給一個單元的份量。把三套都教會稀釋掉推導引擎的一致性。",
+   "citations": [
+    {
+     "doi": "10.53656/his2024-4-5-tar",
+     "title": "Historical and Cultural Roots of Tarot Cards. Analysis of Origin and Evolution",
+     "journal": "Istoriya-History",
+     "year": 2024,
+     "url": "https://doi.org/10.53656/his2024-4-5-tar",
+     "design": "systematic-review",
+     "takeaway": "各主要牌組傳統的年代與演變整理，可用來對照三套系統的先後關係。"
+    },
+    {
+     "doi": "10.2307/j.ctv36xvt95.6",
+     "title": "A Brief History of Cards and Cartomancy",
+     "journal": "Cartomancy and Tarot in Film",
+     "year": 2016,
+     "url": "https://doi.org/10.2307/j.ctv36xvt95.6",
+     "design": "conceptual-analysis",
+     "takeaway": "印刷紙牌傳統的流傳路徑，說明馬賽系統在其中的位置。"
+    }
+   ]
+  }
+ ]
+}

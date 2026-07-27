@@ -1,0 +1,949 @@
+{
+ "chapter": "CH1",
+ "title": "能讀",
+ "units": [
+  {
+   "id": "ch1-u1",
+   "name": "三種立場，與一段誠實的歷史",
+   "type": "foundation",
+   "week": "W1",
+   "assessment": "不看筆記，用三句話說出塔羅是什麼時候、在哪裡、為了什麼被發明的，並指出「埃及起源說」是誰在哪一年提出的。說得出年份與人名才算過。",
+   "prereq": [],
+   "tight": [
+    "沒有任何先備知識，這是第一課"
+   ],
+   "weak": [
+    "圖像觀察的心理準備",
+    "分得出史實與後人建構的說法"
+   ],
+   "lesson": {
+    "title": "從0開始學塔羅，塔羅牌教學、正確學習觀念(初學者必看)",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=8QIaklug2as",
+    "duration": "11:07",
+    "why": "開宗明義講「學塔羅該有的觀念」，而不是急著教牌義。這門課要你先建立立場再學技術，這支是最貼近的中文起手式。"
+   },
+   "drills": [
+    {
+     "name": "塔羅史的三種起源理論",
+     "en": "Tarot History: Theories of Origin",
+     "kind": "source",
+     "target": "史料可考的部分到哪裡為止",
+     "dose": "先看這支，再看下面的中文版本，你會發現中文圈普遍略過了考證環節",
+     "title": "Tarot History: Theories of Origin",
+     "channel": "Benebell Wen",
+     "url": "https://www.youtube.com/watch?v=mZhHxcV5rWs",
+     "duration": "25:43"
+    },
+    {
+     "name": "歷史、起源與核心概念",
+     "en": "Trainee Tarot Part 2: History, Origins and Concepts",
+     "kind": "source",
+     "target": "十五世紀義大利紙牌遊戲的脈絡",
+     "dose": "英文，有自動字幕。這是 Kelly-Ann 十集入門系列的第二集，全系列會在本課多次出現",
+     "title": "43. Trainee Tarot Part 2: History, Origins and Concepts",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=fQmf2Wgm6Jc",
+     "duration": "21:00"
+    },
+    {
+     "name": "偉特塔羅的來歷與適合初學的理由",
+     "kind": "concept",
+     "target": "為什麼這門課用 RWS 當基礎牌",
+     "dose": "5 分鐘，看完就知道為什麼不從托特或馬賽入門",
+     "title": "偉特塔羅牌介紹！歷史起源與適合初學者的原因｜牌卡開箱＃1",
+     "channel": "Yoko 靈魂走讀",
+     "url": "https://www.youtube.com/watch?v=2IyXB2eEQt8",
+     "duration": "5:03"
+    },
+    {
+     "name": "占卜原理：這件事到底在做什麼",
+     "kind": "concept",
+     "target": "占卜／心理映照／敘事工具三種立場",
+     "dose": "不必選邊站，但要知道自己站在哪。看完寫下你目前傾向哪一種",
+     "title": "2025塔羅牌教學課程(第一集)占卜原理",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=rOH72Mlx6c0",
+     "duration": "24:23"
+    },
+    {
+     "name": "選牌與設定學習目標",
+     "en": "Choosing a Deck & Defining Your Goals",
+     "kind": "primer",
+     "target": "還沒買牌的人從這裡開始",
+     "dose": "已經有 RWS 的人可以跳過",
+     "title": "42. Trainee Tarot Part 1: Choosing a Deck & Defining Your Goals",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=iw24j5r2qoE",
+     "duration": "21:01"
+    }
+   ]
+  },
+  {
+   "id": "ch1-u2",
+   "name": "洗牌、切牌、開牌：把手弄髒",
+   "type": "foundation",
+   "week": "W1",
+   "assessment": "自己完整跑一次「洗牌→切牌→抽牌→收牌」，中間不看影片、不中斷。做得順到不用想下一步是什麼才算過；做不到就重看主課的流程段，不要急著往下走——後面每一次抽牌都建立在這個動作上。",
+   "prereq": [
+    "ch1-u1"
+   ],
+   "tight": [
+    "知道塔羅是什麼",
+    "手上有一副 RWS"
+   ],
+   "weak": [
+    "能獨立完成一次抽牌的完整物理流程"
+   ],
+   "lesson": {
+    "title": "如何使用塔羅牌/選購塔羅牌/開牌、洗牌、抽牌/塔羅牌入門學習",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=nBoj0R1WwLk",
+    "duration": "13:46",
+    "why": "一支把選牌、開牌、洗牌、抽牌全部走完的流程片，資訊密度高又不拖。"
+   },
+   "drills": [
+    {
+     "name": "五種洗牌手法示範",
+     "kind": "walk",
+     "target": "找到適合自己手的洗牌方式",
+     "dose": "五種都試一次，挑一種固定下來，之後不要再換",
+     "title": "占卜牌卡如何洗牌?五種塔羅牌洗牌示範｜塔羅小教室＃9",
+     "channel": "Yoko 靈魂走讀",
+     "url": "https://www.youtube.com/watch?v=hbYsz4Sn4Ec",
+     "duration": "9:33"
+    },
+    {
+     "name": "洗牌、切牌、展牌完整基本功",
+     "kind": "walk",
+     "target": "切牌與展牌的手勢",
+     "dose": "跟著做，不要只看",
+     "title": "塔羅新手 #塔羅教學 #洗牌切牌展牌 #塔羅牌如何洗牌？ #塔羅牌基本功",
+     "channel": "幸福療心室",
+     "url": "https://www.youtube.com/watch?v=8aRM8yVFRCc",
+     "duration": "16:56"
+    },
+    {
+     "name": "三種抽牌方式與提問時機",
+     "kind": "walk",
+     "target": "抽牌的時機與提問的先後",
+     "dose": "先建立習慣動作，問題設計要到 W14 才會細講",
+     "title": "#塔羅教學 #塔羅新手如何練習 #塔羅基本功 #塔羅如何抽牌提問",
+     "channel": "幸福療心室",
+     "url": "https://www.youtube.com/watch?v=8dreLteZgmM",
+     "duration": "19:22"
+    },
+    {
+     "name": "新手該知道的三件事",
+     "kind": "concept",
+     "target": "常見的新手誤區",
+     "dose": "看完檢查自己有沒有中",
+     "title": "塔羅新手該知道的三件事情 #塔羅教學 #塔羅牌 #塔羅占卜諮詢師",
+     "channel": "幸福療心室",
+     "url": "https://www.youtube.com/watch?v=y0leMvixYsA",
+     "duration": "11:48"
+    },
+    {
+     "name": "新手特輯：怎麼學、怎麼買",
+     "kind": "primer",
+     "target": "還在猶豫要不要買第二副牌的人",
+     "dose": "選看。注意影片後段談靈擺，那不在本課範圍內，本課刻意不碰",
+     "title": "✨新手特輯！我是如何學&買塔羅牌！如何使用靈擺！",
+     "channel": "ZOE TAROT",
+     "url": "https://www.youtube.com/watch?v=4Wn0bAkdRoI",
+     "duration": "39:10"
+    }
+   ]
+  },
+  {
+   "id": "ch1-u3",
+   "name": "讀圖，不讀字",
+   "type": "bottleneck",
+   "week": "W2",
+   "assessment": "遮住牌名，隨機抽一張，講滿 60 秒的畫面描述——人物、姿態、視線、色彩、背景、重複出現的符號——全程不出現任何牌義關鍵字。做不到就是還在背書。",
+   "prereq": [
+    "ch1-u2"
+   ],
+   "tight": [
+    "能完成一次抽牌流程"
+   ],
+   "weak": [
+    "圖像觀察：不靠牌義也能描述一張牌",
+    "抓得到次要細節"
+   ],
+   "lesson": {
+    "title": "如何在30分鐘入門塔羅，塔羅牌教學，如何學習塔羅牌，認識塔羅牌，塔羅初學者",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=Ma5OgsgHZt0",
+    "duration": "32:10",
+    "why": "示範了「先看圖再談意義」的順序。本課的核心主張就是觀察力先於記憶力，這支是最接近的中文教材。"
+   },
+   "drills": [
+    {
+     "name": "聽故事學塔羅：魔術師",
+     "kind": "walk",
+     "target": "用畫面說故事的示範",
+     "dose": "注意講者花多少時間在描述畫面、多少時間在給關鍵字",
+     "title": "聽故事學習塔羅牌的智慧/魔術師/塔羅教學",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=SqfJoyJnTqc",
+     "duration": "4:51"
+    },
+    {
+     "name": "塔羅象徵與圖像的古典研究",
+     "en": "Tarot Symbolism and Classical Study of the Cards",
+     "kind": "source",
+     "target": "符號從哪裡來",
+     "dose": "英文。這支會在 W18 圖像考據再用一次，現在只要建立「符號有出處」的概念",
+     "title": "Tarot Symbolism and Classical Study of the Cards",
+     "channel": "Benebell Wen",
+     "url": "https://www.youtube.com/watch?v=dlEFEZbo3Y8",
+     "duration": "7:56"
+    },
+    {
+     "name": "解牌的底層邏輯",
+     "kind": "concept",
+     "target": "從畫面到意義的推導路徑",
+     "dose": "一小時，可分兩次看。這支是全課「推導而非死背」主張的中文最佳說明",
+     "title": "【塔羅牌教學】60分鐘學會自己占卜，塔羅牌的底層邏輯(限時免費)，塔羅解牌技巧。",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=1qOoss4jydQ",
+     "duration": "51:11"
+    },
+    {
+     "name": "解牌思維（第一集）",
+     "kind": "concept",
+     "target": "解牌時腦中該跑的順序",
+     "dose": "三集系列的第一集，第二三集分別排在 W8 與 W17",
+     "title": "塔羅解牌思維(第一集)/塔羅教學",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=6SSR2nNdKXM",
+     "duration": "17:26"
+    },
+    {
+     "name": "用希臘神話牌組練圖像敘事",
+     "kind": "primer",
+     "target": "覺得 RWS 圖像太抽象的人",
+     "dose": "選看。重點不是買這副牌，是看「同一個原型換一套圖怎麼講」",
+     "title": "希臘神話故事塔羅開箱📦用故事學塔羅更容易｜牌卡開箱＃3",
+     "channel": "Yoko 靈魂走讀",
+     "url": "https://www.youtube.com/watch?v=dLNRBLy7Wsk",
+     "duration": "14:57"
+    }
+   ]
+  },
+  {
+   "id": "ch1-u4",
+   "name": "描述 → 感受 → 聯想：三步法",
+   "type": "foundation",
+   "week": "W2",
+   "assessment": "抽三張牌，只用畫面串成一個有頭有尾的故事，全程不查牌義。故事要能讓旁邊的人聽懂，而不只是三段獨立描述；做不到通常不是聯想力不夠，是前一單元的畫面描述還不夠細；回頭把 ch1-u3 的 60 秒描述練到順。",
+   "prereq": [
+    "ch1-u3"
+   ],
+   "tight": [
+    "圖像觀察：能描述一張牌的畫面"
+   ],
+   "weak": [
+    "能把三張牌的畫面連成一段敘事"
+   ],
+   "lesson": {
+    "title": "塔羅解牌思維(第二集)/解牌重要觀念",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=u0z2gJbTYP8",
+    "duration": "25:22",
+    "why": "接續三步法的第二段：從「我看到什麼」跨到「這讓我想到什麼」。這一步跨不過去，後面所有系統都只是裝飾。"
+   },
+   "drills": [
+    {
+     "name": "單張都懂、混在一起就當機",
+     "kind": "concept",
+     "target": "牌與牌之間的連結",
+     "dose": "這正是三步法要解決的問題。完整的解法要到 W17 敘事整合",
+     "title": "【塔羅教學】塔羅新手必看！明明單張都懂，混在一起就當機？哲寬老師教你「萬用解牌公式」！",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=Odjbj5dYpLA",
+     "duration": "14:28"
+    },
+    {
+     "name": "學會塔羅牌的三大重點",
+     "kind": "concept",
+     "target": "學習路徑的全景",
+     "dose": "看完對照本課的四個階段，你會發現順序是一樣的",
+     "title": "【塔羅教學】學會塔羅牌的3大重點，學習塔羅牌的關鍵思維是？",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=YT6-cMaAcgo",
+     "duration": "30:57"
+    },
+    {
+     "name": "強化塔羅解讀的直覺",
+     "en": "Strengthening Intuition for Tarot Readers",
+     "kind": "concept",
+     "target": "「感受」這一步該怎麼練",
+     "dose": "英文。注意講者把直覺當成可訓練的技能，而不是天賦",
+     "title": "154. Strengthening Intuition for Tarot Readers",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=b6c7k3MMIQA",
+     "duration": "18:39"
+    },
+    {
+     "name": "塔羅自學攻略",
+     "kind": "primer",
+     "target": "自學者的練習節奏",
+     "dose": "6 分鐘，講怎麼安排練習",
+     "title": "塔羅教學✡︎塔羅自學攻略，簡單學塔羅",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=66mqUXGJdAQ",
+     "duration": "6:01"
+    }
+   ]
+  },
+  {
+   "id": "ch1-u5",
+   "name": "火：權杖的體感",
+   "type": "bottleneck",
+   "week": "W3",
+   "assessment": "說出你這一週最「權杖」的一件事，並解釋它為什麼是想做的事而不是感覺、想法或實際狀況。分不出來就是四元素還沒進身體；分不出來就是四元素還沒進身體。這一格失敗不要硬撐，火水風土四個單元是後面五個單元的地基。",
+   "prereq": [
+    "ch1-u3"
+   ],
+   "tight": [
+    "圖像觀察：能描述一張牌的畫面"
+   ],
+   "weak": [
+    "四元素：火的體感——急躁、擴張、想做的事"
+   ],
+   "lesson": {
+    "title": "塔羅教學/簡單學會塔羅牌/權杖的故事",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=iYln-wJ9hUc",
+    "duration": "7:53",
+    "why": "用一條故事線把權杖一路到十串起來，比逐張背關鍵字更容易長出體感。四元素是全課扇出最高的節點，這一週配置了最多的教學資源。"
+   },
+   "drills": [
+    {
+     "name": "四元素詳細解說",
+     "kind": "concept",
+     "target": "火水風土的整體框架",
+     "dose": "這支在火、水、風、土四個單元都會出現一次，第一次看先抓火的部分",
+     "title": "塔羅教學/學習塔羅牌最快的捷徑/四元素詳細解說",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=27UZo_fGYG8",
+     "duration": "11:51"
+    },
+    {
+     "name": "權杖一（王牌）",
+     "kind": "walk",
+     "target": "火元素的純粹起點",
+     "dose": "王牌是該元素最未分化的樣子，先從這裡建立體感",
+     "title": "☀️輕鬆學塔羅☀️權杖一．寶劍一．王牌講解",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=e01HUmCZymw",
+     "duration": "5:40"
+    },
+    {
+     "name": "權杖二",
+     "kind": "walk",
+     "target": "火在「二」這個階段的樣子",
+     "dose": "數字的完整意義要到 W7，現在只感受火",
+     "title": "☀️輕鬆學塔羅☀️權杖二",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=1IBqt8PmD64",
+     "duration": "3:01"
+    },
+    {
+     "name": "權杖四",
+     "kind": "walk",
+     "target": "火的穩定態",
+     "dose": "注意四張「四」都帶穩定感，火的穩定跟土的穩定不一樣",
+     "title": "☀️輕鬆學塔羅☀️權杖四",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=ogNFTKvUlco",
+     "duration": "8:20"
+    },
+    {
+     "name": "權杖五、權杖六",
+     "kind": "walk",
+     "target": "火的衝突與勝利",
+     "dose": "權杖五是四張「五」裡最外顯的一張，記住這個對比，W7 會用到",
+     "title": "☀️輕鬆學塔羅☀️權杖五．權杖六",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=uXP9a1CqfNg",
+     "duration": "14:36"
+    },
+    {
+     "name": "權杖九、權杖十",
+     "kind": "walk",
+     "target": "火燒到最後的樣子",
+     "dose": "十是溢出，不是圓滿。權杖十把這件事畫得最清楚",
+     "title": "☀️輕鬆學塔羅☀️權杖九．權杖十❤️",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=VjVo0-jbyOo",
+     "duration": "10:35"
+    }
+   ]
+  },
+  {
+   "id": "ch1-u6",
+   "name": "水：聖杯的體感",
+   "type": "bottleneck",
+   "week": "W3",
+   "assessment": "說出你這一週最「聖杯」的一件事，並解釋它為什麼是感覺而不是想做的事。能講出「這件事我想做，但我對它的感覺是另一回事」的差別才算過。",
+   "prereq": [
+    "ch1-u5"
+   ],
+   "tight": [
+    "四元素：火的體感"
+   ],
+   "weak": [
+    "四元素：水的體感——流動、關係、感覺"
+   ],
+   "lesson": {
+    "title": "塔羅教學!!簡單學會塔羅牌!!聖杯的故事!聖杯牌的應用",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=d_wj6_Uh7A4",
+    "duration": "3:51",
+    "why": "跟權杖那支同一個作法與同一個講者，四個牌組用同一套語言講完，比較起來才乾淨。"
+   },
+   "drills": [
+    {
+     "name": "聖杯一（王牌）",
+     "kind": "walk",
+     "target": "水元素的純粹起點",
+     "dose": "跟權杖一並排看，感受兩張王牌的差別",
+     "title": "☀️輕鬆學塔羅☀️聖杯一．王牌",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=ApmxYv4hqKc",
+     "duration": "5:41"
+    },
+    {
+     "name": "聖杯二",
+     "kind": "walk",
+     "target": "水的關係性",
+     "dose": "跟權杖二對照：同一個數字，火在看遠方，水在看對方",
+     "title": "☀️輕鬆學塔羅☀️聖杯二",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=RdqmUJARo0Y",
+     "duration": "12:08"
+    },
+    {
+     "name": "聖杯三",
+     "kind": "walk",
+     "target": "水的群體面",
+     "dose": "四張「三」的其中一張，注意水的三是共享而不是分工",
+     "title": "☀️輕鬆學塔羅☀️聖杯三",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=CIrIapI4AuI",
+     "duration": "11:15"
+    },
+    {
+     "name": "聖杯四",
+     "kind": "walk",
+     "target": "水的停滯態",
+     "dose": "四張「四」的第二張。權杖四是慶祝，聖杯四是厭倦",
+     "title": "☀️輕鬆學塔羅☀️聖杯四",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=_32_m2WjCP0",
+     "duration": "8:42"
+    },
+    {
+     "name": "聖杯五",
+     "kind": "walk",
+     "target": "水的失落",
+     "dose": "四張「五」的第二張。注意畫面裡沒倒的那兩個杯子",
+     "title": "☀️輕鬆學塔羅☀️聖杯五",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=9hVfY1Y8s_s",
+     "duration": "15:37"
+    },
+    {
+     "name": "聖杯八",
+     "kind": "walk",
+     "target": "水的主動離開",
+     "dose": "這張是 W8 落差清單的常客，先留個印象，W21 才會解得漂亮",
+     "title": "☀️輕鬆學塔羅☀️聖杯八",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=tVN1dNwcRmI",
+     "duration": "23:05"
+    }
+   ]
+  },
+  {
+   "id": "ch1-u7",
+   "name": "風：寶劍的體感",
+   "type": "bottleneck",
+   "week": "W3",
+   "assessment": "說出你這一週最「寶劍」的一件事，並解釋它為什麼是想法而不是感覺。「我很焦慮」是水還是風？答得出來並說明理由才算過。答不出來就回頭比較權杖與聖杯那兩個單元——風的體感要靠跟前兩個元素的對比才長得出來。",
+   "prereq": [
+    "ch1-u6"
+   ],
+   "tight": [
+    "四元素：火與水的體感"
+   ],
+   "weak": [
+    "四元素：風的體感——銳利、切割、想法與語言"
+   ],
+   "lesson": {
+    "title": "塔羅教學系列-簡單學會塔羅四元素",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=bsQe4x-DLJU",
+    "duration": "17:16",
+    "why": "四元素的第二種講法。風元素最容易跟水混淆（焦慮到底是感覺還是想法），多聽一種說法有幫助。"
+   },
+   "drills": [
+    {
+     "name": "寶劍二",
+     "kind": "walk",
+     "target": "風的僵局",
+     "dose": "蒙眼、雙劍交叉——這是「不想知道」的姿勢",
+     "title": "☀️輕鬆學塔羅☀️寶劍二",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=VIUluFdlzpo",
+     "duration": "2:37"
+    },
+    {
+     "name": "寶劍三、寶劍四",
+     "kind": "walk",
+     "target": "風的傷害與休止",
+     "dose": "寶劍三是全套牌裡最直白的一張圖，正好用來練「圖像先於牌義」",
+     "title": "輕鬆學塔羅．寶劍三．寶劍四",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=4F_WLwe-EY8",
+     "duration": "6:35"
+    },
+    {
+     "name": "寶劍六",
+     "kind": "walk",
+     "target": "風的過渡",
+     "dose": "四張「六」裡最安靜的一張",
+     "title": "☀️輕鬆學塔羅☀️寶劍六",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=ZvU_iRgZjHg",
+     "duration": "7:55"
+    },
+    {
+     "name": "寶劍七",
+     "kind": "walk",
+     "target": "風的迂迴",
+     "dose": "四張「七」都不踏實，寶劍七的不踏實是道德上的",
+     "title": "☀️輕鬆學塔羅☀️寶劍七",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=tMmr19nbNnI",
+     "duration": "9:18"
+    },
+    {
+     "name": "寶劍八、九、十",
+     "kind": "walk",
+     "target": "風走到極端的三張",
+     "dose": "這三張最容易嚇到來訪者。W10 會專門講去污名化的講法",
+     "title": "☀️輕鬆學塔羅☀️寶劍八．寶劍九．寶劍十",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=trcPLfccpMk",
+     "duration": "20:17"
+    },
+    {
+     "name": "寶劍五（含逆位擴充）",
+     "kind": "walk",
+     "target": "本課最重要的一張小牌",
+     "dose": "記住你現在對這張牌的困惑——W8 會把它寫進落差清單，W21 才會用旬星把它解開",
+     "title": "寶劍五．逆位（擴充版）",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=4ceo_RR-Cyk",
+     "duration": "28:38"
+    }
+   ]
+  },
+  {
+   "id": "ch1-u8",
+   "name": "土：錢幣的體感",
+   "type": "bottleneck",
+   "week": "W3",
+   "assessment": "把你這一週的一個煩惱同時用四個牌組各講一遍——想做的事、感覺、想法、實際狀況。四個角度都講得出來，四元素才算真的進身體了。",
+   "prereq": [
+    "ch1-u7"
+   ],
+   "tight": [
+    "四元素：火、水、風的體感"
+   ],
+   "weak": [
+    "四元素：土的體感——沉重、具體、實際狀況",
+    "能把同一件事拆進四個牌組"
+   ],
+   "lesson": {
+    "title": "2025塔羅牌教學課程(第二集)認識4元素",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=VCTV5JsAHSU",
+    "duration": "17:37",
+    "why": "四元素的第三種講法，也是收尾。三支聽下來如果還是分不清，就回頭重看火那一課，不要硬往下走——後面五個單元全部依賴這裡。"
+   },
+   "drills": [
+    {
+     "name": "錢幣一（王牌）",
+     "kind": "walk",
+     "target": "土元素的純粹起點",
+     "dose": "四張王牌到這裡集滿，把它們並排看一次",
+     "title": "☀️輕鬆學塔羅☀️錢幣一．五角星王牌",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=ft_wJd9SiwE",
+     "duration": "4:58"
+    },
+    {
+     "name": "錢幣二",
+     "kind": "walk",
+     "target": "土的動態平衡",
+     "dose": "四張「二」集滿，比較它們怎麼處理「一分為二」",
+     "title": "☀️輕鬆學塔羅☀️錢幣二",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=UF9l5GDoixw",
+     "duration": "4:04"
+    },
+    {
+     "name": "錢幣三",
+     "kind": "walk",
+     "target": "土的協作",
+     "dose": "跟聖杯三對照：水的三在共享，土的三在分工",
+     "title": "🌟輕鬆學塔羅🌟金幣三．錢幣三．星幣三",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=J03f6ydpwsc",
+     "duration": "17:57"
+    },
+    {
+     "name": "錢幣四、錢幣五",
+     "kind": "walk",
+     "target": "土的緊握與匱乏",
+     "dose": "四張「五」到這裡集滿。火是爭鬥、水是失落、風是羞辱、土是匱乏——同一個數字四張臉",
+     "title": "☀️輕鬆學塔羅☀️金幣四🪐金幣五🕊",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=nuRD731KvrA",
+     "duration": "28:35"
+    },
+    {
+     "name": "錢幣七、錢幣八",
+     "kind": "walk",
+     "target": "土的等待與精進",
+     "dose": "錢幣七是 W8 落差清單的第三個常客，記住你的困惑",
+     "title": "🌟輕鬆學塔羅🌟金幣七．金幣八🪙五角星偉特系統🌻自律學占卜🔮",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=CYmBG6noIv4",
+     "duration": "33:34"
+    },
+    {
+     "name": "錢幣十",
+     "kind": "walk",
+     "target": "土走到極致",
+     "dose": "跟權杖十並排看，同樣是十，一個是重擔一個是傳承",
+     "title": "🌟輕鬆學塔羅🌟金幣十🌼五角星十⭕️富貴世家．傳承",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=GhhrzilYxZY",
+     "duration": "16:11"
+    }
+   ]
+  },
+  {
+   "id": "ch1-u9",
+   "name": "數字的節奏：1、5、10 三個錨點",
+   "type": "foundation",
+   "week": "W4",
+   "assessment": "把四張「五」攤開，說出它們各自卡在哪裡，以及「卡住」這個共同點是怎麼在四種元素裡長出四張不同的臉。中間的 2、3、4、6–9 這時候還講不出來是正常的，那是刻意留白。",
+   "prereq": [
+    "ch1-u8"
+   ],
+   "tight": [
+    "四元素：四個牌組的體感"
+   ],
+   "weak": [
+    "數字階段：知道數字是過程的階段而不是分數"
+   ],
+   "lesson": {
+    "title": "Learning Numerology 1-10 in Tarot!",
+    "channel": "Anya Esma",
+    "url": "https://www.youtube.com/watch?v=c3cw4f1ArC0",
+    "duration": "16:30",
+    "why": "中文圈的數字教學多半直接給十個關鍵字，這支把數字講成一條有方向的過程線，正好對上本課「數字是階段」的主張。本週內容量刻意稀薄——這是設計，不是偷懶：中間的數字要留到 W7 才給，否則你會背而不是推。"
+   },
+   "drills": [
+    {
+     "name": "用數字學理解塔羅",
+     "en": "Numerology Tricks to Understand Your Cards",
+     "kind": "concept",
+     "target": "數字作為推導工具",
+     "dose": "英文，42 分鐘。只要抓 1／5／10 三個錨點，中間先不管",
+     "title": "Tarot Decoded: Numerology Tricks to Understand Your Cards",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=469jqn9SsnE",
+     "duration": "42:42"
+    },
+    {
+     "name": "元素與數字在小牌中的交會",
+     "en": "Elements & Numbers in the Minor Arcana",
+     "kind": "concept",
+     "target": "數字 × 元素的預告",
+     "dose": "這支是 W8 推導引擎的預習。現在看不懂沒關係，W8 會再看一次",
+     "title": "46: Trainee Tarot Part 4: Elements & Numbers in the Minor Arcana",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=kLThWQ8uYaI",
+     "duration": "30:50"
+    },
+    {
+     "name": "聖杯十",
+     "kind": "walk",
+     "target": "水的「十」",
+     "dose": "四張「十」集到第三張，開始比較它們的差異",
+     "title": "☀️輕鬆學塔羅☀️聖杯十",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=q4l1Bi_fOJw",
+     "duration": "21:49"
+    },
+    {
+     "name": "寶劍十",
+     "kind": "walk",
+     "target": "風的「十」",
+     "dose": "四張「十」集滿。溢出的方式各有不同，這是 W7 十階敘事弧的伏筆",
+     "title": "🔆輕鬆學塔羅🔆寶劍十．🌟學習心得分享",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=ZbKdeb3r8Dg",
+     "duration": "12:44"
+    },
+    {
+     "name": "聖杯七",
+     "kind": "walk",
+     "target": "「七」的不穩定",
+     "dose": "四張「七」全都帶著某種不踏實。這個共同點的原因要到 W19 生命之樹才會揭曉",
+     "title": "🔆輕鬆學塔羅🔆聖杯七",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=w98tgGAWQ3c",
+     "duration": "26:17"
+    }
+   ]
+  },
+  {
+   "id": "ch1-u10",
+   "name": "第一次完整解讀",
+   "type": "practice",
+   "week": "W5",
+   "assessment": "為自己做一次三張牌解讀，全程走完「問題→抽牌→觀察→串聯→收尾」五步，並寫進解讀日誌（此時只要兩行：問題與你的解讀，不必回填結果）。",
+   "prereq": [
+    "ch1-u4",
+    "ch1-u8",
+    "ch1-u9"
+   ],
+   "tight": [
+    "圖像觀察",
+    "四元素：四個牌組的體感",
+    "數字階段的三個錨點"
+   ],
+   "weak": [
+    "能獨立完成一次三張牌解讀",
+    "有一本開始累積的解讀日誌"
+   ],
+   "lesson": {
+    "title": "不用找占卜師自己做塔羅占卜！新手占卜步驟解密｜塔羅小教室＃18",
+    "channel": "Yoko 靈魂走讀",
+    "url": "https://www.youtube.com/watch?v=Y209TiTkaZw",
+    "duration": "17:01",
+    "why": "把一次完整占卜從頭到尾拆成步驟，正好對應本單元要求的五步流程。這是全課第一個成就感節點，刻意排在四元素之後——前兩週的乾澀是為了這一刻。"
+   },
+   "drills": [
+    {
+     "name": "三張牌陣的三種設計角度",
+     "kind": "concept",
+     "target": "同樣三張牌可以問出不同問題",
+     "dose": "牌陣的完整語法要到 W13，現在先用最簡單的三種",
+     "title": "如何只用三張牌占卜？從三種角度設計三張牌陣｜塔羅小教室",
+     "channel": "Yoko 靈魂走讀",
+     "url": "https://www.youtube.com/watch?v=kE4vteSThxc",
+     "duration": "8:25"
+    },
+    {
+     "name": "初學者適合的牌陣",
+     "kind": "concept",
+     "target": "為什麼先不用大牌陣",
+     "dose": "凱爾特十字為何對初學者是災難，W13 會完整說明",
+     "title": "塔羅牌陣太多種要選什麼呢?初學者適合牌陣解析｜塔羅小教室＃8",
+     "channel": "Yoko 靈魂走讀",
+     "url": "https://www.youtube.com/watch?v=5WM5E7vQPfw",
+     "duration": "5:33"
+    },
+    {
+     "name": "一小時學會占卜解牌",
+     "kind": "reading",
+     "target": "完整解讀的示範",
+     "dose": "看講者怎麼收尾——收尾比開場難",
+     "title": "【塔羅解牌】一小時學會占卜解牌，塔羅解牌技巧公開",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=Xq76vjpO3Gk",
+     "duration": "53:25"
+    },
+    {
+     "name": "簡單牌陣示範",
+     "en": "Trainee Tarot Part 8: Simple Spreads",
+     "kind": "reading",
+     "target": "英文的三張牌示範",
+     "dose": "英文。跟中文示範對照，你會看到收尾話術的文化差異",
+     "title": "60: Trainee Tarot Part 8: Simple Spreads",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=JgB6Y1LDVyI",
+     "duration": "21:31"
+    },
+    {
+     "name": "每張小牌背後都有一段星空",
+     "kind": "primer",
+     "target": "占星對應的第一滴水",
+     "dose": "只要知道「有這回事」就好，完全不必聽懂。這條線會在 W21 收束",
+     "title": "塔羅教學/星座與塔羅的關係/付費級內容公開",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=HenUEoDKMJU",
+     "duration": "20:00"
+    }
+   ]
+  },
+  {
+   "id": "ch1-u11",
+   "name": "倫理第一課：四條紅線",
+   "type": "ethics",
+   "week": "W5",
+   "assessment": "背熟四句轉介話術，並能在被問到醫療、法律、懷孕生死、他人隱私這四類問題時，三秒內說出拒絕與轉介的完整句子。要能一口氣講完，不能想。",
+   "prereq": [
+    "ch1-u10"
+   ],
+   "tight": [
+    "能完成一次三張牌解讀"
+   ],
+   "weak": [
+    "執業倫理：知道哪四類問題絕對不碰",
+    "有可以直接用的轉介話術"
+   ],
+   "lesson": {
+    "title": "占卜問了這些就會不準？五個不能問的占卜問題｜塔羅小教室＃24",
+    "channel": "Yoko 靈魂走讀",
+    "url": "https://www.youtube.com/watch?v=H3E0qBYphG8",
+    "duration": "12:49",
+    "why": "中文圈少數把「不該問什麼」講清楚的教學片。倫理在本課排在第五週而不是最後一週，因為它沒有任何塔羅先備知識——愈早建立愈省事，也愈不會養成壞習慣再來改。"
+   },
+   "drills": [
+    {
+     "name": "塔羅九誡：比準度更重要的品行",
+     "kind": "concept",
+     "target": "執業紅線的中文版本",
+     "dose": "完整的執業倫理框架在 CH4，這裡先建立底線意識",
+     "title": "【如何學習塔羅牌】塔羅九誡，比占卜準度更重要的品行!!",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=RCcm97So_44",
+     "duration": "18:16"
+    },
+    {
+     "name": "把選擇權還給來訪者",
+     "en": "Empowering Your Tarot Querent",
+     "kind": "concept",
+     "target": "主體性：不做命定式宣告",
+     "dose": "英文。這是畢業量表「主體性」那一項的核心，滿分定義是「交還來訪者選擇權」",
+     "title": "32. Empowering Your Tarot Querent",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=vZdEM_ugrVs",
+     "duration": "19:21"
+    },
+    {
+     "name": "想成為塔羅師該有的心態與能力",
+     "kind": "concept",
+     "target": "執業者的自我期待",
+     "dose": "注意講者把「能力」跟「準度」分開談",
+     "title": "【如何學習塔羅牌】想成為塔羅師很容易嗎？你該有的心態與能力。",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=vmuVuSbBql0",
+     "duration": "23:55"
+    },
+    {
+     "name": "占卜的心法與界線",
+     "kind": "concept",
+     "target": "什麼時候該停下來",
+     "dose": "",
+     "title": "塔羅占卜的心法，解讀運勢",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=SQZsSs-9dH4",
+     "duration": "13:44"
+    },
+    {
+     "name": "台灣在地的轉介資源與法規界線",
+     "kind": "primer",
+     "target": "1925 安心專線、113 保護專線與占卜業的法規界線",
+     "dose": "",
+     "title": null,
+     "channel": null,
+     "url": null,
+     "duration": null,
+     "note": "查過 @YokoTarot、@widetree_tarot、@幸福療心室、@tarot1314、@TarotMAX 五個中文教學頻道的完整片單，以及「塔羅 法律 界線」「占卜 執業 規範 台灣」等關鍵字搜尋，找不到任何一支談台灣在地轉介資源或占卜業法規界線的影片。這一格刻意留空——寧可留空，也不放一支泛談「不要鐵口直斷」但不含在地資訊的影片充數。W23 的倫理框架單元會以文字教材補上。"
+    }
+   ]
+  },
+  {
+   "id": "ch1-u12",
+   "name": "給別人讀：跨過對真人開口那道門檻",
+   "type": "practice",
+   "week": "W6",
+   "assessment": "為一個真人做一次三張牌解讀並全程錄音（錄音不錄影，門檻刻意設低）。錄音存好——W30 會要求你重聽這一份。過關條件不是解得好，是講完了。",
+   "prereq": [
+    "ch1-u10",
+    "ch1-u11"
+   ],
+   "tight": [
+    "能完成一次三張牌解讀",
+    "執業倫理：知道四條紅線"
+   ],
+   "weak": [
+    "跨過對真人開口的門檻",
+    "有開場與收尾的固定話術",
+    "會說「我不知道」"
+   ],
+   "lesson": {
+    "title": "61. Trainee Tarot Part 9: Tips and Advice for Giving Readings",
+    "channel": "Kelly-Ann Maddox",
+    "url": "https://www.youtube.com/watch?v=k6kZhvENNT8",
+    "duration": "32:40",
+    "why": "專講「幫別人解牌」的實務心理——緊張、卡住、不知道怎麼收尾。中文圈幾乎沒有這個主題的教學片，這是最完整的一支。"
+   },
+   "drills": [
+    {
+     "name": "引導對方抽牌的實際流程",
+     "kind": "reading",
+     "target": "面對真人時的動線",
+     "dose": "注意講者怎麼開場、怎麼交代規則",
+     "title": "#塔羅新手 #塔羅牌陣 #關係牌陣 #塔羅教學 #如何引導對方抽牌 #塔羅占卜示範",
+     "channel": "幸福療心室",
+     "url": "https://www.youtube.com/watch?v=Ro28NxBCTGA",
+     "duration": "19:33"
+    },
+    {
+     "name": "案例解牌示範",
+     "kind": "reading",
+     "target": "完整個案的節奏",
+     "dose": "解牌思維三集系列的第三集",
+     "title": "塔羅解牌思維(第三集)/案例解牌示範",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=P2hhNCw1h5I",
+     "duration": "29:30"
+    },
+    {
+     "name": "關係牌陣實例：這段關係能否發展",
+     "kind": "reading",
+     "target": "真實提問的處理",
+     "dose": "注意這類問題涉及第三人，觀察講者怎麼處理界線",
+     "title": "塔羅實例教學：利用關係牌陣看『關係能否發展』",
+     "channel": "波德神秘學",
+     "url": "https://www.youtube.com/watch?v=dJz1nWOrTaU",
+     "duration": "6:51"
+    },
+    {
+     "name": "深化你的理解",
+     "en": "Trainee Tarot Part 6: Deepening Your Understanding",
+     "kind": "concept",
+     "target": "Level 1 收尾與 Level 2 銜接",
+     "dose": "英文。看完這支就可以進 CH2 了",
+     "title": "54: Trainee Tarot Part 6: Deepening Your Understanding",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=86krFVp8hzk",
+     "duration": "27:59"
+    }
+   ]
+  }
+ ]
+}

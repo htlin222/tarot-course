@@ -1,0 +1,333 @@
+{
+ "$schema": "../src/build/course.schema.json",
+ "site": {
+  "project": "tarot-course",
+  "name": "塔羅解讀課程",
+  "url": "https://tarot-course.pages.dev",
+  "locale": "zh-Hant",
+  "ogLocale": "zh_TW",
+  "brandIcon": "sparkles",
+  "title": "塔羅解讀課程 — 從零到能為別人負責任地解一次牌",
+  "description": "62 個單元、四個階段，把 78 張牌從死背改成推導。每個對應系統都標明它是史料可考、黃金黎明的建構，還是二十世紀的發明——包含那些坊間講得最理所當然、其實查無實據的部分。",
+  "ogDescription": "四元素、數字、宮廷牌、旬星、生命之樹，一層一層推導上去。附學習順序圖與先備知識鏈，卡住的時候知道該回頭補哪一課。",
+  "keywords": [
+   "塔羅教學",
+   "偉特塔羅",
+   "塔羅自學",
+   "小牌推導",
+   "宮廷牌",
+   "旬星",
+   "生命之樹",
+   "塔羅倫理"
+  ],
+  "audience": "零基礎自學者，以及想把直覺解牌補上系統骨架的人",
+  "about": [
+   "塔羅牌",
+   "偉特塔羅",
+   "西洋神祕學",
+   "占卜倫理"
+  ],
+  "learningResourceType": [
+   "影片課程",
+   "自學教材",
+   "技能評估"
+  ]
+ },
+ "hero": {
+  "eyebrow": "30 週自學課程",
+  "heading": "把 78 張牌從死背改成推導",
+  "lede": "四個階段、{units} 個單元。課程順序不是照主題方便排的，而是照<strong>知識依賴圖</strong>——每個單元都寫明<strong>你需要先會什麼</strong>，卡住的時候知道該回頭補哪一課。{problems} 個對應系統全部標明出處：哪些是史料可考，哪些是 1888 年黃金黎明的建構，哪些根本是二十世紀的發明。"
+ },
+ "ui": {
+  "searchPlaceholder": "搜尋單元、牌名或概念…",
+  "tabs": {
+   "course": "課程內容",
+   "player": "上課模式",
+   "stance": "這門課的立場"
+  },
+  "progressLabel": "學習進度",
+  "facetLabel": "依知識節點篩選",
+  "assessmentLabel": "怎麼確認自己學會了",
+  "tightLabel": "你需要先會",
+  "weakLabel": "學完你能做到",
+  "lessonLabel": "主課",
+  "drillEvidenceLabel": "這類說法的出處",
+  "unitEvidenceLabel": "說法出處",
+  "prereqLabel": "先修單元",
+  "stats": [
+   {
+    "icon": "layers",
+    "field": "units",
+    "label": "個單元"
+   },
+   {
+    "icon": "clock",
+    "field": "duration",
+    "label": "課程時長"
+   },
+   {
+    "icon": "book-open",
+    "field": "lesson_units",
+    "label": "堂主課"
+   },
+   {
+    "icon": "video",
+    "field": "drill_units",
+    "label": "支延伸影片"
+   },
+   {
+    "icon": "git-branch",
+    "field": "problem_units",
+    "label": "個對應系統"
+   },
+   {
+    "icon": "scroll-text",
+    "field": "evidence_checked",
+    "label": "則出處考據"
+   }
+  ],
+  "unitTypes": {
+   "bottleneck": "樞紐週",
+   "chokepoint": "高失敗點",
+   "system": "對應系統",
+   "foundation": "基礎",
+   "ethics": "倫理",
+   "practice": "實戰",
+   "optional": "非評量",
+   "guide": "說明"
+  },
+  "evidenceRows": [
+   {
+    "field": "summary",
+    "label": "摘要"
+   },
+   {
+    "field": "origin",
+    "label": "這個說法從哪來"
+   },
+   {
+    "field": "documented",
+    "label": "史料能支持到哪"
+   },
+   {
+    "field": "invented",
+    "label": "哪一部分是後人加的"
+   },
+   {
+    "field": "why_still_useful",
+    "label": "那為什麼還教它"
+   },
+   {
+    "field": "red_flags",
+    "label": "常見誤傳",
+    "type": "flags"
+   },
+   {
+    "field": "caveats",
+    "label": "課程須誠實告知"
+   }
+  ],
+  "problemType": "system",
+  "facetClear": "清除知識節點篩選",
+  "facetPrefix": "節點",
+  "emptyTitle": "找不到符合的內容",
+  "emptyHint": "換個關鍵字，或清除知識節點篩選再試一次。",
+  "playlistSearch": "搜尋播放清單…",
+  "prevLabel": "上一部影片",
+  "nextLabel": "下一部影片",
+  "doneLabel": "完成",
+  "openExternal": "在 YouTube 開啟",
+  "moreLabel": "選片理由與自我檢核",
+  "discussLabel": "討論",
+  "discussNote": "留言會同步到 GitHub Discussions，需要 GitHub 帳號才能發言。每支影片各有一串討論。"
+ },
+ "kinds": [
+  {
+   "id": "concept",
+   "label": "觀念",
+   "tone": "accent"
+  },
+  {
+   "id": "walk",
+   "label": "逐張",
+   "tone": "success"
+  },
+  {
+   "id": "reading",
+   "label": "實戰",
+   "tone": "danger"
+  },
+  {
+   "id": "primer",
+   "label": "補課",
+   "tone": "attention"
+  },
+  {
+   "id": "source",
+   "label": "考據",
+   "tone": "neutral"
+  }
+ ],
+ "grades": [
+  {
+   "id": "documented",
+   "label": "史料可考",
+   "tone": "success"
+  },
+  {
+   "id": "constructed",
+   "label": "建構傳統",
+   "tone": "accent"
+  },
+  {
+   "id": "modern",
+   "label": "現代發明",
+   "tone": "attention"
+  },
+  {
+   "id": "debunked",
+   "label": "已被推翻",
+   "tone": "danger"
+  }
+ ],
+ "languages": {
+  "zh": "繁中",
+  "en": "English"
+ },
+ "taxonomy": {
+  "facets": "taxonomy.nodes"
+ },
+ "nav": [
+  {
+   "title": "前半段：安全與流暢",
+   "chapters": [
+    "CH1",
+    "CH2"
+   ]
+  },
+  {
+   "title": "後半段：深度與責任",
+   "chapters": [
+    "CH3",
+    "CH4"
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "code": "CH1",
+   "title": "能讀",
+   "icon": "eye",
+   "source": "ch1",
+   "units": 12,
+   "drills": 62
+  },
+  {
+   "code": "CH2",
+   "title": "讀得準",
+   "icon": "ruler",
+   "source": "ch2",
+   "units": 18,
+   "drills": 92
+  },
+  {
+   "code": "CH3",
+   "title": "讀得深",
+   "icon": "layers",
+   "source": "ch3",
+   "units": 20,
+   "drills": 96
+  },
+  {
+   "code": "CH4",
+   "title": "對得起人",
+   "icon": "heart-handshake",
+   "source": "ch4",
+   "units": 12,
+   "drills": 56
+  }
+ ],
+ "audit": {
+  "duration": {
+   "lesson": {
+    "min": "3:30",
+    "max": "120:00"
+   },
+   "drill": {
+    "min": "1:00",
+    "max": "100:00"
+   }
+  },
+  "driftSeconds": 30,
+  "minViews": 1200,
+  "metaCoverage": 1,
+  "drillsPerUnit": {
+   "min": 3,
+   "max": 10
+  },
+  "maxSharedVideos": 80,
+  "requireAssessment": [
+   "bottleneck",
+   "chokepoint",
+   "system",
+   "foundation",
+   "ethics",
+   "practice"
+  ],
+  "minAssessmentChars": 60,
+  "minCitations": 2,
+  "allowMissingUrls": 25
+ },
+ "stance": {
+  "title": "這門課的立場",
+  "intro": "塔羅教學市場有一個長年的壞習慣：把十九世紀末某個結社發明的對應系統，講成古埃及祭司的祕傳。這門課的每一個對應系統都標了出處分級，你可以自己去查。以下三條是開課前必須先講清楚的。",
+  "verdicts": {
+   "concept-1": "塔羅起源於十五世紀義大利的紙牌遊戲，埃及起源說是 1781 年的發明。",
+   "concept-2": "生命之樹、旬星、希伯來字母的對應全部出自黃金黎明，不是塔羅本源。",
+   "concept-3": "「愚人之旅」是 1960 年代的敘事框架，不是古代傳統。"
+  },
+  "outroTitle": "那為什麼還要教這些？",
+  "outro": "因為<strong>一個系統不必古老才有用</strong>。黃金黎明的對應是一套設計得極為精巧的助憶結構——它讓 78 張牌從需要死背變成可以推導，這件事本身就有價值。問題從來不在於它是被發明的，而在於<strong>把發明講成祕傳</strong>：一旦學生以為自己學的是失傳千年的智慧，就失去了質疑它、修改它、在它失效時關掉它的能力。這門課的 W22 有一整個單元在講「何時該關掉所有對應、只讀圖」，那個單元存在的前提，就是你知道這些對應是人做出來的。"
+ },
+ "landing": {
+  "howTitle": "怎麼用這門課",
+  "steps": [
+   {
+    "icon": "git-branch",
+    "title": "照順序走",
+    "body": "每個單元都標了「你需要先會什麼」與先修單元連結。順序不是建議，是依賴關係——跳過四元素直接學宮廷牌，一定會撞牆。"
+   },
+   {
+    "icon": "circle-check",
+    "title": "每單元自我檢核",
+    "body": "每個單元都有一個可以自己做的檢核方法。做不到就別往下走，回頭看標示的先修單元，或看該單元的「補課」影片。"
+   },
+   {
+    "icon": "scroll-text",
+    "title": "順便知道出處",
+    "body": "每個對應系統都標了它是史料可考、黃金黎明的建構，還是二十世紀的發明。這是這門課跟其他塔羅課最大的差別。"
+   }
+  ],
+  "stanceTitle": "開始之前，先知道這件事",
+  "stanceLede": "塔羅教學市場長年把十九世紀末發明的對應系統講成古代祕傳。與其讓你學完才發現，不如一開始就講清楚。",
+  "chaptersTitle": "四個階段，從看得懂圖到對得起人",
+  "ctaTitle": "準備好就開始",
+  "ctaLede": "{units} 個單元、{videos} 支影片，全部免費。進度存在你自己的瀏覽器裡，沒有帳號、沒有後端。"
+ },
+ "footer": {
+  "disclaimer": "<strong>免責聲明。</strong>本課程教的是一套象徵解讀與晤談技巧，<strong>不具備預測未來的能力，也不構成醫療、法律、財務或心理治療建議</strong>。課程明確要求執業者不處理醫療診斷、法律訴訟、懷孕生死與第三人隱私類問題，並在 CH4 教授辨識脆弱個案與轉介的流程。若你正處於自傷風險、精神症狀、受暴或成癮困境，請直接尋求專業協助（台灣：安心專線 1925、保護專線 113），不要以占卜代替就醫。",
+  "credits": "影片為 YouTube 上第三方創作者的作品，版權歸原頻道所有，本站僅提供連結。"
+ },
+ "llms": {
+  "summary": "這是一門免費的線上塔羅自學課程，分四個階段、涵蓋 {problems} 個對應系統，依知識依賴圖排序而非主題方便。所有影片皆為 YouTube 上第三方頻道的作品，本站僅提供策展與連結。",
+  "stanceIntro": "課程中 {evidence} 個對應系統全部標明出處分級，結果照實呈現，包含對塔羅傳統本身不利的部分：",
+  "stanceConclusion": "簡言之：塔羅的對應系統絕大多數是十九世紀末黃金黎明的建構，不是古代傳承。這不減損它作為助憶結構的實用價值，但把發明講成祕傳會讓學習者失去質疑它的能力。",
+  "disclaimer": "本課程不具備預測未來的能力，不構成醫療、法律、財務或心理治療建議。脆弱處境請尋求專業協助，不要以占卜代替就醫。"
+ },
+ "evidenceAlias": {
+  "ch3-u11": "ch3-u10",
+  "ch3-u13": "ch3-u12",
+  "ch3-u15": "ch3-u14",
+  "ch2-u17": "ch2-u16"
+ }
+}

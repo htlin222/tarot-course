@@ -1,0 +1,332 @@
+{
+ "conditions": [
+  {
+   "unit": "ch2-u9",
+   "name": "力量與正義的編號互換",
+   "evidence_grade": "constructed",
+   "summary": "RWS 把力量編為 VIII、正義編為 XI；馬賽系統至今仍是相反的。這個改動是 A. E. Waite 依黃金黎明的星座對應做的——力量對應獅子座、正義對應天秤座，照黃道順序獅子在天秤之前，所以編號被調換。這是全課第一次正面碰到「這套系統是被設計出來的」這件事。",
+   "origin": "1888 年後黃金黎明的內部對應表，1909 年隨 RWS 牌組公開。",
+   "documented": "馬賽系統與 RWS 的編號差異、Waite 本人的著作、黃金黎明的星座對應表——三者都是可查證的出版品。",
+   "invented": "「這個編號有神聖依據」的說法。編號被改過這件事本身，就證明編號是人訂的。",
+   "why_still_useful": "這是最好的教學案例：一個具體、可查證、影響到你手上這副牌的設計決定。學生看過一次編號被改的理由，之後看待其他對應的態度就會不同。",
+   "red_flags": [
+    "「力量本來就是第八張」——取決於你用哪一套系統",
+    "「Waite 改編號是為了隱藏祕密」——他是為了讓大牌對上黃道順序"
+   ],
+   "caveats": "本課全程使用 RWS 的編號（力量 VIII、正義 XI），但學生必須知道另一套存在且同樣合法。",
+   "citations": [
+    {
+     "doi": "10.4324/9781315745916-36",
+     "title": "Arthur Edward Waite",
+     "journal": "The Occult World",
+     "year": 2014,
+     "url": "https://doi.org/10.4324/9781315745916-36",
+     "design": "case-study",
+     "takeaway": "Waite 的思想脈絡與他在塔羅設計上的具體決定。"
+    },
+    {
+     "doi": "10.1163/1873-8338_dgwe_dgwe_374",
+     "title": "Waite, Arthur Edward",
+     "journal": "Dictionary of Gnosis &amp; Western Esotericism",
+     "year": 2006,
+     "url": "https://doi.org/10.1163/1873-8338_dgwe_dgwe_374",
+     "design": "conceptual-analysis",
+     "takeaway": "工具書條目，確認 Waite 與黃金黎明的關係以及他公開對應系統的時間點。"
+    }
+   ]
+  },
+  {
+   "unit": "ch3-u8",
+   "name": "RWS 的圖像來源：Pamela Colman Smith 與 Sola Busca",
+   "evidence_grade": "documented",
+   "summary": "整副 RWS 的 78 張圖是 Pamela Colman Smith 在 1909 年畫的，其中數張小牌的構圖明顯取材自 1491 年的 Sola Busca 牌組——那是現存最早有場景圖的小牌牌組，而且 1907 年才在大英博物館公開展出照片。這是一條有實物可對照的視覺傳承線，屬於本課少數「史料可考」等級的內容。",
+   "origin": "1909 年 Rider 公司出版，Waite 構思、Smith 繪製。Sola Busca 的照片於 1907 年由大英博物館取得。",
+   "documented": "Smith 的生平、她與黃金黎明的關係、Sola Busca 牌組的年代與大英博物館的取得時間、以及數張牌構圖的直接對照——全部有實物與檔案可考。",
+   "invented": "「圖像是靈性啟示」這類說法。這些圖有明確的視覺來源與繪製者。",
+   "why_still_useful": "考據不只是學術問題，也是誰被記住的問題。這副牌至今被稱為「偉特牌」，Smith 拿的是一次性的微薄報酬。把她的名字講出來，是這門課的基本要求。",
+   "red_flags": [
+    "「偉特牌是 Waite 畫的」——是 Pamela Colman Smith 畫的",
+    "「RWS 的小牌場景圖是首創」——Sola Busca 早了四百多年",
+    "「每個符號都有隱藏的密教意義」——有些是，有些是畫家的構圖選擇"
+   ],
+   "caveats": "本課使用「RWS」而非「偉特牌」這個稱呼，就是為了讓 Smith 的名字留在系統裡。",
+   "citations": [
+    {
+     "doi": "10.3828/liverpool/9781949979398.001.0001",
+     "title": "Pamela Colman Smith",
+     "journal": "",
+     "year": 2021,
+     "url": "https://doi.org/10.3828/liverpool/9781949979398.001.0001",
+     "design": "case-study",
+     "takeaway": "目前最完整的 Smith 學術傳記，處理她的藝術訓練、劇場背景與塔羅工作的關係。"
+    },
+    {
+     "doi": "10.3828/liverpool/9781949979398.003.0001",
+     "title": "Introduction",
+     "journal": "Pamela Colman Smith",
+     "year": 2021,
+     "url": "https://doi.org/10.3828/liverpool/9781949979398.003.0001",
+     "design": "case-study",
+     "takeaway": "導論章節，整理 Smith 長期被學術與通俗論述雙重忽略的過程。"
+    },
+    {
+     "doi": "10.1093/oseo/instance.00249550",
+     "title": "The Tarot Cards",
+     "journal": "Arthur Symons: Selected Writings",
+     "year": 1974,
+     "url": "https://doi.org/10.1093/oseo/instance.00249550",
+     "design": "case-study",
+     "takeaway": "同時代文學圈對塔羅的記述，可以看到 Smith 所處的象徵主義藝文環境。"
+    }
+   ]
+  },
+  {
+   "unit": "ch3-u9",
+   "name": "榮格語彙在塔羅圈的使用與濫用",
+   "evidence_grade": "modern",
+   "summary": "「原型」與「共時性」是塔羅圈引用最多的兩個榮格概念，也是被曲解最嚴重的兩個。榮格本人從未把塔羅當成他理論的應用工具，這條連結是二十世紀後半的塔羅作者建立的。原型在榮格的原始定義裡是一種形式傾向而非固定的角色清單；共時性是一個有嚴格條件的概念，不等於「巧合就是有意義」。",
+   "origin": "榮格的理論本身出自二十世紀前半；把它套到塔羅上則是 1960 年代之後的事，與愚人之旅框架大致同期。",
+   "documented": "榮格著作中原型與共時性的原始定義，以及他實際討論過的占卜方法（主要是易經而非塔羅）。",
+   "invented": "「二十二張大牌就是二十二個榮格原型」這種一對一映射。榮格沒有提出過固定數量的原型清單。",
+   "why_still_useful": "投射這個機制確實解釋了塔羅為什麼常常有用——模糊的象徵讓人把自己的處境投射進去，因而看見原本說不出口的東西。但同一個機制也解釋了它為什麼會失效：投射進去的東西不見得是真的。",
+   "red_flags": [
+    "「共時性證明塔羅有超自然效力」——共時性是一個描述性概念，不是因果機制",
+    "「大牌是集體無意識的原型」——榮格未曾如此主張",
+    "「榮格用塔羅做心理治療」——沒有證據"
+   ],
+   "caveats": "本課使用「投射」這個概念來解釋塔羅的運作機制，並且明說這個解釋同時是它的限制。",
+   "citations": [
+    {
+     "doi": "10.1515/9780691213170-007",
+     "title": "5. Synchronicity",
+     "journal": "Jung on Synchronicity and the Paranormal",
+     "year": 1999,
+     "url": "https://doi.org/10.1515/9780691213170-007",
+     "design": "conceptual-analysis",
+     "takeaway": "共時性的原始文本，可以直接對照塔羅圈的轉述版本差多少。"
+    },
+    {
+     "doi": "10.1515/9781400850969.3",
+     "title": "Archetypes of the Collective Unconscious",
+     "journal": "Collected Works of C.G. Jung, Volume 9 (Part 1): Archetypes and the Collective Unconscious",
+     "year": 2014,
+     "url": "https://doi.org/10.1515/9781400850969.3",
+     "design": "conceptual-analysis",
+     "takeaway": "原型概念的原始定義：形式傾向而非固定角色清單。"
+    },
+    {
+     "doi": "10.47191/ijsshr/v9-i5-137",
+     "title": "Illocutionary Acts in Youtube Tarot Reading: A Pragmatic Perspective",
+     "journal": "International Journal of Social Science and Human Research",
+     "year": 2026,
+     "url": "https://doi.org/10.47191/ijsshr/v9-i5-137",
+     "design": "corpus-study",
+     "takeaway": "以語用學分析 YouTube 塔羅解讀的實際語句，是理解本課大量使用的教材語言型態的一個切入點。"
+    }
+   ]
+  },
+  {
+   "unit": "ch3-u10",
+   "name": "生命之樹與數字牌的對應",
+   "evidence_grade": "constructed",
+   "summary": "十個質點對應數字牌 1–10，是黃金黎明的建構。卡巴拉本身是猶太神祕主義傳統，最早的文獻可追到中世紀；把它接上塔羅則是十九世紀末的事，而且走的是文藝復興「基督教卡巴拉」那條被大幅改造過的支線，不是猶太傳統本身。這個對應解釋了為什麼四張「七」全都帶著不穩定的質地——第七個質點 Netzach 在樹上的位置本來就是失衡的。",
+   "origin": "黃金黎明內部教材，經 Liber 777 等對應總表公開化。",
+   "documented": "猶太卡巴拉的文獻年代、基督教卡巴拉在文藝復興的形成、黃金黎明的成立年代——三段各自都有紮實的學術研究。",
+   "invented": "把三者串成一條「古代傳承」的敘事。實際上是三個不同時期、不同文化脈絡的東西被十九世紀的英國人接在一起。",
+   "why_still_useful": "它替十階敘事弧提供了結構性的解釋。W7 你只能觀察到「四張七都不太穩」，W19 才知道為什麼——這種延遲揭曉本身就是好的教學設計，即使揭曉的答案是人造的。",
+   "red_flags": [
+    "「卡巴拉塔羅是猶太密傳」——猶太卡巴拉研究裡沒有塔羅",
+    "「生命之樹是塔羅的隱藏結構」——是後來疊上去的",
+    "「質點對應有神聖依據」——是編纂決定"
+   ],
+   "caveats": "本課完整教授這套對應，因為它確實好用；但每次都會標明它的年代與來源，也會指出把猶太傳統當成神祕學裝飾品這件事本身的問題。",
+   "citations": [
+    {
+     "doi": "10.1163/1873-8338_dgwe_dgwe_186",
+     "title": "Kabbalah",
+     "journal": "Dictionary of Gnosis &amp; Western Esotericism",
+     "year": 2006,
+     "url": "https://doi.org/10.1163/1873-8338_dgwe_dgwe_186",
+     "design": "systematic-review",
+     "takeaway": "卡巴拉傳統本身的年代與內容界定，用來對照神祕學圈的版本。"
+    },
+    {
+     "doi": "10.1163/1873-8338_dgwe_dgwe_075",
+     "title": "Christian Kabbalah",
+     "journal": "Dictionary of Gnosis &amp; Western Esotericism",
+     "year": 2006,
+     "url": "https://doi.org/10.1163/1873-8338_dgwe_dgwe_075",
+     "design": "conceptual-analysis",
+     "takeaway": "基督教卡巴拉這條改造過的支線，正是黃金黎明所繼承的那一條。"
+    },
+    {
+     "doi": "10.1515/9780791480106-009",
+     "title": "The Hermetic Order of the Golden Dawn",
+     "journal": "Western Esotericism and Rituals of Initiation",
+     "year": 2012,
+     "url": "https://doi.org/10.1515/9780791480106-009",
+     "design": "case-study",
+     "takeaway": "黃金黎明的儀式與教材結構研究，說明對應系統在其中扮演的角色。"
+    }
+   ]
+  },
+  {
+   "unit": "ch3-u12",
+   "name": "二十二條路徑與希伯來字母",
+   "evidence_grade": "constructed",
+   "summary": "二十二張大牌對應二十二個希伯來字母、對應生命之樹上的二十二條路徑。這個「正好」是設計的結果而不是巧合：《形成之書》（Sefer Yetzirah，約成書於西元二至六世紀之間）早就把二十二個字母分成三母、七雙、十二單三類，黃金黎明把大牌配了上去。數字先存在，牌被填進去。",
+   "origin": "字母分層出自《形成之書》；字母與大牌的配對出自黃金黎明。兩者相差一千五百年以上。",
+   "documented": "《形成之書》的文本、年代與內容分層，有完整的學術版本與研究。",
+   "invented": "大牌與字母的配對，以及不同神祕學派系對這個配對的版本差異（Waite 與 Crowley 就不完全相同）。",
+   "why_still_useful": "老實說，用處有限——這是本課唯一標明「不列入評量」的節點。它在知識依賴圖上沒有任何下游，學了不會解鎖別的東西。保留它的理由是讓學生看見整個系統的樣子，包括它人造的接縫在哪裡。",
+   "red_flags": [
+    "「希伯來字母對應是塔羅的原始設計」——晚了一千五百年",
+    "「這個對應只有一種版本」——至少有兩種主流版本互相衝突"
+   ],
+   "caveats": "本單元明確不列入評量，允許「聽懂但暫時用不上」。若課程時數受限，這是第一個該砍掉的單元。",
+   "citations": [
+    {
+     "doi": "10.3735/9781935306191.book-part-031",
+     "title": "Sefer Yetzirah\tca. 200 CE",
+     "journal": "Milestone Documents of World Religions",
+     "year": 2011,
+     "url": "https://doi.org/10.3735/9781935306191.book-part-031",
+     "design": "case-study",
+     "takeaway": "《形成之書》的文本與年代定位，確認字母分層的原始出處早於塔羅一千多年。"
+    },
+    {
+     "doi": "10.9783/9780812294798-001",
+     "title": "A Note on Transliteration of the Hebrew Alphabet",
+     "journal": "\"Sefer Yesirah\" and Its Contexts",
+     "year": 2018,
+     "url": "https://doi.org/10.9783/9780812294798-001",
+     "design": "conceptual-analysis",
+     "takeaway": "字母轉寫與文本脈絡的學術處理，可用來建立本課所需的中文譯名對照基礎。"
+    },
+    {
+     "doi": "10.1163/1877-5888_rpp_sim_10856",
+     "title": "Yetzirah, Sefer",
+     "journal": "Religion Past and Present",
+     "year": 2011,
+     "url": "https://doi.org/10.1163/1877-5888_rpp_sim_10856",
+     "design": "systematic-review",
+     "takeaway": "工具書條目，界定《形成之書》在猶太思想史中的位置。"
+    }
+   ]
+  },
+  {
+   "unit": "ch3-u14",
+   "name": "三十六旬星與小牌 2–10",
+   "evidence_grade": "constructed",
+   "summary": "旬星本身是真的很古老——古埃及天文學把黃道帶切成三十六個十度區間，用來計時與觀星，這一段有紮實的天文學史研究。但「三十六旬對應塔羅小牌 2–10」這個配對是黃金黎明做的。這兩件事必須分開講：旬星古老，旬星與塔羅的婚姻年輕。",
+   "origin": "旬星系統：古埃及天文學，後經希臘化時期占星學傳入西方。旬星與塔羅的對應：1888 年後的黃金黎明。",
+   "documented": "埃及旬星的天文學功能、星表實物、以及它進入希臘化占星學的路徑——Neugebauer 等人的研究處理得非常紮實。",
+   "invented": "旬星與小牌的一對一配對，以及配對所依據的行星次序選擇。",
+   "why_still_useful": "這是全課投報率最高的一週。W8 那份推導不出來的落差清單，在這裡會整份消解——寶劍五「以不光彩手段取得的表面勝利」推不出來，是因為它的旬星是金星在水瓶。一套人造的系統能解決真實的困惑，這件事本身就值得學。",
+   "red_flags": [
+    "「旬星對應自古存在於塔羅」——旬星古老，配對年輕",
+    "「這是埃及祭司的占卜術」——埃及旬星的用途是計時，不是占卜塔羅"
+   ],
+   "caveats": "本課花兩個單元教這套系統並認為它極有價值，但學生必須能分辨「旬星很古老」與「旬星對應塔羅很古老」這兩句話的差別。",
+   "citations": [
+    {
+     "doi": "10.1007/978-1-4612-5559-8_11",
+     "title": "The Egyptian “Decans”",
+     "journal": "Astronomy and History Selected Essays",
+     "year": 1983,
+     "url": "https://doi.org/10.1007/978-1-4612-5559-8_11",
+     "design": "systematic-review",
+     "takeaway": "Neugebauer 對埃及旬星的經典研究，說明旬星的原始功能是計時而非占卜。"
+    },
+    {
+     "doi": "10.1016/0083-6656(55)90011-8",
+     "title": "The Egyptian “decans”",
+     "journal": "Vistas in Astronomy",
+     "year": 1955,
+     "url": "https://doi.org/10.1016/0083-6656(55)90011-8",
+     "design": "systematic-review",
+     "takeaway": "旬星天文學功能的早期權威論述，是後續所有旬星史研究的基礎。"
+    },
+    {
+     "doi": "10.4324/9781315745916-29",
+     "title": "The Hermetic Order of the Golden Dawn",
+     "journal": "The Occult World",
+     "year": 2014,
+     "url": "https://doi.org/10.4324/9781315745916-29",
+     "design": "systematic-review",
+     "takeaway": "確認旬星與塔羅的配對出自黃金黎明的教材體系而非任何古代文獻。"
+    }
+   ]
+  },
+  {
+   "unit": "ch3-u16",
+   "name": "元素尊卑運算",
+   "evidence_grade": "constructed",
+   "summary": "元素尊卑（elemental dignities）是黃金黎明的一套運算規則：相鄰的牌依元素關係彼此加強或削弱。它的底層是古典四元素學說——火與風相容、水與土相容、火與水對立——那套學說本身可追到前蘇格拉底時期的恩培多克勒與亞里斯多德。但把它做成一套牌陣運算規則，是十九世紀末的事。",
+   "origin": "古典四元素學說：古希臘自然哲學。元素尊卑運算：黃金黎明的塔羅教材。",
+   "documented": "四元素學說在古希臘自然哲學中的形成與後世接受史，有完整的學術研究。",
+   "invented": "把元素相容性轉換成塔羅牌陣中的加強／削弱運算，以及運算的具體規則——不同教學者之間的規則甚至不完全一致。",
+   "why_still_useful": "它把「牌與牌會互相影響」這個模糊的直覺，變成一套可以檢查的運算。本課刻意把它排在 W22 而不是更早：學生必須先在 W17 的敘事整合遇到真實的困惑，這套運算才會變成答案而不是負擔。",
+   "red_flags": [
+    "「元素尊卑是唯一正確的組合讀法」——至少有兩套規則版本互相衝突",
+    "「這是古代的牌陣技術」——古代的是四元素學說，不是這套運算"
+   ],
+   "caveats": "本課教兩種版本的運算規則，並且明說它們有分歧——分歧本身就是下一個單元（多系統仲裁）的教材。",
+   "citations": [
+    {
+     "doi": "10.1163/9789004443358_013",
+     "title": "Aristotle, Empedocles, and the Reception of the Four Elements Hypothesis",
+     "journal": "Brill's Companion to the Reception of Presocratic Natural Philosophy in Later Classical Thought",
+     "year": 2021,
+     "url": "https://doi.org/10.1163/9789004443358_013",
+     "design": "systematic-review",
+     "takeaway": "四元素學說的形成與接受史，說明元素相容性這個概念的真實年代與脈絡。"
+    },
+    {
+     "doi": "10.1515/9780791480106-009",
+     "title": "The Hermetic Order of the Golden Dawn",
+     "journal": "Western Esotericism and Rituals of Initiation",
+     "year": 2012,
+     "url": "https://doi.org/10.1515/9780791480106-009",
+     "design": "case-study",
+     "takeaway": "黃金黎明如何把古典元素學說改造成可操作的儀式與占卜技術。"
+    }
+   ]
+  },
+  {
+   "unit": "ch3-u18",
+   "name": "何時該關掉所有對應",
+   "evidence_grade": "modern",
+   "summary": "本課從 W2 教你只讀圖，中間疊了六層對應系統，到 W22 要教你把它們關掉。這個做法沒有任何傳統依據——它是本課程自己的教學主張，屬於當代塔羅實踐的一種立場，不是任何古代或黃金黎明的教法。誠實起見必須說明：這是編者的判斷。",
+   "origin": "當代塔羅實踐的一種取向，強調解讀者對自己所用工具保有選擇權。本課的具體設計為原創。",
+   "documented": "當代塔羅實踐的多樣性與從業者對系統的不同態度，有若干田野與文化研究可參考。",
+   "invented": "「學完再關掉」這個具體的教學順序，是本課程的設計主張。",
+   "why_still_useful": "一個學過所有對應之後選擇不用的人，跟一個沒學過所以不用的人，做的是完全不同的事。前者知道自己放棄了什麼、為什麼放棄；後者只是不知道。這個差別正是本課存在的理由。",
+   "red_flags": [
+    "「只讀圖比較高階」——不是高低問題，是選擇問題",
+    "「對應系統是給初學者的拐杖」——恰恰相反，本課把它排在最後"
+   ],
+   "caveats": "本單元的主張是編者立場，不是學界共識，也不是任何傳統的教法。學習者可以不同意。",
+   "citations": [
+    {
+     "doi": "10.5040/9780755603459.ch-014",
+     "title": "‘Disoriented Agnosticism’: Reading the Tarot",
+     "journal": "Cultural Passions",
+     "year": 2013,
+     "url": "https://doi.org/10.5040/9780755603459.ch-014",
+     "design": "conceptual-analysis",
+     "takeaway": "在不主張形上學真理的前提下使用塔羅是可能的——這正是本單元的立場基礎。"
+    },
+    {
+     "doi": "10.71294/ers.2021.03",
+     "title": "Tarot and Card Reading in Glastonbury",
+     "journal": "Essays on Religious Studies",
+     "year": 2021,
+     "url": "https://doi.org/10.71294/ers.2021.03",
+     "design": "case-study",
+     "takeaway": "田野觀察顯示實際從業者對系統的使用程度差異極大，沒有單一正統。"
+    }
+   ]
+  }
+ ]
+}

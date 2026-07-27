@@ -1,0 +1,1573 @@
+{
+ "chapter": "CH3",
+ "title": "讀得深",
+ "units": [
+  {
+   "id": "ch3-u1",
+   "name": "宮廷牌（上）：它到底是誰",
+   "type": "chokepoint",
+   "week": "W15",
+   "assessment": "抽牌前先決定這次的宮廷牌要用哪一種讀法（具體人物／個性面向／事件能量／行動建議），並在解讀全程守住它。事後說明你為什麼選那一種。抽完才決定就是還沒學會。",
+   "prereq": [
+    "ch2-u18",
+    "ch1-u8"
+   ],
+   "tight": [
+    "四元素：四個牌組的體感（這裡需要的是第二層，不是第一層）",
+    "小牌推導"
+   ],
+   "weak": [
+    "宮廷牌：知道同一張牌有四種合法讀法",
+    "抽牌前就能決定讀法"
+   ],
+   "lesson": {
+    "title": "【塔羅教學】如何解讀78張塔羅牌系列\"塔羅牌義\"16張宮廷牌完整解讀.不須死背",
+    "channel": "哲寬🔆塔羅教學",
+    "url": "https://www.youtube.com/watch?v=AEMbk4KHkJY",
+    "duration": "23:47",
+    "why": "宮廷牌是全課失敗率最高的一段。這支的價值在於它明說「不須死背」——宮廷牌一旦開始背，16 張就會變成 16 個互相干擾的人物設定。⚠️ 如果你在這一週撞牆，正確的補救是回頭重上四元素那四個單元，不是再多看幾支宮廷牌的影片。"
+   },
+   "drills": [
+    {
+     "name": "宮廷牌的人格與元素力量",
+     "en": "Court Cards Revealed: Personalities & Elemental Powers",
+     "kind": "concept",
+     "target": "四種讀法的框架",
+     "dose": "英文。這是本單元最重要的一支，把「這張牌是誰」的判定邏輯講得最清楚",
+     "title": "Court Cards Revealed: Personalities & Elemental Powers in Tarot",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=qOzXzaSbylw",
+     "duration": "24:42"
+    },
+    {
+     "name": "宮廷牌完整入門",
+     "en": "Trainee Tarot Part 5: The Court Cards",
+     "kind": "concept",
+     "target": "第二種框架",
+     "dose": "英文。跟上一支對照，注意兩位講者對「宮廷牌代表真人還是特質」的立場不同",
+     "title": "53. Trainee Tarot Part 5: The Court Cards",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=OX3ELopQShM",
+     "duration": "35:11"
+    },
+    {
+     "name": "宮廷牌解牌訣竅",
+     "kind": "concept",
+     "target": "中文的判定思路",
+     "dose": "",
+     "title": "塔羅宮廷牌/塔羅解牌訣竅/塔羅牌義",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=MOUK6RwlNuw",
+     "duration": "8:21"
+    },
+    {
+     "name": "16 張宮廷牌解說（第二種講法）",
+     "kind": "walk",
+     "target": "同一批牌的不同切入",
+     "dose": "",
+     "title": "2025塔羅牌教學課程(第三集)16張宮廷牌解說",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=msBIytBVCf8",
+     "duration": "33:39"
+    },
+    {
+     "name": "16 張宮廷牌的記憶方法",
+     "en": "How to Read Court Cards in Tarot",
+     "kind": "walk",
+     "target": "第三種框架",
+     "dose": "英文。三種框架聽完，挑一種當你的預設",
+     "title": "How to Read Court Cards in Tarot - Easy Ways to Remember Meanings",
+     "channel": "Anya Esma",
+     "url": "https://www.youtube.com/watch?v=eFgON56Kw2I",
+     "duration": "18:23"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u2",
+   "name": "宮廷牌（下之一）：階級的元素歸屬",
+   "type": "chokepoint",
+   "week": "W16",
+   "assessment": "說出侍者、騎士、皇后、國王各自對應哪一個元素，並解釋為什麼是這樣配——不是背下來，是要能說出這個配法的邏輯（以及它出自哪個系統）。",
+   "prereq": [
+    "ch3-u1"
+   ],
+   "tight": [
+    "宮廷牌：四種讀法"
+   ],
+   "weak": [
+    "宮廷牌：階級也是元素，於是每張牌有兩層元素"
+   ],
+   "lesson": {
+    "title": "COURT CARDS: BASICS OF ALL 16 CARDS",
+    "channel": "MOON SCARAB",
+    "url": "https://www.youtube.com/watch?v=TOO45qkTmkM",
+    "duration": "40:45",
+    "why": "把 16 張一次走完，你才看得出階級本身也帶元素這件事。侍者＝土、騎士＝火、皇后＝水、國王＝風——這個配法出自黃金黎明，不是塔羅本源，之後 W19–21 會反覆碰到同一個來源。"
+   },
+   "drills": [
+    {
+     "name": "權杖宮廷：火中的四種火",
+     "en": "How to read Court Cards: WANDS & Fire Energy",
+     "kind": "walk",
+     "target": "同一牌組四個階級的差異",
+     "dose": "英文。這支把「元素中的元素」講得最具體",
+     "title": "How to read Court Cards: WANDS & Fire Energy in the Pages, Knights, Queens and Kings",
+     "channel": "Anya Esma",
+     "url": "https://www.youtube.com/watch?v=vWYsXp6QbiI",
+     "duration": "10:55"
+    },
+    {
+     "name": "四騎士的一次比較",
+     "kind": "walk",
+     "target": "固定階級、變動牌組",
+     "dose": "四張騎士並排，火的部分固定，變的是另一層元素。這是矩陣的橫列",
+     "title": "塔羅教學：四騎士牌-誰是PUA? 一次說清+比較-宮廷四騎士@個性、愛情、職場、黑化",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=GVbyUpoGFeQ",
+     "duration": "21:17"
+    },
+    {
+     "name": "權杖皇后：誰才配得上",
+     "kind": "walk",
+     "target": "火中之水的實例",
+     "dose": "皇后＝水、權杖＝火，所以權杖皇后是火中之水。對照上一支的騎士，感受兩層元素的疊加",
+     "title": "【塔羅教學】 宮廷牌-權杖皇后，誰才配得上權杖皇后？",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=uKhf5f43ljQ",
+     "duration": "9:39"
+    },
+    {
+     "name": "聖杯皇后",
+     "kind": "walk",
+     "target": "水中之水：純粹態",
+     "dose": "階級與牌組同元素時最單純。拿它當基準點，其他十五張都是它的偏移",
+     "title": "【塔羅教學】聖杯皇后 (從牌卡圖像學塔羅)",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=FJJubaxSFhE",
+     "duration": "12:16"
+    },
+    {
+     "name": "寶劍皇后：從神話讀人物牌",
+     "kind": "walk",
+     "target": "風中之水",
+     "dose": "中文圈少見的宮廷牌單張深度解析",
+     "title": "人物塔羅牌怎麼解讀?金蘋果也能這樣用?神話中的女豪傑-寶劍皇后｜塔羅話神麼#1",
+     "channel": "Yoko 靈魂走讀",
+     "url": "https://www.youtube.com/watch?v=c5nqt1JGc4k",
+     "duration": "10:38"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u3",
+   "name": "宮廷牌（下之二）：16 格元素矩陣",
+   "type": "chokepoint",
+   "week": "W16",
+   "assessment": "自己畫出 4×4 的元素矩陣並填滿。接著隨機指一格，當場從「火中之水」推導出聖杯騎士的完整性格。推得出來，宮廷牌就過了；推不出來，回 ch1-u5 到 ch1-u8。",
+   "prereq": [
+    "ch3-u2"
+   ],
+   "tight": [
+    "宮廷牌：階級的元素歸屬",
+    "四元素：能同時操作兩層元素"
+   ],
+   "weak": [
+    "宮廷牌：能從矩陣推導任一張的性格",
+    "小牌推導的方法延伸到宮廷牌"
+   ],
+   "lesson": {
+    "title": "Court Cards Revealed: Personalities & Elemental Powers in Tarot",
+    "channel": "The Soul Files",
+    "url": "https://www.youtube.com/watch?v=qOzXzaSbylw",
+    "duration": "24:42",
+    "why": "W15 看過一次，這次帶著矩陣再看。宮廷牌的推導引擎跟 W8 的小牌引擎是同一台，只是輸入從「數字 × 元素」換成「元素 × 元素」。看懂這件事，16 張就不用背了。"
+   },
+   "drills": [
+    {
+     "name": "騎士（火）× 聖杯（水）",
+     "en": "Who is the Knight of Cups?",
+     "kind": "walk",
+     "target": "火中之水的權威版本",
+     "dose": "英文，四分鐘。托特系統的講法，注意它的階級名稱不同（Knight／Prince／Princess）",
+     "title": "Who is the Knight of Cups? | Thoth Tarot",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=JOP4StNg64I",
+     "duration": "4:03"
+    },
+    {
+     "name": "騎士（火）× 寶劍（風）",
+     "en": "Who is the Knight of Swords?",
+     "kind": "walk",
+     "target": "火中之風",
+     "dose": "英文。跟上一支比較，同樣是騎士，換一個牌組差多少",
+     "title": "Who is the Knight of Swords? | Thoth Tarot",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=EePi2Bie7qg",
+     "duration": "4:50"
+    },
+    {
+     "name": "騎士（火）× 權杖（火）",
+     "en": "Who is the Knight of Wands?",
+     "kind": "walk",
+     "target": "火中之火：極端態",
+     "dose": "英文。同元素疊加的樣子，跟聖杯皇后那種純粹態是兩回事",
+     "title": "Who is the Knight of Wands? | Thoth Tarot",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=Q8HYCwMD67o",
+     "duration": "2:17"
+    },
+    {
+     "name": "皇后（水）× 權杖（火）",
+     "en": "Who is the Queen of Wands?",
+     "kind": "walk",
+     "target": "水中之火",
+     "dose": "英文。跟 ch3-u2 的中文版並看，兩個系統對同一格的描述差在哪",
+     "title": "Who is the Queen of Wands? | Thoth Tarot",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=18NIRzrjzI8",
+     "duration": "4:23"
+    },
+    {
+     "name": "侍者（土）× 寶劍（風）",
+     "en": "Who is the Princess of Swords?",
+     "kind": "walk",
+     "target": "土中之風",
+     "dose": "英文。矩陣的第四個角落，四個角落都走過就能自己推中間的十二格了",
+     "title": "Who is the Princess of Swords? | Thoth Tarot",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=WFFdpkwtgnU",
+     "duration": "3:57"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u4",
+   "name": "宮廷牌（下之三）：健康、失衡、陰影三態",
+   "type": "chokepoint",
+   "week": "W16",
+   "assessment": "任選一張宮廷牌，講出它的健康型、失衡型、陰影型三種樣子。三態都要具體到能舉出行為例子，不能只說「正面／負面」；三態都要具體到能舉出行為例子，不能只說「正面／負面」。做不到就先回 ch3-u3 把矩陣填完，強度是建立在位置之上的。",
+   "prereq": [
+    "ch3-u3"
+   ],
+   "tight": [
+    "宮廷牌：16 格矩陣"
+   ],
+   "weak": [
+    "宮廷牌：每一格都有三種強度",
+    "解讀時能判斷來訪者在哪一態"
+   ],
+   "lesson": {
+    "title": "The King of Swords: The Deepest Dive You've Ever Seen!",
+    "channel": "The Soul Files",
+    "url": "https://www.youtube.com/watch?v=m3aqV4dRMFM",
+    "duration": "79:16",
+    "why": "全課最長的一支主課，但值得——它示範了一張宮廷牌可以被拆到多深，包含健康型與陰影型的具體行為差異。國王（風）× 寶劍（風）是風中之風，最容易走向陰影的一格。"
+   },
+   "drills": [
+    {
+     "name": "權杖國王的完整拆解",
+     "en": "The King of Wands: The Deepest Dive",
+     "kind": "walk",
+     "target": "另一個極端的三態",
+     "dose": "英文。跟寶劍國王對照，兩種「國王」的失衡方式完全不同",
+     "title": "The King of Wands: The Deepest Dive You've Ever Seen! | Advanced Tarot",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=GRV3_gNd-wA",
+     "duration": "93:35"
+    },
+    {
+     "name": "聖杯侍者的完整拆解",
+     "en": "The Page of Cups: Everything You're Missing",
+     "kind": "walk",
+     "target": "最低階級的三態",
+     "dose": "英文。侍者常被讀成「小孩」或「消息」，這支把它讀得更立體",
+     "title": "The Page of Cups: Everything You're Missing (Tarot Card Deep Dive)",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=-stcP_M0FsY",
+     "duration": "77:59"
+    },
+    {
+     "name": "錢幣皇后的完整拆解",
+     "en": "The Queen of Pentacles: The Complete Deep Dive",
+     "kind": "walk",
+     "target": "水中之土的三態",
+     "dose": "英文。三支深潛看完，你會知道每一格都能拆到這個深度",
+     "title": "The Queen of Pentacles: The Complete Deep Dive 👑Tarot Tutorial",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=8kzasG_ctVA",
+     "duration": "97:17"
+    },
+    {
+     "name": "四騎士的黑化型",
+     "kind": "walk",
+     "target": "陰影型的中文說法",
+     "dose": "W15 看過，這次專看「黑化」那一段——那就是陰影型",
+     "title": "塔羅教學：四騎士牌-誰是PUA? 一次說清+比較-宮廷四騎士@個性、愛情、職場、黑化",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=GVbyUpoGFeQ",
+     "duration": "21:17"
+    },
+    {
+     "name": "宮廷牌三態的中文系統教材",
+     "kind": "concept",
+     "target": "健康／失衡／陰影的中文框架",
+     "dose": "",
+     "title": null,
+     "channel": null,
+     "url": null,
+     "duration": null,
+     "note": "在 23 個頻道、6,212 支影片的離線池中搜尋「宮廷」「陰影」「失衡」，找不到任何一支把宮廷牌拆成三種強度的中文教材。中文圈的宮廷牌教學普遍停在「這張牌代表什麼樣的人」，沒有進到強度分級。此格誠實留空，本單元以英文深潛片為主。"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u5",
+   "name": "宮廷牌（下之四）：性別框架的現代拆解",
+   "type": "chokepoint",
+   "week": "W16",
+   "assessment": "解釋「皇后＝女性、國王＝男性」這個對應是什麼時候、在什麼社會條件下寫進系統的，以及不用性別讀宮廷牌時，你改用什麼判準；答不出來就回頭看 ch3-u1 的四種讀法——性別框架其實只是「具體人物」那一種讀法的殘留物。",
+   "prereq": [
+    "ch3-u4"
+   ],
+   "tight": [
+    "宮廷牌：16 格矩陣與三態"
+   ],
+   "weak": [
+    "宮廷牌：能不靠性別框架讀宮廷牌",
+    "知道系統裡有可以拆掉的歷史包袱"
+   ],
+   "lesson": {
+    "title": "53. Trainee Tarot Part 5: The Court Cards",
+    "channel": "Kelly-Ann Maddox",
+    "url": "https://www.youtube.com/watch?v=OX3ELopQShM",
+    "duration": "35:11",
+    "why": "W15 看過一次，這次專注在講者處理性別的方式。宮廷牌的性別配置反映的是十九世紀末英國的社會結構，不是任何關於人的普遍真理——能把這件事講清楚，你在解讀現場就不會把來訪者塞進錯的格子。"
+   },
+   "drills": [
+    {
+     "name": "托特系統的階級重命名",
+     "en": "Book of Thoth: Tarot as Living Beings",
+     "kind": "source",
+     "target": "另一套系統怎麼處理同一個問題",
+     "dose": "英文。托特把 Page 改成 Princess、King 改成 Knight，這個改動本身就是對原框架的意見",
+     "title": "Book of Thoth: Tarot as Living Beings",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=4BujebAdmOU",
+     "duration": "13:39"
+    },
+    {
+     "name": "錢幣侍者（托特：圓盤公主）",
+     "en": "Who is the Princess of Disks?",
+     "kind": "walk",
+     "target": "同一格在兩套命名下的差異",
+     "dose": "英文。名字換了，牌義有跟著換嗎？這是判斷「命名是否只是包裝」的好測試",
+     "title": "Who is the Princess of Disks? | Thoth Tarot",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=YTAuZdK_inE",
+     "duration": "5:44"
+    },
+    {
+     "name": "權杖王子（托特系統的第三階）",
+     "en": "Who is the Prince of Wands?",
+     "kind": "walk",
+     "target": "四階制的另一種切法",
+     "dose": "英文",
+     "title": "Who is the Prince of Wands? | Thoth Tarot",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=ZNtKLm7UVJU",
+     "duration": "7:34"
+    },
+    {
+     "name": "寶劍皇后（托特系統）",
+     "en": "Who is the Queen of Swords?",
+     "kind": "walk",
+     "target": "跟 RWS 版本的對照",
+     "dose": "英文。跟 ch3-u2 的中文寶劍皇后並看",
+     "title": "Who is the Queen of Swords? | Thoth Tarot",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=4XtvLPTrKW0",
+     "duration": "3:31"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u6",
+   "name": "敘事整合：一段話說完整副牌",
+   "type": "practice",
+   "week": "W17",
+   "assessment": "抽七張牌，用一段連貫的話講完——不是七段，是一段。中間不得出現「然後這張是…」這種逐張報告的句型；中間不得出現「然後這張是…」這種逐張報告的句型。做不到就回 ch2-u16，敘事斷掉通常是位置定義沒想清楚。",
+   "prereq": [
+    "ch3-u5",
+    "ch2-u16"
+   ],
+   "tight": [
+    "宮廷牌",
+    "牌陣語法：位置即語法角色"
+   ],
+   "weak": [
+    "敘事整合：從逐張講升級到一段話"
+   ],
+   "scaffold": "🔒 本週起課堂練習不得看任何筆記。敘事整合需要即時運算，翻筆記就會斷掉。",
+   "lesson": {
+    "title": "158. Storytelling Technique with Tarot",
+    "channel": "Kelly-Ann Maddox",
+    "url": "https://www.youtube.com/watch?v=WMF__tAp7zM",
+    "duration": "17:56",
+    "why": "直接處理本單元的核心技術：怎麼把一組牌講成一個故事而不是一份清單。這是解讀品質從「有連結」跳到「單一連貫敘事」的關鍵一步。"
+   },
+   "drills": [
+    {
+     "name": "牌與牌之間怎麼對話",
+     "en": "This Is How Tarot Cards Really Talk to Each Other",
+     "kind": "concept",
+     "target": "牌組合的互動邏輯",
+     "dose": "英文。這支是 W22 元素尊卑的預習——牌會互相影響這件事，這裡先用直覺版本",
+     "title": "This Is How Tarot Cards Really Talk to Each Other! Tarot Card Combinations",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=Op2Uvx0LCDg",
+     "duration": "47:05"
+    },
+    {
+     "name": "萬用解牌公式（重看）",
+     "kind": "concept",
+     "target": "中文的整合方法",
+     "dose": "W2 看過。當時的問題「混在一起就當機」，現在你該有答案了",
+     "title": "【塔羅教學】塔羅新手必看！明明單張都懂，混在一起就當機？哲寬老師教你「萬用解牌公式」！",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=Odjbj5dYpLA",
+     "duration": "14:28"
+    },
+    {
+     "name": "案例解牌示範（重看）",
+     "kind": "reading",
+     "target": "整合式敘事的中文範例",
+     "dose": "這次只聽講者的句子結構，不聽牌義",
+     "title": "塔羅解牌思維(第三集)/案例解牌示範",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=P2hhNCw1h5I",
+     "duration": "29:30"
+    },
+    {
+     "name": "一小時完整解牌（重看）",
+     "kind": "reading",
+     "target": "長時間解讀的敘事維持",
+     "dose": "W5 看過。長解讀最難的是敘事不散掉",
+     "title": "【塔羅解牌】一小時學會占卜解牌，塔羅解牌技巧公開",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=Xq76vjpO3Gk",
+     "duration": "53:25"
+    },
+    {
+     "name": "黃金黎明牌陣的實際示範",
+     "en": "OOTK Spread: Demonstration of reading the tarot spread",
+     "kind": "reading",
+     "target": "系統派的敘事整合",
+     "dose": "英文。這是 W22 的預習，看一個把所有對應都開著的人怎麼講故事",
+     "title": "OOTK Spread: Demonstration of reading the tarot spread",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=HaGEtxM6Uyo",
+     "duration": "9:53"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u7",
+   "name": "視覺流動法：視線、元素比例、色彩重量",
+   "type": "practice",
+   "week": "W17",
+   "assessment": "攤開一個七張牌陣，只用視覺線索（人物視線方向、元素比例、色彩重量）挑出主線牌，並說明理由。理由不能用牌義，只能用畫面；理由不能用牌義，只能用畫面。講不出來就回到 ch1-u3，這一格考的是同一種能力，只是門檻高得多。",
+   "prereq": [
+    "ch3-u6"
+   ],
+   "tight": [
+    "敘事整合",
+    "圖像觀察（回到 W2 的能力，但要求高得多）"
+   ],
+   "weak": [
+    "敘事整合：能用視覺線索決定敘事主線"
+   ],
+   "lesson": {
+    "title": "Tarot Card Combos: Mastering Direction & Movement",
+    "channel": "The Soul Files",
+    "url": "https://www.youtube.com/watch?v=3gQ3VZbF4hI",
+    "duration": "22:05",
+    "why": "專講方向與動勢——人物面向哪裡、視線落在哪張牌上。這正是視覺流動法的核心，而且完全不依賴牌義，是 W2 圖像觀察能力的高階應用。"
+   },
+   "drills": [
+    {
+     "name": "帽子為什麼重要",
+     "en": "Why Hats Matter More Than You Think in Tarot",
+     "kind": "concept",
+     "target": "次要圖像細節的系統性",
+     "dose": "英文。畢業量表「圖像觀察」滿分的定義是「抓到次要細節並用上」——這支示範的正是那件事",
+     "title": "Why Hats Matter More Than You Think in Tarot",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=_qPd80xxy9E",
+     "duration": "36:33"
+    },
+    {
+     "name": "動物：你可能忽略的隱藏語言",
+     "en": "Animals in Tarot: The Hidden Language",
+     "kind": "concept",
+     "target": "重複符號的追蹤",
+     "dose": "英文。同一個符號跨牌出現時就構成一條敘事線索",
+     "title": "Animals in Tarot: The Hidden Language You're Probably Ignoring",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=p3d1cfpEL-4",
+     "duration": "57:53"
+    },
+    {
+     "name": "從牌卡圖像學塔羅：三張牌能量流",
+     "kind": "concept",
+     "target": "中文的流動概念",
+     "dose": "W13 看過。這次注意「能量流」實際上就是視覺流動",
+     "title": "【塔羅教學】三張牌陣Plus能量流 (讓初學者功力大增的一集)",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=vyHmlrsh780",
+     "duration": "11:05"
+    },
+    {
+     "name": "塔羅象徵的古典研究（重看）",
+     "en": "Tarot Symbolism and Classical Study",
+     "kind": "source",
+     "target": "符號的出處",
+     "dose": "W2 看過。現在你有能力追問「這個符號從哪來」了，下一單元會正面處理",
+     "title": "Tarot Symbolism and Classical Study of the Cards",
+     "channel": "Benebell Wen",
+     "url": "https://www.youtube.com/watch?v=dlEFEZbo3Y8",
+     "duration": "7:56"
+    },
+    {
+     "name": "牌與牌之間的方向與動勢（實作）",
+     "en": "OOTK Spread: Example Tarot reading",
+     "kind": "reading",
+     "target": "短時間的視覺判讀示範",
+     "dose": "英文，兩分半。看講者多快就決定了主線",
+     "title": "OOTK Spread: Example Tarot reading: Overview of the top four cards",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=cMoNRdNulDI",
+     "duration": "2:34"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u8",
+   "name": "圖像考據：Pamela Colman Smith 與 Sola Busca",
+   "type": "system",
+   "week": "W18",
+   "assessment": "指出至少三張 RWS 小牌的構圖直接取材自 1491 年的 Sola Busca 牌組，並說明這件事怎麼改變你對「RWS 圖像是靈性啟示」這類說法的看法。",
+   "prereq": [
+    "ch3-u7"
+   ],
+   "tight": [
+    "圖像觀察：能抓到次要細節"
+   ],
+   "weak": [
+    "圖像考據：知道 RWS 圖像的實際來源",
+    "能分辨圖像考據與圖像神祕化"
+   ],
+   "lesson": {
+    "title": "The Life and Legacy of Pamela \"Pixie\" Colman Smith!",
+    "channel": "The Tarot Guild",
+    "url": "https://www.youtube.com/watch?v=Rq3TY2K5gKM",
+    "duration": "66:27",
+    "why": "整副 RWS 的圖是 Pamela Colman Smith 畫的，但這副牌至今仍被叫做「偉特牌」，她拿的是一次性的微薄報酬。這支是目前找得到最完整的傳記整理——考據不只是學術問題，也是誰被記住的問題。"
+   },
+   "drills": [
+    {
+     "name": "Sola Busca：那副被借用的牌組",
+     "en": "Sola Busca Tarot by Lo Scarabeo - Deck review",
+     "kind": "source",
+     "target": "1491 年的視覺來源",
+     "dose": "英文。看的時候把寶劍三、寶劍十、錢幣二拿出來對照，構圖的相似度不是巧合",
+     "title": "Sola Busca Tarot by Lo Scarabeo - Tarot Deck review",
+     "channel": "Foolish Fish",
+     "url": "https://www.youtube.com/watch?v=YJ5RUauRA2I",
+     "duration": "12:29"
+    },
+    {
+     "name": "塔羅史的三種起源理論（重看）",
+     "en": "Tarot History: Theories of Origin",
+     "kind": "source",
+     "target": "考據方法本身",
+     "dose": "W1 看過。現在你有 78 張的底子，再看一次會注意到完全不同的細節",
+     "title": "Tarot History: Theories of Origin",
+     "channel": "Benebell Wen",
+     "url": "https://www.youtube.com/watch?v=mZhHxcV5rWs",
+     "duration": "25:43"
+    },
+    {
+     "name": "馬賽牌的圖像傳統",
+     "en": "Exploring the Marseille Intro & Numerology",
+     "kind": "source",
+     "target": "RWS 之前的視覺傳統",
+     "dose": "英文。馬賽小牌沒有場景圖，只有排列的符號——RWS 加上場景這件事本身就是重大改動",
+     "title": "Exploring the Marseille Intro & Numerology",
+     "channel": "The Truth in Story",
+     "url": "https://www.youtube.com/watch?v=aGTYrIBxGsE",
+     "duration": "61:23"
+    },
+    {
+     "name": "愚人牌上為什麼有一隻鱷魚",
+     "en": "Why is there a crocodile on the Fool tarot card?",
+     "kind": "source",
+     "target": "單一符號的考據示範",
+     "dose": "英文，六分鐘。一個符號怎麼從埃及一路傳到現代牌面上——這就是考據的實際操作",
+     "title": "Why is there a crocodile on the Fool tarot card?",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=kAGXsNxrdPI",
+     "duration": "6:21"
+    },
+    {
+     "name": "偉特塔羅的來歷（重看）",
+     "kind": "source",
+     "target": "中文版本的說法",
+     "dose": "W1 看過。這次注意這支有沒有提到 Pamela Colman Smith 的名字——多數中文教材沒有",
+     "title": "偉特塔羅牌介紹！歷史起源與適合初學者的原因｜牌卡開箱＃1",
+     "channel": "Yoko 靈魂走讀",
+     "url": "https://www.youtube.com/watch?v=2IyXB2eEQt8",
+     "duration": "5:03"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u9",
+   "name": "榮格：原型、共時性、投射，以及它們被濫用的地方",
+   "type": "system",
+   "week": "W18",
+   "assessment": "說出「共時性」的原始定義，以及塔羅圈最常見的濫用方式。再說明「投射」這個機制為什麼同時是塔羅有用的原因，也是它容易失效的原因。",
+   "prereq": [
+    "ch3-u8"
+   ],
+   "tight": [
+    "圖像考據"
+   ],
+   "weak": [
+    "圖像考據：知道心理學語彙進入塔羅的路徑與界線"
+   ],
+   "lesson": {
+    "title": "Synchronicity is Not Just a Coincidence: What is Synchronicity",
+    "channel": "The Soul Files",
+    "url": "https://www.youtube.com/watch?v=ptUfqs06oBU",
+    "duration": "12:22",
+    "why": "共時性是塔羅圈被引用最多、也被曲解最嚴重的榮格概念。這支回到原始定義，這正是本單元要的：不是反對用榮格，是反對用錯。"
+   },
+   "drills": [
+    {
+     "name": "榮格的紅書",
+     "en": "The Red Book - Liber Novus by C.G. Jung",
+     "kind": "source",
+     "target": "原型概念的原始脈絡",
+     "dose": "英文。看他自己的圖像實踐，跟塔羅圈轉述的版本落差很大",
+     "title": "The Red Book - Liber Novus by C.G. Jung - Esoteric Book Review",
+     "channel": "Foolish Fish",
+     "url": "https://www.youtube.com/watch?v=tJpFgAzrm9A",
+     "duration": "12:40"
+    },
+    {
+     "name": "榮格的黑書",
+     "en": "The Black Books by C.G. Jung",
+     "kind": "source",
+     "target": "原型理論的形成過程",
+     "dose": "英文。理論不是一次成型的，這對「原型是永恆真理」這種說法是個提醒",
+     "title": "The Black Books by C.G. Jung [Esoteric Book Review]",
+     "channel": "Foolish Fish",
+     "url": "https://www.youtube.com/watch?v=9MN8XEbRsOw",
+     "duration": "19:02"
+    },
+    {
+     "name": "原型卡：當原型被商品化",
+     "en": "Archetype Cards by Caroline Myss",
+     "kind": "source",
+     "target": "濫用的具體案例",
+     "dose": "英文。一套把榮格原型直接做成卡片的產品，看它跟榮格本人的距離有多遠",
+     "title": "Archetype Cards by Caroline Myss",
+     "channel": "The Truth in Story",
+     "url": "https://www.youtube.com/watch?v=JmeymRUicFY",
+     "duration": "50:52"
+    },
+    {
+     "name": "塔羅是邪惡的嗎：宗教、克勞利與迷信",
+     "en": "Is Tarot Evil, Crowley's Thoth, Christianity, and Tarot Superstition",
+     "kind": "source",
+     "target": "塔羅周邊論述的整體檢視",
+     "dose": "英文。一個處理「塔羅該怎麼被談論」的完整討論",
+     "title": "Is Tarot Evil, Crowley's Thoth, Christianity, and Tarot Superstition",
+     "channel": "Benebell Wen",
+     "url": "https://www.youtube.com/watch?v=1aPXeaTpV_U",
+     "duration": "34:07"
+    },
+    {
+     "name": "榮格心理學與塔羅的中文教材",
+     "kind": "concept",
+     "target": "原型、共時性、投射的中文說明",
+     "dose": "",
+     "title": null,
+     "channel": null,
+     "url": null,
+     "duration": null,
+     "note": "以「榮格」「原型」「共時性」「投射」四組關鍵字搜尋 23 個頻道、6,212 支影片的離線池，全部零命中。中文塔羅圈大量使用榮格語彙（尤其是「原型」與「共時性」），但找不到任何一支回到原始定義說明的教學影片——這個落差本身就值得學習者注意。此格誠實留空。"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u10",
+   "name": "生命之樹：十個質點對上數字牌",
+   "type": "system",
+   "week": "W19",
+   "assessment": "說出四張「七」為什麼全都帶著「不穩定的勝利」這個共同質地——答案要扣到第七個質點 Netzach 的位置。這是 W7 埋下的伏筆，到這裡才收。",
+   "prereq": [
+    "ch2-u2",
+    "ch3-u9"
+   ],
+   "tight": [
+    "數字階段：十階敘事弧",
+    "四界與十階的伏筆"
+   ],
+   "weak": [
+    "生命之樹：十個質點與數字牌的對應",
+    "知道這個對應是黃金黎明建構的，不是塔羅本源"
+   ],
+   "lesson": {
+    "title": "The Tree of Life: A Beginner's Guide [Esoteric Saturdays]",
+    "channel": "Foolish Fish",
+    "url": "https://www.youtube.com/watch?v=BAE53Jqp5X4",
+    "duration": "23:42",
+    "why": "生命之樹的入門講解裡最清楚的一支，32 萬觀看不是沒有道理。重要提醒：生命之樹與塔羅的對應是黃金黎明在 1888 年之後建立的，卡巴拉本身是猶太神祕主義傳統，兩者原本無關——這件事必須先講清楚，才不會把建構當成本源。"
+   },
+   "drills": [
+    {
+     "name": "十個質點與十種屬性",
+     "en": "Correspondences Between Traditions",
+     "kind": "concept",
+     "target": "質點的逐一定義與跨傳統對照",
+     "dose": "英文。原本排的 Tarot By The Tree 第二課禁止嵌入，改用這支——它同時處理了「同一套結構被對到多少個不同傳統」，正好呼應本單元的建構性主題",
+     "title": "Correspondences Between Traditions - Chakras and the Tree of Life",
+     "channel": "Foolish Fish",
+     "url": "https://www.youtube.com/watch?v=KpfCu0vVLYc",
+     "duration": "20:26"
+    },
+    {
+     "name": "在生命之樹上行走：路徑實作",
+     "en": "Tarot Pathworking on the Tree of Life",
+     "kind": "concept",
+     "target": "結構怎麼被真的用起來",
+     "dose": "英文，60 分鐘。原本排的卡巴拉第一課禁止嵌入，改用這支較深入的實作講解",
+     "title": "Tarot Pathworking on the Tree of Life",
+     "channel": "Joy Vernon Astrology Tarot Reiki",
+     "url": "https://www.youtube.com/watch?v=NcbDdChFLI0",
+     "duration": "59:58"
+    },
+    {
+     "name": "小牌與十個質點的直接對應",
+     "en": "The Minor Arcana and the 10 Sefirot",
+     "kind": "walk",
+     "target": "數字牌 ↔ 質點的逐格對照",
+     "dose": "英文，五分鐘。把你的 4×10 小牌地圖攤開對照著看",
+     "title": "The Minor Arcana and the 10 Sefirot of the Tree of Life",
+     "channel": "Tarot By The Tree",
+     "url": "https://www.youtube.com/watch?v=b45yyFrVbok",
+     "duration": "5:03"
+    },
+    {
+     "name": "Liber 777 與 Sepher Sephiroth：對應表的來源",
+     "en": "Liber 777 and Sepher Sephiroth are the basis of modern Tarot",
+     "kind": "source",
+     "target": "這些對應寫在哪一本書上",
+     "dose": "英文。W12 看過三分鐘的入門版，這次看完整版——知道對應表是「一本書」而不是「傳統」很重要",
+     "title": "Liber 777 and Sepher Sephiroth are the basis of modern Tarot",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=fmRN0jiRZRw",
+     "duration": "17:41"
+    },
+    {
+     "name": "四張王牌在 Kether",
+     "en": "Book of Thoth: The Four Aces in sephirah of Kether",
+     "kind": "walk",
+     "target": "第一個質點的四張牌",
+     "dose": "英文。從最頂端開始，看質點怎麼決定四張同號牌的共同質地",
+     "title": "Book of Thoth: The Four Aces in sephirah of Kether, Crown on the Tree of Life",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=0YhLk-pXoxg",
+     "duration": "14:37"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u11",
+   "name": "四界對上四牌組",
+   "type": "system",
+   "week": "W19",
+   "assessment": "說出四個卡巴拉世界的名稱與順序，以及它們各自對應哪一個牌組。再解釋這個對應如何呼應 W13 講的「牌陣位置有層級」；再解釋這個對應如何呼應 W13 講的「牌陣位置有層級」。接不起來就回 ch3-u10，四界是架在十質點之上的第二層。",
+   "prereq": [
+    "ch3-u10"
+   ],
+   "tight": [
+    "生命之樹：十個質點",
+    "牌陣語法"
+   ],
+   "weak": [
+    "四界與十階：完整結構",
+    "能把牌組理解成層級而非並列"
+   ],
+   "lesson": {
+    "title": "The Four Qabalistic Worlds - [Esoteric Saturdays]",
+    "channel": "Foolish Fish",
+    "url": "https://www.youtube.com/watch?v=hdXhH5GVlOo",
+    "duration": "9:45",
+    "why": "W13 埋的伏筆在這裡收：四個牌組不只是四種內容，還是四個層級。Atziluth／Briah／Yetzirah／Assiah 對應權杖／聖杯／寶劍／錢幣——從最抽象到最具體。"
+   },
+   "drills": [
+    {
+     "name": "生命之樹的實際用法",
+     "en": "Practical Uses of the Tree of Life",
+     "kind": "concept",
+     "target": "結構怎麼真的用在解讀上",
+     "dose": "英文。理論講完要能用，這支處理的正是這件事",
+     "title": "Practical Uses of the Tree of Life [Esoteric Saturdays]",
+     "channel": "Foolish Fish",
+     "url": "https://www.youtube.com/watch?v=962l6pQGOss",
+     "duration": "21:19"
+    },
+    {
+     "name": "用生命之樹解讀塔羅",
+     "en": "Tarot Interpretation with the Tree of Life",
+     "kind": "reading",
+     "target": "結構化解讀的示範",
+     "dose": "英文，八分鐘",
+     "title": "Tarot Interpretation with the Tree of Life [Esoteric Saturdays]",
+     "channel": "Foolish Fish",
+     "url": "https://www.youtube.com/watch?v=s_wd6PcZKY4",
+     "duration": "7:58"
+    },
+    {
+     "name": "塔羅與十個質點（長講）",
+     "en": "Tarot and the Ten Sephiroth",
+     "kind": "concept",
+     "target": "最完整的一次對應說明",
+     "dose": "英文，83 分鐘。本單元的深潛選項，時間不夠可以跳過",
+     "title": "Tarot and the Ten Sephiroth",
+     "channel": "Joy Vernon Astrology Tarot Reiki",
+     "url": "https://www.youtube.com/watch?v=OihW61niYFY",
+     "duration": "83:13"
+    },
+    {
+     "name": "四張「二」在 Chokmah",
+     "en": "Four Twos in Sephirah Chokmah",
+     "kind": "walk",
+     "target": "第二個質點的四張牌",
+     "dose": "英文。跟上一單元的四張王牌並看，質點的差異怎麼傳到牌上",
+     "title": "Four Twos in Sephirah Chokmah Wisdom on the Tree of Life",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=-fHbr_tZgfE",
+     "duration": "14:54"
+    },
+    {
+     "name": "生命之樹的中文教材",
+     "kind": "concept",
+     "target": "十質點與四界的中文說明",
+     "dose": "",
+     "title": null,
+     "channel": null,
+     "url": null,
+     "duration": null,
+     "note": "以「生命之樹」「卡巴拉」「質點」「四界」搜尋 23 個頻道、6,212 支影片的離線池，全部零命中；另以 ytsearch 查「塔羅 生命之樹 教學」「卡巴拉 塔羅 對應」，前十筆無一為系統性教學。生命之樹是中文塔羅教學最大的內容缺口，本課 W19 兩個單元完全依賴英文材料。此格誠實留空。"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u12",
+   "name": "二十二條路徑與希伯來字母",
+   "type": "optional",
+   "week": "W20",
+   "assessment": "⚠️ 本單元不列入評量。允許「聽懂但暫時用不上」——這是設計，不是放水。這組對應在依賴圖上沒有任何下游節點，學了不會解鎖別的東西，純粹是為了讓你看見整個系統的樣子。",
+   "prereq": [
+    "ch3-u11"
+   ],
+   "tight": [
+    "生命之樹：十質點與四界",
+    "大牌原型：22 張"
+   ],
+   "weak": [
+    "路徑與字母：知道大牌 ↔ 字母 ↔ 路徑的三重對應存在"
+   ],
+   "lesson": {
+    "title": "Paths on the Tree of Life [Esoteric Saturdays]",
+    "channel": "Foolish Fish",
+    "url": "https://www.youtube.com/watch?v=S4jxNGD2nXE",
+    "duration": "15:21",
+    "why": "連接十個質點的 22 條路徑，正好對上 22 張大牌。這個「正好」是黃金黎明刻意設計的結果，不是天啟——22 這個數字先存在於希伯來字母表，塔羅大牌被配上去。⚠️ 本週明確不列入評量，卡住是正常的。"
+   },
+   "drills": [
+    {
+     "name": "希伯來字母與大阿爾克那",
+     "en": "Hebrew letters and the Tarot Major Arcana",
+     "kind": "source",
+     "target": "對應的原始出處 Sepher Yetzirah",
+     "dose": "英文，五分鐘。字母對應寫在《形成之書》裡，那是一份比塔羅早很多的文獻",
+     "title": "Hebrew letters and the Tarot Major Arcana from the Sepher Yetzirah",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=bU4WXI6bPrY",
+     "duration": "5:03"
+    },
+    {
+     "name": "黃金黎明、卡巴拉與希伯來字母",
+     "en": "The Golden Dawn, Kabbalah and the Hebrew Alphabet",
+     "kind": "source",
+     "target": "三者是怎麼被綁在一起的",
+     "dose": "英文，七分鐘。這支直接處理「誰把它們接起來」這個問題",
+     "title": "The Golden Dawn, Kabbalah and the Hebrew Alphabet",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=lpauf6uYKOE",
+     "duration": "7:09"
+    },
+    {
+     "name": "黃金黎明系統的完整介紹",
+     "en": "The Golden Dawn - Book Review",
+     "kind": "source",
+     "target": "這個結社到底做了什麼",
+     "dose": "英文。本課從 W12 開始反覆提到黃金黎明，這支是它的完整背景",
+     "title": "The Golden Dawn - NEW REVIEW! [Esoteric Book Review]",
+     "channel": "Foolish Fish",
+     "url": "https://www.youtube.com/watch?v=uQoKZCpgXkI",
+     "duration": "20:53"
+    },
+    {
+     "name": "卡巴拉之樹的學術研究",
+     "en": "The Kabbalistic Tree by J.H. Chajes",
+     "kind": "source",
+     "target": "猶太傳統中的原始版本",
+     "dose": "英文。學術性的卡巴拉研究，跟神祕學圈的版本落差很大——這個落差就是本單元的重點",
+     "title": "The Kabbalistic Tree by J.H. Chajes [Esoteric Book Review]",
+     "channel": "Foolish Fish",
+     "url": "https://www.youtube.com/watch?v=_O83Y3qZ8a4",
+     "duration": "11:24"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u13",
+   "name": "三母、七雙、十二單：字母的分層",
+   "type": "optional",
+   "week": "W20",
+   "assessment": "⚠️ 本單元不列入評量，允許「聽懂但暫時用不上」。理解 3+7+12=22 這個分層邏輯即可，不要求記憶任何一組對應；這個節點在依賴圖上沒有下游，卡住完全不影響後面的課程。",
+   "prereq": [
+    "ch3-u12"
+   ],
+   "tight": [
+    "路徑與字母：三重對應"
+   ],
+   "weak": [
+    "路徑與字母：知道 22 個字母分成三類，各自對應元素、行星、星座"
+   ],
+   "lesson": {
+    "title": "The Golden Dawn, Kabbalah and the Hebrew Alphabet",
+    "channel": "Paul Hughes-Barlow",
+    "url": "https://www.youtube.com/watch?v=lpauf6uYKOE",
+    "duration": "7:09",
+    "why": "3 個母字母對應元素、7 個雙字母對應行星、12 個單字母對應星座——加起來 22。這個分層是整個對應系統最漂亮的地方，也是它最明顯的人造痕跡：先有 3+7+12 的結構，才有大牌被配進去。"
+   },
+   "drills": [
+    {
+     "name": "行星與星座在塔羅牌上的意義",
+     "en": "Meaning of horoscopes and planets with the tarot cards",
+     "kind": "source",
+     "target": "七行星與十二星座怎麼落到牌上",
+     "dose": "英文，四分鐘。這支同時是 W21 旬星的前置",
+     "title": "Meaning of horoscopes and planets with the tarot cards",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=2tZRiNLYsJw",
+     "duration": "3:53"
+    },
+    {
+     "name": "Liber 777 的入門（重看）",
+     "en": "Beginners Guide to Liber 777",
+     "kind": "source",
+     "target": "所有對應的總表",
+     "dose": "英文。W12 看過。現在你知道表上那些欄位各是什麼了",
+     "title": "Beginners Guide to Liber 777, the basis of the Golden Dawn system",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=FHIQhQhwKrU",
+     "duration": "3:08"
+    },
+    {
+     "name": "愚人牌的托特系統深潛",
+     "en": "The Fool Card – Deep Dive Into The Book of Thoth",
+     "kind": "walk",
+     "target": "一張大牌掛滿所有對應的樣子",
+     "dose": "英文。愚人＝Aleph＝風＝三母之一。看一張牌怎麼同時承載字母、元素、路徑三層",
+     "title": "The Fool Card – Deep Dive Into The Book of Thoth Tarot Meanings",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=aOCkR9yKQ7A",
+     "duration": "16:17"
+    },
+    {
+     "name": "希伯來字母與占星術語的中文譯名對照表",
+     "kind": "primer",
+     "target": "統一的中文譯名",
+     "dose": "",
+     "title": null,
+     "channel": null,
+     "url": null,
+     "duration": null,
+     "note": "課綱 §8 第 5 項要求建立希伯來字母與占星術語的中文譯名統一表。搜尋 6,212 支影片池與 ytsearch 均無中文教材可用（「希伯來字母」在池中零命中）。這是文字型教材而非影片能解決的需求，此格留空並列為交付時的已知缺口。"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u14",
+   "name": "三十六旬星：黃道 360° ÷ 10°",
+   "type": "system",
+   "week": "W21",
+   "assessment": "說出 36 這個數字怎麼來的（360° ÷ 10°），以及為什麼對應的是小牌 2–10 而不是全部 40 張。答不出「王牌不在旬星系統裡」就是還沒懂結構。",
+   "prereq": [
+    "ch2-u4",
+    "ch3-u13"
+   ],
+   "tight": [
+    "小牌推導：40 張",
+    "占星基礎：黃道十二宮與七行星",
+    "W8 的個人落差清單"
+   ],
+   "weak": [
+    "旬星對應：36 旬與小牌 2–10 的完整對應"
+   ],
+   "lesson": {
+    "title": "Astrology Meets Tarot: Decans and the Minor Arcana Explained",
+    "channel": "The Soul Files",
+    "url": "https://www.youtube.com/watch?v=F5-9eidbYZ8",
+    "duration": "37:47",
+    "why": "W8 只看了前五分鐘，這次整支看完。黃道 360 度切成 36 個 10 度區間，每個區間配一顆行星與一張小牌——這是全課投報率最高的一週，因為 W8 那份落差清單會在這裡整份消解。"
+   },
+   "drills": [
+    {
+     "name": "小牌背後的星座與行星（重看）",
+     "en": "Minor Arcana Secrets: Star Signs & Planetary Powers",
+     "kind": "concept",
+     "target": "對應的全景",
+     "dose": "W7 看過但那時只是滴灌。現在你有占星基礎了，整支都該看得懂",
+     "title": "Minor Arcana Secrets: Star Signs & Planetary Powers Explained",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=LKtXnAWeZMA",
+     "duration": "32:53"
+    },
+    {
+     "name": "三十六旬星的完整走讀",
+     "en": "36 decans & minor arcana: the forgotten link",
+     "kind": "walk",
+     "target": "逐旬對照",
+     "dose": "英文。把你的落差清單放在旁邊，一格一格對",
+     "title": "36 decans & minor arcana: the forgotten link between astrology and tarot",
+     "channel": "Annabelle Lhem",
+     "url": "https://www.youtube.com/watch?v=jSq5ZsAQXlY",
+     "duration": "36:15"
+    },
+    {
+     "name": "三十六旬與赫密士卡巴拉",
+     "en": "36 Decans | Astrology | Tarot | Hermetic Kabbalah",
+     "kind": "concept",
+     "target": "旬星在整個對應體系中的位置",
+     "dose": "英文。這支把旬星接回 W19 的生命之樹，兩個系統在這裡交會",
+     "title": "36 Decans | Astrology | Tarot | Hermetic Kabbalah | Esoteric",
+     "channel": "Cathy Gnatek Astrologer",
+     "url": "https://www.youtube.com/watch?v=WSZC6jSaJA0",
+     "duration": "21:19"
+    },
+    {
+     "name": "旬星的歷史：從古埃及到塔羅",
+     "en": "La grande histoire des décans",
+     "kind": "source",
+     "target": "旬星系統的真實年代",
+     "dose": "法語，有自動字幕。重要：旬星本身確實源自古埃及天文學，但「旬星對應塔羅小牌」是黃金黎明的建構。兩件事要分開",
+     "title": "La grande histoire des décans : de l'Égypte antique au tarot",
+     "channel": "Annabelle Lhem",
+     "url": "https://www.youtube.com/watch?v=DQ9yq17EpEA",
+     "duration": "30:51"
+    },
+    {
+     "name": "36 個祕密：一趟旬星旅程",
+     "en": "36 Secrets - A Decanic Journey through the Minor Arcana",
+     "kind": "source",
+     "target": "T. Susan Chang 的旬星專著",
+     "dose": "英文，八分鐘。這本書是目前旬星與塔羅最完整的英文專著，這支是它的介紹",
+     "title": "36 Secrets - A Decanic Journey through the Minor Arcana of the Tarot",
+     "channel": "Foolish Fish",
+     "url": "https://www.youtube.com/watch?v=6YcEKgVpHhA",
+     "duration": "8:28"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u15",
+   "name": "行星 × 星座 = 牌：落差清單全數消解",
+   "type": "system",
+   "week": "W21",
+   "assessment": "把 W8 寫的個人落差清單整份拿出來，逐條用旬星解掉。以寶劍五為例：金星在水瓶 → 「以不光彩手段取得的表面勝利」。清單上每一條都要能這樣解，解不掉的要說明為什麼。",
+   "prereq": [
+    "ch3-u14"
+   ],
+   "tight": [
+    "旬星對應：36 旬",
+    "W8 的個人落差清單"
+   ],
+   "weak": [
+    "旬星對應：能用行星 × 星座推導小牌的細部語氣",
+    "落差清單清空"
+   ],
+   "lesson": {
+    "title": "Can Tarot Predict Timing? How to Read Dates, Speed, Decans",
+    "channel": "The Soul Files",
+    "url": "https://www.youtube.com/watch?v=BuoUQvgSb5o",
+    "duration": "35:25",
+    "why": "旬星最實用的兩個用途：解釋牌義裡推導不出來的細部語氣，以及時間判斷。這支處理後者，前者則要靠你自己拿清單去對——這一步沒有人能替你做。"
+   },
+   "drills": [
+    {
+     "name": "寶劍五：落差終於補上",
+     "kind": "walk",
+     "target": "金星在水瓶",
+     "dose": "W1 第一次困惑、W8 寫進清單、W21 解開。回頭看你當初寫的困惑，這就是三個月的進度",
+     "title": "寶劍五．逆位（擴充版）",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=4ceo_RR-Cyk",
+     "duration": "28:38"
+    },
+    {
+     "name": "權杖九：火星在雙子",
+     "kind": "walk",
+     "target": "為什麼是戒備而不是勝利",
+     "dose": "W8 寫進清單的第二張。帶著旬星再看一次",
+     "title": "【塔羅教學】 權杖9 (從牌卡圖像學塔羅)",
+     "channel": "Tarot MAX 療.塔羅",
+     "url": "https://www.youtube.com/watch?v=mN-xHL_LIFk",
+     "duration": "14:36"
+    },
+    {
+     "name": "錢幣七：土星在金牛",
+     "kind": "walk",
+     "target": "為什麼等待帶著不甘",
+     "dose": "W8 寫進清單的第三張",
+     "title": "🌟輕鬆學塔羅🌟金幣七．金幣八🪙五角星偉特系統🌻自律學占卜🔮",
+     "channel": "星光占卜Starlight",
+     "url": "https://www.youtube.com/watch?v=CYmBG6noIv4",
+     "duration": "33:34"
+    },
+    {
+     "name": "旬星如何改變單一星座的解讀",
+     "en": "Why Your Decan Changes Everything",
+     "kind": "concept",
+     "target": "同一星座三個旬的差異",
+     "dose": "英文。這支示範同一個星座切成三旬之後差多少，正好對應同一牌組三張牌的差異",
+     "title": "Cancer: Why Your Decan Changes Everything About Your Personality",
+     "channel": "Annabelle Lhem",
+     "url": "https://www.youtube.com/watch?v=MfFDeFaKVhI",
+     "duration": "13:06"
+    },
+    {
+     "name": "旬星對應的中文教材",
+     "kind": "concept",
+     "target": "36 旬與小牌對應的中文說明",
+     "dose": "",
+     "title": null,
+     "channel": null,
+     "url": null,
+     "duration": null,
+     "note": "以「旬星」「三十六旬」「decan」「十度」搜尋 23 個頻道、6,212 支影片的離線池，中文結果零命中；ytsearch 查「塔羅 旬星 對應」「塔羅 三十六旬」亦無系統性教學影片。旬星是本課投報率最高的一週，卻是中文教學完全空白的主題——W21 兩個單元全部依賴英文與法語材料。此格誠實留空。"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u16",
+   "name": "元素尊卑：牌與牌會互相影響",
+   "type": "system",
+   "week": "W22",
+   "assessment": "拿三張牌做一次完整的元素尊卑運算：判斷中間那張被兩側加強、削弱還是中性，並說出運算規則。規則要背得起來，因為解讀現場沒有時間查。",
+   "prereq": [
+    "ch2-u16",
+    "ch1-u8"
+   ],
+   "tight": [
+    "牌陣語法",
+    "四元素：四個牌組的體感"
+   ],
+   "weak": [
+    "元素尊卑：完整的加強／削弱運算"
+   ],
+   "lesson": {
+    "title": "An Introduction to Classic Elemental Dignities",
+    "channel": "The Truth in Story",
+    "url": "https://www.youtube.com/watch?v=iydqUyMBQlM",
+    "duration": "43:24",
+    "why": "元素尊卑排在 W22 而不是更早，是刻意的——你必須先有「牌與牌會互相影響」的實際困惑（W17 敘事整合時一定會遇到），這套運算才會變成答案而不是負擔。課綱初版曾把它放在 W4，那是錯的。"
+   },
+   "drills": [
+    {
+     "name": "元素尊卑工作坊（上）",
+     "en": "Tarot Elemental Dignities: TABI Workshop Part 1",
+     "kind": "concept",
+     "target": "運算規則",
+     "dose": "英文，八分鐘。Paul Hughes-Barlow 是這套技術目前最主要的推廣者",
+     "title": "Tarot Elemental Dignities: TABI Workshop Part 1",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=UUElqerGXro",
+     "duration": "8:22"
+    },
+    {
+     "name": "用元素尊卑解三張牌",
+     "en": "Interpreting three tarot cards using elemental dignities",
+     "kind": "reading",
+     "target": "最小單位的實作",
+     "dose": "英文，五分鐘。從三張開始，這是尊卑運算的最小完整單位",
+     "title": "Interpreting three tarot cards using elemental dignities: TABI Workshop",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=oEAyAVN2t34",
+     "duration": "5:15"
+    },
+    {
+     "name": "用黃金黎明系統解三張牌",
+     "en": "How to interpret 3 tarot cards using the Golden Dawn system",
+     "kind": "reading",
+     "target": "完整系統的三張牌讀法",
+     "dose": "英文。跟你 W13 學的三張牌陣對照，同樣三張牌多了多少層資訊",
+     "title": "How to interpret 3 tarot cards using the Golden Dawn system",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=GqAGmeHDMwk",
+     "duration": "10:24"
+    },
+    {
+     "name": "元素強弱在牌陣中的判讀",
+     "en": "OOTK Spread: Elemental Dignities",
+     "kind": "reading",
+     "target": "大牌陣裡的尊卑運算",
+     "dose": "英文，六分鐘",
+     "title": "OOTK Spread: Elemental Dignities - elemental strength and weakness",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=4jJfk2u3--Y",
+     "duration": "6:04"
+    },
+    {
+     "name": "元素尊卑的另一種教法",
+     "en": "Using Elemental Dignities in Tarot",
+     "kind": "concept",
+     "target": "第二種運算框架",
+     "dose": "英文，70 分鐘。兩套講法有分歧——分歧本身就是下一個單元的教材",
+     "title": "Using Elemental Dignities in Tarot: An Alternative to Reversals",
+     "channel": "Joy Vernon Astrology Tarot Reiki",
+     "url": "https://www.youtube.com/watch?v=72Te-SX5GVo",
+     "duration": "70:33"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u17",
+   "name": "三大體系衝突時，誰說了算",
+   "type": "system",
+   "week": "W22",
+   "assessment": "找一個生命之樹、旬星、元素尊卑三者給出不同結論的實例，說明你的優先序判準以及理由。判準必須可重複套用，不能是「看感覺」。",
+   "prereq": [
+    "ch3-u11",
+    "ch3-u15",
+    "ch3-u16"
+   ],
+   "tight": [
+    "生命之樹",
+    "旬星對應",
+    "元素尊卑",
+    "敘事整合"
+   ],
+   "weak": [
+    "多系統仲裁：有明確且可重複的優先序判準"
+   ],
+   "lesson": {
+    "title": "Occult Secrets of Book of Thoth Tarot and Secret Societies",
+    "channel": "Paul Hughes-Barlow",
+    "url": "https://www.youtube.com/watch?v=lXb4FK1wszU",
+    "duration": "9:52",
+    "why": "系統之間會打架，因為它們是不同時期、不同人、為不同目的疊上去的。這支把疊加的歷史講清楚——知道每一層是誰加的、為什麼加，你才有辦法決定衝突時信哪一層。"
+   },
+   "drills": [
+    {
+     "name": "為什麼我不用大多數的塔羅牌",
+     "en": "Why I do not use most tarot decks",
+     "kind": "concept",
+     "target": "一個系統派的取捨立場",
+     "dose": "英文。一個極端立場：只用能承載完整對應的牌。你不必同意，但要理解他的理由",
+     "title": "Why I do not use most tarot decks",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=nRC-bdNBEuA",
+     "duration": "9:55"
+    },
+    {
+     "name": "牌與牌之間怎麼對話（重看）",
+     "en": "This Is How Tarot Cards Really Talk to Each Other",
+     "kind": "concept",
+     "target": "直覺派的同一個問題",
+     "dose": "W17 看過。這次注意講者完全沒用元素尊卑，卻處理了同一件事——兩條路都通",
+     "title": "This Is How Tarot Cards Really Talk to Each Other! Tarot Card Combinations",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=Op2Uvx0LCDg",
+     "duration": "47:05"
+    },
+    {
+     "name": "托特系統的完整介紹",
+     "en": "Thoth Tarot Pt 1",
+     "kind": "source",
+     "target": "把所有對應都內建進圖像的一套牌",
+     "dose": "英文。托特牌把星座符號直接印在牌面上，等於把仲裁問題外包給設計者",
+     "title": "Thoth Tarot Pt 1",
+     "channel": "The Truth in Story",
+     "url": "https://www.youtube.com/watch?v=wBCET3vigXo",
+     "duration": "59:26"
+    },
+    {
+     "name": "玫瑰十字：對應系統的視覺總表",
+     "en": "Meaning of the Rose Cross",
+     "kind": "source",
+     "target": "所有對應收在一張圖上",
+     "dose": "英文，四分鐘。玫瑰十字是黃金黎明把全部對應壓縮成一張圖的嘗試",
+     "title": "Meaning of the Rose Cross on the back of Book of Thoth Tarot",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=mRXBoAixX2c",
+     "duration": "4:21"
+    },
+    {
+     "name": "托特系統的延伸書單",
+     "en": "Recommended Books on the Book of Thoth Tarot deck",
+     "kind": "primer",
+     "target": "想繼續往下鑽的人",
+     "dose": "英文。選看",
+     "title": "Recommended Books on the Book of Thoth Tarot deck",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=-fir49Qf54g",
+     "duration": "9:59"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u18",
+   "name": "何時該關掉所有對應、只讀圖",
+   "type": "system",
+   "week": "W22",
+   "assessment": "階段出口成果：對同一個七張牌陣寫出三份解讀——純圖像版、純旬星版、整合版——並附一份取捨說明書，講清楚整合版在哪裡採用了誰、放棄了誰、為什麼。",
+   "prereq": [
+    "ch3-u17"
+   ],
+   "tight": [
+    "多系統仲裁：優先序判準",
+    "圖像觀察（回到最初的能力）"
+   ],
+   "weak": [
+    "多系統仲裁：知道什麼時候該把所有對應關掉",
+    "能對同一副牌產出三種層次的解讀"
+   ],
+   "lesson": {
+    "title": "Strengthening Intuition for Tarot Readers",
+    "channel": "Kelly-Ann Maddox",
+    "url": "https://www.youtube.com/watch?v=b6c7k3MMIQA",
+    "duration": "18:39",
+    "why": "本課從 W2 教你只讀圖，中間疊了六層對應系統，到這裡要教你把它們關掉。這不是倒退——一個學過所有對應之後選擇不用的人，跟一個沒學過所以不用的人，做的是完全不同的事。這一週是整門課的收束點。"
+   },
+   "drills": [
+    {
+     "name": "圖像流動法（重看）",
+     "en": "Tarot Card Combos: Mastering Direction & Movement",
+     "kind": "concept",
+     "target": "不靠對應也能運作的技術",
+     "dose": "W17 看過。這支全程沒用任何對應系統，卻處理了牌與牌的關係——這就是「關掉對應」之後你手上還有的東西",
+     "title": "Tarot Card Combos: Mastering Direction & Movement",
+     "channel": "The Soul Files",
+     "url": "https://www.youtube.com/watch?v=3gQ3VZbF4hI",
+     "duration": "22:05"
+    },
+    {
+     "name": "說故事技術（重看）",
+     "en": "Storytelling Technique with Tarot",
+     "kind": "concept",
+     "target": "純敘事路線",
+     "dose": "W17 看過。純圖像版的解讀就是靠這套技術撐起來的",
+     "title": "158. Storytelling Technique with Tarot",
+     "channel": "Kelly-Ann Maddox",
+     "url": "https://www.youtube.com/watch?v=WMF__tAp7zM",
+     "duration": "17:56"
+    },
+    {
+     "name": "黃金黎明牌陣示範（重看）",
+     "en": "OOTK Spread: Demonstration",
+     "kind": "reading",
+     "target": "全對應開啟的版本",
+     "dose": "W17 看過。這是你的「純旬星版」要對標的樣子",
+     "title": "OOTK Spread: Demonstration of reading the tarot spread",
+     "channel": "Paul Hughes-Barlow",
+     "url": "https://www.youtube.com/watch?v=HaGEtxM6Uyo",
+     "duration": "9:53"
+    },
+    {
+     "name": "案例解牌示範（重看）",
+     "kind": "reading",
+     "target": "中文的整合版參考",
+     "dose": "多數中文解讀其實是整合版，只是講者沒有說明取捨。你的作業要把取捨寫出來",
+     "title": "塔羅解牌思維(第三集)/案例解牌示範",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=P2hhNCw1h5I",
+     "duration": "29:30"
+    },
+    {
+     "name": "解牌的底層邏輯（第三次重看）",
+     "kind": "concept",
+     "target": "從頭再聽一次",
+     "dose": "W2 第一次、W11 第二次、現在第三次。同一支影片你能聽出多少東西，就是這門課給你的東西",
+     "title": "【塔羅牌教學】60分鐘學會自己占卜，塔羅牌的底層邏輯(限時免費)，塔羅解牌技巧。",
+     "channel": "哲寬🔆塔羅教學",
+     "url": "https://www.youtube.com/watch?v=1qOoss4jydQ",
+     "duration": "51:11"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u19",
+   "name": "占星基礎補救模組",
+   "type": "foundation",
+   "week": "W9–21（隨時）",
+   "assessment": "說出十二星座的元素與性質分類（開創／固定／變動），以及七顆古典行星各自的基本意涵。這兩件事是旬星系統的最低門檻——做不到就先別碰 W21。",
+   "prereq": [],
+   "tight": [
+    "沒有塔羅先備知識，任何時候都可以插進來上"
+   ],
+   "weak": [
+    "占星基礎：十二星座與七行星",
+    "具備 W21 旬星系統的最低門檻"
+   ],
+   "lesson": {
+    "title": "教你閱讀你的星座命盤，太陽上升月亮是什麼意思？(CC字幕）【星座系列】｜小龐老師",
+    "channel": "小龐老師",
+    "url": "https://www.youtube.com/watch?v=MB5MWwKXHsM",
+    "duration": "5:55",
+    "why": "這個單元是課綱 §8 第 2 項未決事項的解答：AST 的漸進滴灌（W5 一句、W7 一支、W9–11 各一支）究竟夠不夠支撐 W21，沒有驗證過。與其賭，不如給零占星基礎的學生一個完整的補救模組，可以在 W9 到 W21 之間任何時候插進來上。這個單元沒有塔羅先備知識，是整張依賴圖上最自由的一格。"
+   },
+   "drills": [
+    {
+     "name": "上升、月亮、太陽的差別",
+     "kind": "primer",
+     "target": "三個最基本的位置",
+     "dose": "先搞懂這三個，其他再說",
+     "title": "上升、月亮、太陽水瓶座，差異在哪？誰最怪？【星座系列】｜小龐老師",
+     "channel": "小龐老師",
+     "url": "https://www.youtube.com/watch?v=k63G-TZCKtk",
+     "duration": "7:00"
+    },
+    {
+     "name": "水星：思考與表達的行星",
+     "kind": "primer",
+     "target": "單一行星的意涵示範",
+     "dose": "旬星系統要用到七顆古典行星。這支示範怎麼理解一顆行星",
+     "title": "你的說話方式是怎樣的？由十二水星來看你的說話思考模式【星座系列】｜小龐老師",
+     "channel": "小龐老師",
+     "url": "https://www.youtube.com/watch?v=4_Ja4W4h39o",
+     "duration": "5:44"
+    },
+    {
+     "name": "星盤裡最重要的一顆星",
+     "kind": "primer",
+     "target": "行星的權重差異",
+     "dose": "",
+     "title": "占星盤裡最重要的一顆星：他決定了你人生的發展方向！ 🚗✨",
+     "channel": "波德神秘學",
+     "url": "https://www.youtube.com/watch?v=C6ChOtV1--Q",
+     "duration": "15:24"
+    },
+    {
+     "name": "十二宮位教學（上）",
+     "kind": "primer",
+     "target": "宮位的完整介紹",
+     "dose": "W9 列為選看，這裡是正式教材",
+     "title": "占星十二宮位教學（上集）｜一宮到六宮到底在看什麼",
+     "channel": "波德神秘學",
+     "url": "https://www.youtube.com/watch?v=fnbcbwBC5xc",
+     "duration": "35:47"
+    },
+    {
+     "name": "十二宮位教學（下）",
+     "kind": "primer",
+     "target": "宮位的完整介紹",
+     "dose": "看完這兩支，W21 的旬星系統就不會卡在占星術語上",
+     "title": "占星十二宮位教學（下集）｜七宮到十二宮到底在看什麼",
+     "channel": "波德神秘學",
+     "url": "https://www.youtube.com/watch?v=gyz94cji2b4",
+     "duration": "31:50"
+    }
+   ]
+  },
+  {
+   "id": "ch3-u20",
+   "name": "馬賽與托特：兩套對照系統",
+   "type": "system",
+   "week": "W18–22（對照）",
+   "assessment": "說出馬賽小牌與 RWS 小牌最根本的差別（有沒有場景圖），以及這個差別怎麼改變解讀方法。再說出托特牌把哪些對應直接印在牌面上。",
+   "prereq": [
+    "ch3-u8"
+   ],
+   "tight": [
+    "圖像考據",
+    "小牌推導"
+   ],
+   "weak": [
+    "知道 RWS 只是三種主流系統之一",
+    "能說出三套系統各自的取捨"
+   ],
+   "lesson": {
+    "title": "Comparing the Rider-Waite Smith and Thoth Tarot decks",
+    "channel": "Paul Hughes-Barlow",
+    "url": "https://www.youtube.com/watch?v=F_lFFu4-0PE",
+    "duration": "6:17",
+    "why": "課綱 §8 第 7 項把馬賽／托特的對照深度列為未決事項。這個單元是答案：對照只給一個單元的份量，作為視野擴充而非第二套系統——本課的基礎牌明確是 RWS，把三套都教會稀釋掉推導引擎的一致性。"
+   },
+   "drills": [
+    {
+     "name": "馬賽牌導論與數字系統",
+     "en": "Exploring the Marseille Intro & Numerology",
+     "kind": "source",
+     "target": "沒有場景圖的小牌怎麼讀",
+     "dose": "英文。馬賽小牌只有排列的符號，逼你完全靠數字與元素推導——那正是本課 W8 的引擎，只是沒有圖可以偷看",
+     "title": "Exploring the Marseille Intro & Numerology",
+     "channel": "The Truth in Story",
+     "url": "https://www.youtube.com/watch?v=aGTYrIBxGsE",
+     "duration": "61:23"
+    },
+    {
+     "name": "1804 年瑞士馬賽牌實物走讀",
+     "en": "Tarocco Di Marsiglia Swiss 1804",
+     "kind": "source",
+     "target": "早期牌組的實際樣貌",
+     "dose": "英文。看真正的十九世紀初牌面，跟 1909 年的 RWS 對照",
+     "title": "Tarocco Di Marsiglia Swiss 1804 Marseille Deck",
+     "channel": "The Truth in Story",
+     "url": "https://www.youtube.com/watch?v=geUGQmkAiwU",
+     "duration": "58:08"
+    },
+    {
+     "name": "托特牌完整走讀",
+     "en": "Thoth Tarot Pt 1",
+     "kind": "source",
+     "target": "把對應印在牌面上的設計",
+     "dose": "英文。W22 用過，這裡從系統對照的角度再看一次",
+     "title": "Thoth Tarot Pt 1",
+     "channel": "The Truth in Story",
+     "url": "https://www.youtube.com/watch?v=wBCET3vigXo",
+     "duration": "59:26"
+    },
+    {
+     "name": "馬賽牌的現代版本走讀",
+     "en": "Marshmallow Marseille Walkthrough",
+     "kind": "source",
+     "target": "馬賽傳統的當代延續",
+     "dose": "英文。選看",
+     "title": "Marshmallow Marseille Walkthrough",
+     "channel": "The Truth in Story",
+     "url": "https://www.youtube.com/watch?v=BSWuyvEYjjw",
+     "duration": "23:11"
+    }
+   ]
+  }
+ ]
+}
