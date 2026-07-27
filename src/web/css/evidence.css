@@ -35,8 +35,9 @@
   padding: var(--base-size-8) var(--base-size-12);
   margin-bottom: var(--base-size-12);
   background-color: var(--bgColor-neutral-muted);
-  border-left: 3px solid var(--fgColor-accent);
-  border-radius: var(--borderRadius-small);
+  /* 與 .Assessment 同一個半徑；強調線同樣走 inset shadow，不另外開一個圓角 */
+  border-radius: var(--borderRadius-medium);
+  box-shadow: inset 3px 0 0 var(--fgColor-accent);
   font-size: 12px;
   line-height: 1.7;
 }
